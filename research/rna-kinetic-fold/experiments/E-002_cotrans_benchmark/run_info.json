@@ -1,0 +1,34 @@
+{
+ "rnakf": "0.1.0",
+ "ViennaRNA": "2.7.2",
+ "python": "3.11.17",
+ "prereg": "reports/validation/benchmark_preregistration_v1.md",
+ "quick": false,
+ "grids": {
+  "F": [
+   10,
+   12,
+   14,
+   16,
+   18
+  ],
+  "v": [
+   5.0,
+   25.0,
+   100.0
+  ],
+  "dwell": [
+   0.0,
+   5.0,
+   30.0
+  ]
+ },
+ "default": {
+  "F": 14,
+  "v": 25.0,
+  "dwell": 5.0
+ },
+ "n_conditions": 40,
+ "n_score_rows": 133913,
+ "wall_seconds": 375.4
+}

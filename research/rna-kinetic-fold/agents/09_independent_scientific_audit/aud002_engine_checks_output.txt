@@ -1,0 +1,12 @@
+1) findpath_saddle raw: 310 int | E(open)= 0.0 E(mfe)= -39.400001525878906
+   max energy along explicit findpath path (kcal): 3.1 -> raw/100 = 3.1
+2) stationary vs Boltzmann over the same states: max abs diff = 0.0
+   (note: states farther than max_bp_distance from every other state form disconnected components)
+3) rate  0.05/s: mass moved per 1-nt step = 0.0033 -> PRUNED (<0.01)
+3) rate  0.10/s: mass moved per 1-nt step = 0.0066 -> PRUNED (<0.01)
+3) rate  0.15/s: mass moved per 1-nt step = 0.0100 -> PRUNED (<0.01)
+3) rate  0.30/s: mass moved per 1-nt step = 0.0198 -> kept
+3) rate  1.00/s: mass moved per 1-nt step = 0.0645 -> kept
+   barrier at which k0*exp(-dG/RT) = 0.15/s with k0=2e5: 8.69 kcal/mol
+4) prune=0.01: total pruned mass=0.123; mean states=6.1, occupied=2.7; mean occupancy-weighted bp-distance to MFE=1.51; MFE occupancy mean=0.61; ensemble mean pairwise bp distance (pf)=4.64
+4) prune=1e-06: total pruned mass=0.000; mean states=9.4, occupied=6.1; mean occupancy-weighted bp-distance to MFE=1.52; MFE occupancy mean=0.61; ensemble mean pairwise bp distance (pf)=4.64

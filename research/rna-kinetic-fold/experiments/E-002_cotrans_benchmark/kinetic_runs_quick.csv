@@ -1,0 +1,16 @@
+condition,v,pruned_mass,seconds
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,0.0054254422298038755,0.1
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,0.005425442229803875,0.1
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,0.005425442229804496,0.1
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,0.035060563142746096,0.1
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,0.0342972496252132,0.1
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,0.034412116044360556,0.1
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|False|wt|50uM|TECprobe-VL",100.0,0.01657882210937481,0.2
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,0.013695275501299904,0.1
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|False|wt|50uM|TECprobe-VL",5.0,0.02082051399968487,0.2
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|False|wt|50uM|TECprobe-VL",25.0,0.01724883426686922,0.2
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,0.013695275501299904,0.1
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,0.01369527550131382,0.2
+YXJA135|yxjA_135_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,25.0,0.588731209083927,4.0
+YXJA135|yxjA_135_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,100.0,0.8674248350778021,5.1
+YXJA135|yxjA_135_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,5.0,0.08926856515958836,6.9

@@ -1,0 +1,11 @@
+{
+ "n_windows": 38269,
+ "n_genes": 5426,
+ "spearman_ddms_dpip": 0.013750161067462532,
+ "ci95": [
+  0.003213402948501209,
+  0.024281637286094244
+ ],
+ "gate_passed": false,
+ "rule": "Spearman(\u0394DMS, \u0394PIP) < 0 with gene-block 95% CI < 0"
+}

@@ -1,0 +1,58 @@
+id,type,title,link,note
+S01,paper,"CoFold: an RNA secondary structure prediction method that takes co-transcriptional folding into account (Proctor & Meyer, NAR 2013 41(9):e102)",https://doi.org/10.1093/nar/gkt174,DOI verified via Crossref; PMC3643587 equations are images
+S01b,preprint,"CoFold: thermodynamic RNA structure prediction with a kinetic twist (arXiv 1207.6013)",https://arxiv.org/abs/1207.6013,"Eq.12 gamma(d)=alpha*(exp(-d/tau)-1)+1; defaults alpha=0.50 tau=640 (read via ar5iv)"
+S01c,software,CoFold source tarball (derived from ViennaRNA 2.0.4),http://www.e-rna.org/cofold/CoFold.tar.gz,"Downloaded 2026-10-16 to scratch; lib/fold.c separationModifier lines 622-639 inspected; identical to GitHub jujubix/cofold lib/fold.c"
+S01d,software,CoFold GitHub mirror,https://github.com/jujubix/cofold,"last push 2014-03-21; no license field"
+S02,paper,"DrTransformer: heuristic cotranscriptional RNA folding using the nearest neighbor energy model (Badelt, Lorenz, Hofacker, Bioinformatics 2023)",https://doi.org/10.1093/bioinformatics/btad034,DOI verified via Crossref
+S02b,software,drtransformer 1.0 (PyPI / GitHub ViennaRNA/drtransformer),https://pypi.org/project/drtransformer/,"MIT; pure Python; installed in throwaway venv and run 2026-10-16"
+S03,software,ViennaRNA Package download page (Windows installer Install-ViennaRNA-2.7.2_64bit.exe listed),https://www.tbi.univie.ac.at/RNA/,not installed
+S04,paper,"ViennaRNA Package 2.0 (Lorenz et al., Algorithms Mol Biol 2011)",https://doi.org/10.1186/1748-7188-6-26,DOI verified
+S05,paper,"RNA folding with hard and soft constraints (Lorenz et al., Algorithms Mol Biol 2016)",https://doi.org/10.1186/s13015-016-0070-z,DOI verified; basis of sc_* API
+S06,paper,"RNA folding at elementary step resolution (Flamm et al., RNA 2000) [Kinfold]",https://doi.org/10.1017/S1355838200992161,DOI verified
+S07,paper,"LinearFold (Huang et al., Bioinformatics 2019)",https://doi.org/10.1093/bioinformatics/btz375,DOI verified
+S08,paper,"LinearPartition (Zhang et al., Bioinformatics 2020)",https://doi.org/10.1093/bioinformatics/btaa460,DOI verified
+S09,paper,"RNA secondary structure packages evaluated and improved by high-throughput experiments (Wayment-Steele et al., Nat Methods 2022) [EternaFold]",https://doi.org/10.1038/s41592-022-01605-0,DOI verified
+S09b,software,EternaFold repository (parameters/EternaFoldParams.v1 = CONTRAfold-format weights),https://github.com/WaymentSteeleLab/EternaFold,file head inspected 2026-10-16
+S10,paper,"Accurate SHAPE-directed RNA structure determination (Deigan et al., PNAS 2009)",https://doi.org/10.1073/pnas.0806929106,DOI verified
+S11,paper,"RNAstructure: software for RNA secondary structure prediction and analysis (Reuter & Mathews, BMC Bioinformatics 2010)",https://doi.org/10.1186/1471-2105-11-129,DOI verified
+S12,web,RNAstructure download page (v6.6; Windows GUI + CLI; GPL),https://rna.urmc.rochester.edu/RNAstructure.html,read 2026-10-16
+S13,paper,"Integrating Chemical Footprinting Data into RNA Secondary Structure Prediction (Zarringhalam et al., PLoS ONE 2012)",https://doi.org/10.1371/journal.pone.0045160,DOI verified
+S14,paper,"Encoding folding paths of RNA switches (Xayaphoummine et al., NAR 2006)",https://doi.org/10.1093/nar/gkl1036,DOI verified; DrTransformer example sequences
+S15,paper,"Local RNA base pairing probabilities in large sequences (Bernhart et al., Bioinformatics 2006) [RNAplfold]",https://doi.org/10.1093/bioinformatics/btk014,DOI found via Crossref bibliographic query
+S16,paper,"Evaluating the accuracy of SHAPE-directed RNA secondary structure predictions (Sukosd et al., NAR 2013)",https://doi.org/10.1093/nar/gks1283,DOI verified
+S17,paper,"Thermodynamics of RNA-RNA binding (Mueckstein et al., Bioinformatics 2006) [RNAup]",https://doi.org/10.1093/bioinformatics/btl024,DOI verified
+S18,paper,"RNA secondary structure prediction by centroids in a Boltzmann weighted ensemble (Ding, Chan, Lawrence, RNA 2005)",https://doi.org/10.1261/rna.2500605,DOI found via Crossref bibliographic query
+S19,software,LinearFold LICENSE (no redistribution for a fee; credit required),https://github.com/LinearFold/LinearFold,read 2026-10-16
+S20,file,Verified ViennaRNA API scripts and outputs,agents/04_rna_structure_and_ensembles/scripts/,vienna_demo.py vienna_demo2.py cofold_like.py
+S21,software,"RNAPKplex.ggo / RNAPKplex.c (ViennaRNA master): default pk_penalty 8.10 kcal/mol, unpaired window 30, dangles=2",https://github.com/ViennaRNA/ViennaRNA/blob/master/src/bin/RNAPKplex.ggo,read 2026-10-16; vrna_pk_plex not wrapped in Python 2.7.2 (verified dir(RNA))
+S22,software,"ViennaRNA 2.7.2 Windows installer Install-ViennaRNA-2.7.2_64bit.exe (sha256 139fea844ea1b20b9782fcaa7590f25f75d37fd33d500ab9fb188c2e7ee7fd3f)",https://www.tbi.univie.ac.at/RNA/download/win/windows/Install-ViennaRNA-2.7.2_64bit.exe,"unsigned; extracted with 7-Zip to Temp (not installed); RNAPKplex, RNAlocmin, Kinfold, RNAup run"
+S23,software,"RNAlocmin pknots.h gfold PK penalties beta1 9.6/12.6/14.6/17.6 (H/K/L/M), in-ML 15.0/18.0/20.0/23.0, beta2 0.1/bp, beta3 0.1/unpaired",https://github.com/ViennaRNA/ViennaRNA/blob/master/src/RNAlocmin/pknots.h,read 2026-10-16
+S24,software,"fold-grammars (pKiss) pkinit 900, pkissinit 1200 dcal/mol; npp 10; pkmlinit 600 (GPL-3)",https://github.com/jlab/fold-grammars,"Extensions/rnaoptions_defaults.hh, Extensions/pknot_extras.hh, Algebras/MFE/alg_pknot_mfe.gap, read 2026-10-16"
+S25,manual,pKiss manual (BiBiServ): H-type penalty default 9 kcal/mol; K-type 12 kcal/mol,https://bibiserv.cebitec.uni-bielefeld.de/pkiss,"page also states PK parameters not measured in wet lab"
+S26,paper,"Theis, Janssen & Giegerich 2010 Prediction of RNA secondary structure including kissing hairpin motifs (WABI, LNCS)",https://doi.org/10.1007/978-3-642-15294-8_5,DOI verified via Crossref
+S27,paper,"Janssen & Giegerich 2015 The RNA shapes studio, Bioinformatics",https://doi.org/10.1093/bioinformatics/btu649,DOI verified via Crossref
+S28,software,"HotKnots 2.4 PyPI sdist (C++ ext; GPL-3): pkmodelDP.dat, parameters_DP03.txt, parameters_DP09.txt, pkmodelRE.dat, pkmodelCC2006.dat",https://pypi.org/project/hotknots/2.4/,"downloaded/inspected, not built (no compiler); order verified in src/paramsPK.cpp"
+S29,paper,"Dirks & Pierce 2003 partition function incl. pseudoknots, J Comput Chem",https://doi.org/10.1002/jcc.10296,DOI verified via Crossref
+S30,paper,"Andronescu, Pop & Condon 2010 Improved free energy parameters for pseudoknotted structure prediction, RNA 16",https://doi.org/10.1261/rna.1689910,DOI verified via Crossref
+S31,paper,"Ren et al. 2005 HotKnots, RNA",https://doi.org/10.1261/rna.7284905,DOI verified via Crossref
+S32,paper,"Rivas & Eddy 1999 DP algorithm incl. pseudoknots, JMB",https://doi.org/10.1006/jmbi.1998.2436,DOI verified via Crossref
+S33,paper,"Hajdin et al. 2013 ShapeKnots, PNAS (P1=0.35, P2=0.65 kcal/mol; eq. image only)",https://doi.org/10.1073/pnas.1219988110,PMC3619282 read 2026-10-16
+S34,paper,"Bellaousov & Mathews 2010 ProbKnot, RNA",https://doi.org/10.1261/rna.2125310,DOI verified; manual defaults iterations 1 / min helix 3 / threshold 0
+S35,paper,"Sato et al. 2011 IPknot, Bioinformatics",https://doi.org/10.1093/bioinformatics/btr215,"GPL-3; releases Linux x86_64 only (GitHub API, 2026-10-16)"
+S36,paper,"Jabbari et al. 2018 Knotty, Bioinformatics",https://doi.org/10.1093/bioinformatics/bty420,PyPI 'knotty' is an unrelated APM package (verified)
+S37,paper,"Xayaphoummine, Bucher & Isambert 2005 Kinefold web server, NAR",https://doi.org/10.1093/nar/gki447,"server reachable over http; executable Linux-only per download page"
+S38,paper,"Isambert & Siggia 2000 Modeling RNA folding paths with pseudoknots, PNAS",https://doi.org/10.1073/pnas.110533697,DOI verified
+S39,paper,"Gong et al. 2024 KnotFold, Commun Biol",https://doi.org/10.1038/s42003-024-05952-w,DOI verified; not on PyPI
+S40,paper,"Reeder & Giegerich 2004 pknotsRG, BMC Bioinformatics",https://doi.org/10.1186/1471-2105-5-104,DOI verified
+S41,paper,"Watters et al. 2016 Cotranscriptional folding of a riboswitch at nucleotide resolution (fluoride PK1 nts 12-17:42-47; forms at length 58; opens at 77 w/o NaF)",https://doi.org/10.1038/nsmb.3316,PMC5497173 read 2026-10-16
+S42,paper,"Strobel et al. 2019 ligand-gated strand displacement ZTP riboswitch, Nat Chem Biol",https://doi.org/10.1038/s41589-019-0382-7,DOI verified
+S43,paper,"Bushhouse & Lucks 2023 ZTP strand displacement kinetics, NAR (H-type PK disrupted by invader)",https://doi.org/10.1093/nar/gkad110,PMC10085676 read 2026-10-16
+S44,paper,"Cheng et al. 2022 yxjA purine riboswitch cotranscriptional strand exchange, NAR",https://doi.org/10.1093/nar/gkac102,DOI verified
+S45,paper,"Batey, Gilbert & Montange 2004 guanine riboswitch structure (L2-L3 loop-loop), Nature",https://doi.org/10.1038/nature03037,DOI verified
+S46,paper,"Serganov et al. 2004 adenine/guanine riboswitch structures, Chem Biol",https://doi.org/10.1016/j.chembiol.2004.11.018,DOI verified
+S47,paper,"Ren, Rajashankar & Patel 2012 fluoride riboswitch structure, Nature",https://doi.org/10.1038/nature11152,DOI verified
+S48,paper,"Peselis & Serganov 2018 ykkC (ppGpp/PRPP) riboswitches add-on helix, Nat Chem Biol",https://doi.org/10.1038/s41589-018-0114-4,DOI verified
+S49,paper,"Knappenberger, Reiss & Strobel 2018 PRPP/ppGpp aptamer structures, eLife",https://doi.org/10.7554/eLife.36381,DOI verified
+S50,database,"Rfam SS_cons pseudoknot letters: RF01734 6 bp; RF01750 5 bp; RF00442 1 bp; RF00010 8+4 bp; RF00167/RF00504/RF00169 none",https://rfam.org/family/RF01734/alignment/stockholm,downloaded 2026-10-16 (same URL pattern per family)
+S51,paper,"Esquiaqui et al. 2014 glycine riboswitch leader-linker interaction dynamics, Biochemistry",https://doi.org/10.1021/bi500404b,DOI verified (title)
+S52,file,Agent 04 PK test scripts,agents/04_rna_structure_and_ensembles/pk_scripts/,test_vienna_pk_api.py pk_two_level.py run_pk_scan.py run_rnalocmin_pk.py

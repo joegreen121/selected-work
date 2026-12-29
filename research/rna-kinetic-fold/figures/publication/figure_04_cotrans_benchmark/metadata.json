@@ -1,0 +1,6 @@
+{
+ "figure": "figure_04",
+ "source": "experiments/E-007_v3dev",
+ "prereg": "reports/validation/benchmark_preregistration_v3_dev.md",
+ "data_kind": "measured reactivities vs model predictions"
+}

@@ -1,0 +1,12 @@
+series,seconds,removed_mass_total
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",71.0,1.4014
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",220.3,4.1581
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, C69A variant, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|C69A|TECprobe-ML|biotin-SAv|MaP",239.4,6.2137
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",249.5,6.0053
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch delta P0 variant, cotranscriptionally folded, 0 mM glycine|cotranscriptional|delta P0|TECprobe-VL|biotin-SAv|MaP",684.6,0.6846
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch U81G, U179G variant, cotranscriptionally folded, 0 mM glycine|cotranscriptional|U81G, U179G|TECprobe-VL|biotin-SAv|MaP",742.2,0.2675
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch A75U, A76G variant, cotranscriptionally folded, 0 mM glycine|cotranscriptional|A75U, A76G|TECprobe-VL|biotin-SAv|MaP",760.5,2.8751
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch U81G variant, cotranscriptionally folded, 0 mM glycine|cotranscriptional|U81G|TECprobe-VL|biotin-SAv|MaP",763.2,0.2825
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch, cotranscriptionally folded, 0 mM glycine|cotranscriptional|wt|TECprobe-VL|biotin-SAv|MaP",768.5,0.9548
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch U179G variant, cotranscriptionally folded, 0 mM glycine|cotranscriptional|U179G|TECprobe-VL|biotin-SAv|MaP",775.8,0.9501
+"BSUGLY|Bacillus subtilis gcvT glycine riboswitch A76G variant, cotranscriptionally folded, 0 mM glycine|cotranscriptional|A76G|TECprobe-VL|biotin-SAv|MaP",779.6,0.8846

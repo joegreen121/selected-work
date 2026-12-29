@@ -1,0 +1,268 @@
+
+==== spearman shift 0: group means (mean of series means), primary ====
+              P0_eq_full  P1_eq_footprint  P4_mfe_footprint  K_kinetic  K0_kinetic_dwell0  D1_states_boltzmann  H1_macrostate  P3_drtransformer
+group                                                                                                                                          
+CBAG4P_Cba         0.180            0.225             0.248      0.228              0.223                0.237          0.219               NaN
+SRP_Eco            0.415            0.417             0.335      0.389              0.358                0.387          0.415             0.364
+ZTP_Cbe            0.463            0.464             0.455      0.387              0.331                0.404          0.387             0.318
+fluoride_Bce       0.459            0.442             0.330      0.392              0.405                0.392          0.417             0.329
+yxjA_Bsu           0.101            0.207             0.165     -0.005             -0.005               -0.005          0.071               NaN
+
+Oracle advantage of per-profile max(P0,P1) over P1 alone (group means):
+group
+CBAG4P_Cba      0.016
+SRP_Eco         0.039
+ZTP_Cbe         0.020
+fluoride_Bce    0.042
+yxjA_Bsu        0.000
+Name: oracle_gain, dtype: float64
+fraction of profiles where P0 > P1: {'CBAG4P_Cba': 0.35, 'SRP_Eco': 0.38, 'ZTP_Cbe': 0.45, 'fluoride_Bce': 0.53, 'yxjA_Bsu': 0.0}
+
+Δ K_kinetic − P1_eq_footprint (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.004 -0.025  0.034
+SRP_Eco      -0.036 -0.058 -0.011
+ZTP_Cbe      -0.077 -0.100 -0.054
+fluoride_Bce -0.053 -0.098 -0.026
+yxjA_Bsu     -0.212 -0.212 -0.212
+
+Δ K_kinetic − P0_eq_full (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.048  0.003  0.111
+SRP_Eco      -0.022 -0.060  0.004
+ZTP_Cbe      -0.076 -0.099 -0.054
+fluoride_Bce -0.071 -0.119 -0.028
+yxjA_Bsu     -0.107 -0.107 -0.107
+
+Δ K_kinetic − best_eq (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba   -0.012 -0.041  0.019
+SRP_Eco      -0.065 -0.086 -0.040
+ZTP_Cbe      -0.097 -0.118 -0.073
+fluoride_Bce -0.094 -0.139 -0.055
+yxjA_Bsu     -0.212 -0.212 -0.212
+
+Δ H1_macrostate − P1_eq_footprint (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba   -0.006 -0.018  0.005
+SRP_Eco      -0.002 -0.021  0.016
+ZTP_Cbe      -0.077 -0.093 -0.061
+fluoride_Bce -0.024 -0.052 -0.010
+yxjA_Bsu     -0.136 -0.136 -0.136
+
+Δ H1_macrostate − P0_eq_full (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.040  0.017  0.066
+SRP_Eco       0.000 -0.047  0.034
+ZTP_Cbe      -0.077 -0.091 -0.061
+fluoride_Bce -0.042 -0.075 -0.012
+yxjA_Bsu     -0.030 -0.030 -0.030
+
+Δ H1_macrostate − best_eq (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba   -0.022 -0.031 -0.010
+SRP_Eco      -0.042 -0.073 -0.014
+ZTP_Cbe      -0.098 -0.110 -0.080
+fluoride_Bce -0.066 -0.092 -0.042
+yxjA_Bsu     -0.136 -0.136 -0.136
+
+Δ D1_states_boltzmann − P1_eq_footprint (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.013 -0.025  0.055
+SRP_Eco      -0.037 -0.056 -0.016
+ZTP_Cbe      -0.060 -0.072 -0.045
+fluoride_Bce -0.053 -0.097 -0.024
+yxjA_Bsu     -0.212 -0.212 -0.212
+
+Δ D1_states_boltzmann − P0_eq_full (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.057  0.003  0.135
+SRP_Eco      -0.023 -0.060  0.002
+ZTP_Cbe      -0.060 -0.070 -0.046
+fluoride_Bce -0.071 -0.116 -0.024
+yxjA_Bsu     -0.107 -0.107 -0.107
+
+Δ D1_states_boltzmann − best_eq (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba   -0.003 -0.041  0.051
+SRP_Eco      -0.066 -0.086 -0.045
+ZTP_Cbe      -0.080 -0.097 -0.063
+fluoride_Bce -0.094 -0.139 -0.055
+yxjA_Bsu     -0.212 -0.212 -0.212
+
+Δ K0_kinetic_dwell0 − P1_eq_footprint (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.001 -0.010  0.009
+SRP_Eco      -0.067 -0.087 -0.046
+ZTP_Cbe      -0.133 -0.162 -0.104
+fluoride_Bce -0.043 -0.069 -0.020
+yxjA_Bsu     -0.212 -0.212 -0.212
+
+Δ K0_kinetic_dwell0 − P0_eq_full (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.043  0.012  0.082
+SRP_Eco      -0.052 -0.084 -0.024
+ZTP_Cbe      -0.133 -0.162 -0.105
+fluoride_Bce -0.058 -0.097 -0.016
+yxjA_Bsu     -0.107 -0.107 -0.107
+
+Δ K0_kinetic_dwell0 − best_eq (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba   -0.015 -0.029 -0.004
+SRP_Eco      -0.095 -0.115 -0.071
+ZTP_Cbe      -0.153 -0.180 -0.123
+fluoride_Bce -0.082 -0.117 -0.048
+yxjA_Bsu     -0.212 -0.212 -0.212
+
+Δ P4_mfe_footprint − P1_eq_footprint (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.024 -0.012  0.072
+SRP_Eco      -0.089 -0.118 -0.055
+ZTP_Cbe      -0.009 -0.020  0.001
+fluoride_Bce -0.115 -0.130 -0.099
+yxjA_Bsu     -0.042 -0.042 -0.042
+
+Δ P4_mfe_footprint − P0_eq_full (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.069  0.004  0.154
+SRP_Eco      -0.075 -0.124 -0.037
+ZTP_Cbe      -0.009 -0.020  0.002
+fluoride_Bce -0.132 -0.165 -0.092
+yxjA_Bsu      0.063  0.063  0.063
+
+Δ P4_mfe_footprint − best_eq (block bootstrap 95% CI):
+                est     lo     hi
+CBAG4P_Cba    0.009 -0.036  0.058
+SRP_Eco      -0.118 -0.150 -0.086
+ZTP_Cbe      -0.029 -0.044 -0.015
+fluoride_Bce -0.155 -0.181 -0.127
+yxjA_Bsu     -0.042 -0.042 -0.042
+
+per-profile score corr K_kinetic vs D1_states_boltzmann: r=0.951; mean |diff|=0.012; mean diff=-0.008
+
+per-profile score corr K_kinetic vs P4_mfe_footprint: r=0.744; mean |diff|=0.083; mean diff=+0.022
+
+per-profile score corr H1_macrostate vs P1_eq_footprint: r=0.824; mean |diff|=0.057; mean diff=-0.030
+
+per-profile score corr K_kinetic vs K0_kinetic_dwell0: r=0.910; mean |diff|=0.040; mean diff=+0.014
+
+K − P1 and H1 − P1 by method:
+predictor                          dK     dH     dD     dM
+group        method                                       
+CBAG4P_Cba   TECprobe-ML        0.004 -0.006  0.013  0.024
+SRP_Eco      TECprobe-VL       -0.010 -0.021 -0.015 -0.086
+             cotranscriptional -0.061  0.016 -0.059 -0.091
+ZTP_Cbe      TECprobe-ML       -0.067 -0.025 -0.057 -0.065
+             TECprobe-SL       -0.081 -0.077 -0.081 -0.007
+             cotranscriptional -0.108 -0.120 -0.054 -0.013
+fluoride_Bce TECprobe-ML        0.019 -0.001  0.019 -0.055
+             cotranscriptional -0.072 -0.031 -0.072 -0.130
+yxjA_Bsu     SHAPE-Seq         -0.212 -0.136 -0.212 -0.042
+
+Δ vs P1 by transcript-length bin (all primary pooled, profile means):
+predictor                    dK     dH     dD     dM  P1_eq_footprint
+group        lbin                                                    
+CBAG4P_Cba   (0, 50]      0.078 -0.018  0.107  0.082            0.380
+             (50, 80]    -0.001 -0.003  0.018  0.073            0.118
+             (80, 120]   -0.030 -0.010 -0.030 -0.008            0.239
+             (120, 200]   0.020  0.005  0.020 -0.019            0.234
+SRP_Eco      (0, 50]      0.003  0.020  0.003  0.019            0.429
+             (50, 80]    -0.013  0.024 -0.014 -0.101            0.462
+             (80, 120]   -0.061 -0.023 -0.059 -0.142            0.412
+             (120, 200]  -0.027 -0.031 -0.037 -0.059            0.364
+ZTP_Cbe      (0, 50]     -0.058 -0.024 -0.058 -0.067            0.346
+             (50, 80]    -0.076 -0.048 -0.068 -0.046            0.440
+             (80, 120]   -0.145 -0.137 -0.071 -0.040            0.500
+             (120, 200]  -0.013 -0.027 -0.001  0.004            0.402
+fluoride_Bce (0, 50]      0.021  0.012  0.021 -0.052            0.485
+             (50, 80]    -0.023  0.010 -0.023 -0.133            0.390
+             (80, 120]   -0.184 -0.124 -0.184 -0.149            0.481
+yxjA_Bsu     (120, 200]  -0.257 -0.238 -0.257 -0.037            0.296
+             (200, 1000] -0.122  0.069 -0.122 -0.053            0.029
+
+Q2 descriptive: abs scores and Δ by set/group/method
+predictor                               P0_eq_full  P1_eq_footprint  K_kinetic  H1_macrostate     dK     dH  P0mP1
+group        method            set                                                                                
+CBAG4P_Cba   TECprobe-ML       control       0.378            0.325      0.293          0.303 -0.030 -0.021  0.053
+                               primary       0.180            0.225      0.228          0.219  0.004 -0.006 -0.046
+SRP_Eco      TECprobe-VL       primary       0.402            0.418      0.407          0.396 -0.010 -0.021 -0.016
+             cotranscriptional control       0.492            0.424      0.391          0.444 -0.043  0.020  0.068
+                               primary       0.427            0.417      0.370          0.433 -0.061  0.016  0.011
+ZTP_Cbe      TECprobe-ML       primary       0.391            0.429      0.363          0.404 -0.067 -0.025 -0.039
+             TECprobe-SL       primary       0.555            0.542      0.460          0.465 -0.081 -0.077  0.013
+             cotranscriptional control       0.635            0.488      0.376          0.378 -0.112 -0.110  0.147
+                               primary       0.466            0.451      0.343          0.330 -0.108 -0.120  0.015
+fluoride_Bce TECprobe-ML       primary       0.438            0.479      0.502          0.478  0.019 -0.001 -0.041
+             cotranscriptional primary       0.465            0.432      0.364          0.401 -0.072 -0.031  0.033
+yxjA_Bsu     SHAPE-Seq         control       0.194            0.170     -0.123          0.231 -0.293  0.061  0.024
+                               primary       0.101            0.207     -0.005          0.071 -0.212 -0.136 -0.106
+
+==== spearman shift 1: group means (mean of series means), primary ====
+              P0_eq_full  P1_eq_footprint  P4_mfe_footprint  K_kinetic  K0_kinetic_dwell0  D1_states_boltzmann  H1_macrostate  P3_drtransformer
+group                                                                                                                                          
+SRP_Eco            0.392            0.368             0.270      0.311              0.263                0.309          0.338             0.280
+ZTP_Cbe            0.324            0.324             0.302      0.234              0.227                0.255          0.199             0.241
+fluoride_Bce       0.450            0.411             0.294      0.321              0.333                0.321          0.376             0.293
+yxjA_Bsu          -0.017            0.076             0.048     -0.024             -0.023               -0.024          0.005               NaN
+
+==== auroc shift 0: group means (mean of series means), primary ====
+              P0_eq_full  P1_eq_footprint  P4_mfe_footprint  K_kinetic  K0_kinetic_dwell0  D1_states_boltzmann  H1_macrostate  P3_drtransformer
+group                                                                                                                                          
+CBAG4P_Cba         0.676            0.689             0.670      0.681              0.664                0.689          0.683               NaN
+SRP_Eco            0.766            0.770             0.687      0.747              0.725                0.745          0.772             0.682
+ZTP_Cbe            0.796            0.809             0.763      0.740              0.692                0.751          0.748             0.680
+fluoride_Bce       0.779            0.766             0.651      0.710              0.710                0.710          0.744             0.652
+yxjA_Bsu           0.583            0.647             0.616      0.482              0.482                0.482          0.562               NaN
+
+==== auroc shift 1: group means (mean of series means), primary ====
+              P0_eq_full  P1_eq_footprint  P4_mfe_footprint  K_kinetic  K0_kinetic_dwell0  D1_states_boltzmann  H1_macrostate  P3_drtransformer
+group                                                                                                                                          
+SRP_Eco            0.744            0.740             0.640      0.682              0.650                0.682          0.720             0.633
+ZTP_Cbe            0.740            0.743             0.701      0.668              0.641                0.686          0.657             0.635
+fluoride_Bce       0.769            0.742             0.635      0.665              0.666                0.665          0.716             0.635
+yxjA_Bsu           0.520            0.572             0.565      0.477              0.477                0.477          0.523               NaN
+
+Noise ceiling (split-half Spearman, mean by group/set):
+                         mean  count
+set       group                     
+control   yxjA_Bsu      0.394      3
+primary   SRP_Eco       0.870     96
+          ZTP_Cbe       0.889    107
+          fluoride_Bce  0.844    137
+          yxjA_Bsu      0.386      3
+secondary SRP_Eco       0.773    194
+
+replicates per profile by group/set:
+                        min  max      mean
+set       group                           
+control   CBAG4P_Cba      1    1  1.000000
+          SRP_Eco         1    1  1.000000
+          ZTP_Cbe         1    1  1.000000
+          yxjA_Bsu        2    2  2.000000
+primary   CBAG4P_Cba      1    1  1.000000
+          SRP_Eco         1    3  1.842105
+          ZTP_Cbe         1    3  1.980676
+          fluoride_Bce    1    4  2.052632
+          yxjA_Bsu        2    2  2.000000
+secondary SRP_Eco         3    3  3.000000
+          ZTP_Cbe         1    1  1.000000
+          fluoride_Bce    1    1  1.000000
+
+profiles per series (primary, P1):
+group         series                                                                                                                                                           
+CBAG4P_Cba    CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP    110
+SRP_Eco       ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|wt|TECprobe-VL|biotin-SAv|MaP                                           132
+              SRPECLI|SRP RNA, E. coli|cotranscriptional|wt|cotranscriptional|Gln111|RT-stop                                                                                        96
+ZTP_Cbe       PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|wt|TECprobe-SL|biotin-SAv|MaP                 1
+              PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 500 uM NTPs|cotranscriptional|wt|TECprobe-SL|biotin-SAv|MaP                 1
+              PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP                             100
+              ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP, SSIV RT|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                                                9
+              ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                                                        96
+fluoride_Bce  CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP                            54
+              FLUORSW|Fluoride Riboswitch, B. cereus, 1xBiotin DNA Template, 0 mM NaF|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                                     66
+              FLUORSW|Fluoride Riboswitch, B. cereus, 2xBiotin DNA Template, 0 mM NaF|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                                     66
+              FLUORSW|Fluoride Riboswitch, B. cereus, 4xBiotin DNA Template, 0 mM NaF|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                                     66
+              FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|wt|cotranscriptional|Gln111|RT-stop                                                                          71
+yxjA_Bsu      YXJA135|yxjA_135_cotrans|cotranscriptional|wt|SHAPE-Seq|Gln111|RT-stop                                                                                                 1
+              YXJA160|yxjA_160_cotrans|cotranscriptional|wt|SHAPE-Seq|Gln111|RT-stop                                                                                                 1
+              YXJA220|yxjA_220_cotrans|cotranscriptional|wt|SHAPE-Seq|Gln111|RT-stop                                                                                                 1

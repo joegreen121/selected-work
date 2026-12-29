@@ -1,0 +1,121 @@
+condition,v,pruned_mass,seconds
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,0.29144189614087745,6.0
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,0.28883860656103644,6.3
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, transcript 54 to 71 folding, 0 mM fluoride|cotranscriptional|False|wt|50uM|TECprobe-LM",5.0,0.005434526937528217,0.9
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, transcript 54 to 71 folding, 0 mM fluoride|cotranscriptional|False|wt|50uM|TECprobe-LM",25.0,0.0054345269375282,0.9
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, transcript 54 to 71 folding, 0 mM fluoride|cotranscriptional|False|wt|50uM|TECprobe-LM",100.0,0.00543452693753456,0.9
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, transcript 74 to 95 folding, 0 mM fluoride|cotranscriptional|False|wt|50uM|TECprobe-LM",5.0,0.05369546727848069,1.7
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, transcript 74 to 95 folding, 0 mM fluoride|cotranscriptional|False|wt|50uM|TECprobe-LM",25.0,0.05369546727848049,1.6
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,0.28836184872511256,6.8
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, transcript 74 to 95 folding, 0 mM fluoride|cotranscriptional|False|wt|50uM|TECprobe-LM",100.0,0.05369546727849078,1.6
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 250 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,2.193258521351165,21.3
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,2.1932605953130446,21.9
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 0 uM ppGpp|control_equilibrium|False|wt|none|TECprobe-ML",100.0,2.193491185273522,21.9
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 250 uM ppGpp|control_equilibrium|False|wt|none|TECprobe-ML",100.0,2.193258231209774,22.1
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 0 uM ppGpp|control_equilibrium|False|wt|none|TECprobe-ML",5.0,1.6036040260797602,27.4
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,1.603604029909375,27.7
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 250 uM ppGpp|control_equilibrium|False|wt|none|TECprobe-ML",5.0,1.6036040315311715,27.9
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 250 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,1.6036040198716783,28.1
+"FLUORSW|Fluoride Riboswitch, B. cereus, 1xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",5.0,0.06766027589000498,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus, 1xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",25.0,0.06766027589173719,1.4
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,1.093439338181264,29.2
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 250 uM ppGpp|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,1.0934370296174847,29.3
+"FLUORSW|Fluoride Riboswitch, B. cereus, 1xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",100.0,0.06767039892002927,1.5
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 0 uM ppGpp|control_equilibrium|False|wt|none|TECprobe-ML",25.0,1.571476039894875,29.5
+"FLUORSW|Fluoride Riboswitch, B. cereus, 2xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",5.0,0.06766027589000498,1.4
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 250 uM ppGpp|control_equilibrium|False|wt|none|TECprobe-ML",25.0,1.57593000484648,29.9
+"FLUORSW|Fluoride Riboswitch, B. cereus, 2xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",25.0,0.06766027589173719,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus, 2xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",100.0,0.06767039892002927,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus, 4xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",25.0,0.06766027589173719,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus, 4xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",5.0,0.06766027589000498,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus, 4xBiotin DNA Template, 0 mM NaF|cotranscriptional|False|wt|200uM|cotranscriptional",100.0,0.06767039892002927,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M18|200uM|cotranscriptional",25.0,0.06592423863725212,1.3
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M18|200uM|cotranscriptional",5.0,0.06592423863551992,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M18|200uM|cotranscriptional",100.0,0.06593436166554421,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M19|200uM|cotranscriptional",5.0,0.07101838245813871,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M19|200uM|cotranscriptional",25.0,0.07101838304608614,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M20|200uM|cotranscriptional",5.0,0.07850120972709315,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M19|200uM|cotranscriptional",100.0,0.07102500624646535,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M20|200uM|cotranscriptional",25.0,0.0785012105427755,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M20|200uM|cotranscriptional",100.0,0.07851592519287608,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M21|200uM|cotranscriptional",5.0,0.06928234520365364,1.6
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M21|200uM|cotranscriptional",25.0,0.06928234579160107,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M21|200uM|cotranscriptional",100.0,0.0692889689919803,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M22|200uM|cotranscriptional",5.0,0.06891895419290413,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M22|200uM|cotranscriptional",25.0,0.0689189541946364,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M22|200uM|cotranscriptional",100.0,0.06892907721021217,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M23|200uM|cotranscriptional",5.0,0.06718291693841907,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M23|200uM|cotranscriptional",25.0,0.06718291694015133,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|M23|200uM|cotranscriptional",100.0,0.06719303995572712,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|wt|200uM|cotranscriptional",5.0,0.06766027589000498,1.4
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|wt|200uM|cotranscriptional",25.0,0.06766027589173719,1.5
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|False|wt|200uM|cotranscriptional",100.0,0.06767039892002927,1.5
+"ECOSRP|E. coli signal recognition particle RNA, transcript 127 to 161 folding|cotranscriptional|False|wt|50uM|TECprobe-LM",5.0,1.957953185988807,26.1
+"ECOSRP|E. coli signal recognition particle RNA, transcript 127 to 161 folding|cotranscriptional|False|wt|50uM|TECprobe-LM",25.0,2.016950781639776,28.5
+"ECOSRP|E. coli signal recognition particle RNA, transcript 127 to 161 folding|cotranscriptional|False|wt|50uM|TECprobe-LM",100.0,1.569794074754544,28.7
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|False|wt|50uM|TECprobe-VL",25.0,2.385425519719192,37.0
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|False|wt|100uM|TECprobe-SL",100.0,1.2954926424800024,17.8
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 500 uM NTPs|cotranscriptional|False|wt|500uM|TECprobe-SL",100.0,1.2952542188266365,18.1
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 500 uM NTPs|cotranscriptional|False|wt|500uM|TECprobe-SL",25.0,1.1373878091563816,18.5
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|False|wt|100uM|TECprobe-SL",25.0,1.137387803081899,18.8
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|False|wt|100uM|TECprobe-SL",5.0,1.0304580353511932,19.4
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|False|wt|50uM|TECprobe-VL",5.0,2.2763150514125368,40.2
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 500 uM NTPs|cotranscriptional|False|wt|500uM|TECprobe-SL",5.0,1.0304580235849823,19.5
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 102 to 104 to 120 folding, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-LM",100.0,0.4835395908124119,6.0
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 102 to 104 to 120 folding, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-LM",5.0,0.28710353294269264,6.9
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 102 to 104 to 120 folding, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-LM",25.0,0.3383478033559824,7.4
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 102 to 120 folding, 0 mM ZMP|cotranscriptional|False|wt|50uM|TECprobe-LM",5.0,0.28710353294266816,6.7
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 102 to 120 folding, 0 mM ZMP|cotranscriptional|False|wt|50uM|TECprobe-LM",100.0,0.4835395908124119,6.1
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-ML",25.0,1.1055599899999171,23.9
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 102 to 120 folding, 0 mM ZMP|cotranscriptional|False|wt|50uM|TECprobe-LM",25.0,0.33834780335600195,7.6
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-ML",5.0,1.091102109645866,26.3
+"SRP21CR|SRP RNA U21C, C22U, G93A, E. coli|cotranscriptional|False|U21C, C22U, G93A|200uM|cotranscriptional",5.0,1.2309463796846092,10.5
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 111 to 143 folding, 0 mM ZMP|cotranscriptional|False|wt|50uM|TECprobe-LM",100.0,0.775272042916751,12.1
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 111 to 143 folding, 0 mM ZMP|cotranscriptional|False|wt|50uM|TECprobe-LM",5.0,0.5956204817878358,13.0
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, transcript 111 to 143 folding, 0 mM ZMP|cotranscriptional|False|wt|50uM|TECprobe-LM",25.0,0.7257753692554965,12.9
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|False|wt|50uM|TECprobe-VL",100.0,1.5653959399460744,45.1
+"SRPECLI|SRP RNA, E. coli|control_equilibrium|False|wt|200uM|cotranscriptional",5.0,1.150385472525905,8.7
+"SRPECLI|SRP RNA, E. coli|control_equilibrium|False|wt|200uM|cotranscriptional",100.0,1.5533470426304201,8.8
+"SRPECLI|SRP RNA, E. coli|control_equilibrium|False|wt|200uM|cotranscriptional",25.0,1.3682352141306044,9.1
+"SRPECLI|SRP RNA, E. coli|cotranscriptional|False|wt|200uM|cotranscriptional",5.0,1.150375472304818,8.9
+"SRP21CR|SRP RNA U21C, C22U, G93A, E. coli|cotranscriptional|False|U21C, C22U, G93A|200uM|cotranscriptional",25.0,1.5590841417034338,11.5
+"SRPECLI|SRP RNA, E. coli|cotranscriptional|False|wt|200uM|cotranscriptional",25.0,1.36550913807169,9.0
+"SRP21CR|SRP RNA U21C, C22U, G93A, E. coli|cotranscriptional|False|U21C, C22U, G93A|200uM|cotranscriptional",100.0,1.459896391571386,12.2
+"SRPECLI|SRP RNA, E. coli|cotranscriptional|False|wt|200uM|cotranscriptional",100.0,1.5606250093603569,8.5
+"SRPU21C|SRP RNA U21C, E. coli|cotranscriptional|False|U21C|200uM|cotranscriptional",5.0,0.9713954485003127,7.3
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|False|wt|100uM|TECprobe-ML",100.0,1.222353348037132,23.7
+"SRPU21C|SRP RNA U21C, E. coli|cotranscriptional|False|U21C|200uM|cotranscriptional",25.0,1.0473572073740955,7.4
+"SRPU21C|SRP RNA U21C, E. coli|cotranscriptional|False|U21C|200uM|cotranscriptional",100.0,1.4684493684671525,9.3
+YXJA135|yxjA_135_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,100.0,1.5935492664095012,20.0
+YXJA135|yxjA_135_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,100.0,1.59233823065584,19.7
+YXJA160|yxjA_160_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,100.0,2.017967369229243,25.2
+YXJA135|yxjA_135_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,5.0,0.22895367503669484,31.1
+YXJA135|yxjA_135_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,25.0,0.23361389325179077,31.5
+YXJA135|yxjA_135_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,5.0,0.2289536750367019,30.8
+YXJA135|yxjA_135_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,25.0,0.23361389325179077,30.8
+YXJA160|yxjA_160_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,100.0,1.636749078053082,26.7
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP|cotranscriptional|False|wt|500uM|cotranscriptional",5.0,0.7331651718631077,6.8
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP, SSIV RT|cotranscriptional|False|wt|500uM|cotranscriptional",5.0,0.9848210712820161,12.0
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP, SSIV RT|cotranscriptional|False|wt|500uM|cotranscriptional",25.0,1.0744887064343462,13.0
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP|cotranscriptional|False|wt|500uM|cotranscriptional",25.0,0.8462152911991129,7.2
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP, SSIV RT|cotranscriptional|False|wt|500uM|cotranscriptional",100.0,1.2934696732237287,16.7
+YXJA220|yxjA_220_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,25.0,2.0331705140139436,40.8
+YXJA160|yxjA_160_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,5.0,0.22895367503669517,48.4
+YXJA160|yxjA_160_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,25.0,0.23361389325179077,49.0
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, Equilibrium Refolded, 0 mM ZMP|control_equilibrium|False|wt|500uM|cotranscriptional",5.0,0.7331651718284978,6.9
+YXJA160|yxjA_160_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,5.0,0.22895367503670175,48.9
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP|cotranscriptional|False|wt|500uM|cotranscriptional",100.0,1.0670063057656989,9.1
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, Equilibrium Refolded, 0 mM ZMP|control_equilibrium|False|wt|500uM|cotranscriptional",25.0,0.8462152911991129,7.4
+YXJA160|yxjA_160_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,25.0,0.23361389325179077,48.9
+"ZTPRSW|pfl ZTP Riboswitch, PK4 Mutant, 0 mM ZMP|cotranscriptional|False|PK4|500uM|cotranscriptional",5.0,0.7089780437006942,5.6
+"ZTPRSW|pfl ZTP Riboswitch, PK5 Mutant, 0 mM ZMP|cotranscriptional|False|PK5|500uM|cotranscriptional",5.0,0.5980255216687955,4.1
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, Equilibrium Refolded, 0 mM ZMP|control_equilibrium|False|wt|500uM|cotranscriptional",100.0,1.0662791998199797,8.6
+"ZTPRSW|pfl ZTP Riboswitch, PK5 Mutant, 0 mM ZMP|cotranscriptional|False|PK5|500uM|cotranscriptional",25.0,0.646436590108672,5.2
+"ZTPRSW|pfl ZTP Riboswitch, PK4 Mutant, 0 mM ZMP|cotranscriptional|False|PK4|500uM|cotranscriptional",25.0,1.0398258062005197,7.3
+"ZTPRSW|pfl ZTP Riboswitch, PK5 Mutant, 0 mM ZMP|cotranscriptional|False|PK5|500uM|cotranscriptional",100.0,0.8938773856786231,5.6
+"ZTPRSW|pfl ZTP Riboswitch, PK4 Mutant, 0 mM ZMP|cotranscriptional|False|PK4|500uM|cotranscriptional",100.0,1.1387741511452982,7.2
+YXJA220|yxjA_220_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,100.0,2.5880395687596076,41.5
+YXJA220|yxjA_220_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,25.0,2.0330392697535493,34.0
+YXJA220|yxjA_220_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,100.0,2.588039589256768,35.9
+YXJA220|yxjA_220_EQ|control_equilibrium|False|wt|200uM|SHAPE-Seq,5.0,0.2289536750367015,85.4
+YXJA220|yxjA_220_cotrans|cotranscriptional|False|wt|200uM|SHAPE-Seq,5.0,0.22895367503669484,77.0

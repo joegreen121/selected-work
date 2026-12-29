@@ -1,0 +1,31 @@
+{
+ "dp03:p_pk1_kinetic": {
+  "first_length_p>=0.5": null,
+  "last_length_p>=0.5": null
+ },
+ "dp03:p_pk1_equilibrium": {
+  "first_length_p>=0.5": 64,
+  "last_length_p>=0.5": 80
+ },
+ "dp09:p_pk1_kinetic": {
+  "first_length_p>=0.5": 62,
+  "last_length_p>=0.5": 80
+ },
+ "dp09:p_pk1_equilibrium": {
+  "first_length_p>=0.5": 62,
+  "last_length_p>=0.5": 82
+ },
+ "pkiss:p_pk1_kinetic": {
+  "first_length_p>=0.5": 62,
+  "last_length_p>=0.5": 80
+ },
+ "pkiss:p_pk1_equilibrium": {
+  "first_length_p>=0.5": 62,
+  "last_length_p>=0.5": 82
+ },
+ "literature": {
+  "forms_near": 58,
+  "opened_near": 77,
+  "source": "Watters et al. 2016 doi:10.1038/nsmb.3316 (via Agent 04)"
+ }
+}

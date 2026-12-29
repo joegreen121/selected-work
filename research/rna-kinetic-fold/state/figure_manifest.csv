@@ -1,0 +1,9 @@
+figure_id,path,source_data,script,caption,status
+figure_03,figures/publication/figure_03_structure_benchmark/figure_03.svg,source_data.csv,generate_figure.py,caption.md,done (E-003)
+figure_04,figures/publication/figure_04_cotrans_benchmark/figure_04.svg,source_data.csv,generate_figure.py,caption.md,done (E-007; dev data not blind)
+figure_05,figures/publication/figure_05_kinetic_scenarios/figure_05.svg,source_data.csv,generate_figure.py,caption.md,done (simulated scenarios)
+figure_06,figures/publication/figure_06_calibration/,pending,pending,pending,needs E-006 rerun saving reliability tables
+figure_02,figures/publication/figure_02_dataset/figure_02.svg,source_data_*.csv,generate_figure.py,caption.md,done
+figure_06,figures/publication/figure_06_calibration/figure_06.svg,source_data.csv,generate_figure.py,caption.md,done (E-006b)
+figure_01,figures/publication/figure_01_architecture/figure_01.svg,none (schematic),generate_figure.py,caption.md,done
+figure_07,figures/publication/figure_07_runtime/figure_07.svg,source_data.csv,generate_figure.py,caption.md,done

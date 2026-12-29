@@ -1,0 +1,1008 @@
+{
+ "prereg": "benchmark_preregistration_v2.md",
+ "results": {
+  "spearman_shift0": {
+   "K_kinetic": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": 0.16255215767777237,
+      "ci95": [
+       0.16255215767777237,
+       0.16255215767777237
+      ],
+      "n_profiles": 5,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.16255215767777237,
+        0.16255215767777237
+       ],
+       "20": [
+        0.16255215767777237,
+        0.16255215767777237
+       ],
+       "50": [
+        0.16255215767777237,
+        0.16255215767777237
+       ]
+      }
+     },
+     "SRP_Eco": {
+      "delta": 0.001533334102364466,
+      "ci95": [
+       0.001533334102364466,
+       0.001533334102364466
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.001533334102364466,
+        0.001533334102364466
+       ],
+       "20": [
+        0.001533334102364466,
+        0.001533334102364466
+       ],
+       "50": [
+        0.001533334102364466,
+        0.001533334102364466
+       ]
+      }
+     },
+     "ZTP_Cbe": {
+      "delta": -0.06872551897610507,
+      "ci95": [
+       -0.06872551897610507,
+       -0.06872551897610507
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.06872551897610507,
+        -0.06872551897610507
+       ],
+       "20": [
+        -0.06872551897610507,
+        -0.06872551897610507
+       ],
+       "50": [
+        -0.06872551897610507,
+        -0.06872551897610507
+       ]
+      }
+     },
+     "fluoride_Bce": {
+      "delta": -0.15029538397247136,
+      "ci95": [
+       -0.15029538397247136,
+       -0.15029538397247136
+      ],
+      "n_profiles": 5,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.15029538397247136,
+        -0.15029538397247136
+       ],
+       "20": [
+        -0.15029538397247136,
+        -0.15029538397247136
+       ],
+       "50": [
+        -0.15029538397247136,
+        -0.15029538397247136
+       ]
+      }
+     }
+    },
+    "n_core_groups_passing": 1,
+    "decision_improvement": false,
+    "sign_flip_p": 0.5625,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "H1_macrostate": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": 0.01731738050371781,
+      "ci95": [
+       0.01731738050371781,
+       0.01731738050371781
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.01731738050371781,
+        0.01731738050371781
+       ],
+       "20": [
+        0.01731738050371781,
+        0.01731738050371781
+       ],
+       "50": [
+        0.01731738050371781,
+        0.01731738050371781
+       ]
+      }
+     },
+     "SRP_Eco": {
+      "delta": -0.07461306585093103,
+      "ci95": [
+       -0.07461306585093103,
+       -0.07461306585093103
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.07461306585093103,
+        -0.07461306585093103
+       ],
+       "20": [
+        -0.07461306585093103,
+        -0.07461306585093103
+       ],
+       "50": [
+        -0.07461306585093103,
+        -0.07461306585093103
+       ]
+      }
+     },
+     "ZTP_Cbe": {
+      "delta": -0.07030159411130688,
+      "ci95": [
+       -0.07030159411130688,
+       -0.07030159411130688
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.07030159411130688,
+        -0.07030159411130688
+       ],
+       "20": [
+        -0.07030159411130688,
+        -0.07030159411130688
+       ],
+       "50": [
+        -0.07030159411130688,
+        -0.07030159411130688
+       ]
+      }
+     },
+     "fluoride_Bce": {
+      "delta": -0.03179512543685153,
+      "ci95": [
+       -0.03179512543685153,
+       -0.03179512543685153
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.03179512543685153,
+        -0.03179512543685153
+       ],
+       "20": [
+        -0.03179512543685153,
+        -0.03179512543685153
+       ],
+       "50": [
+        -0.03179512543685153,
+        -0.03179512543685153
+       ]
+      }
+     }
+    },
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": 0.9375,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "K0_kinetic_dwell0": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": 0.17001295694475085,
+      "ci95": [
+       0.17001295694475085,
+       0.17001295694475085
+      ],
+      "n_profiles": 4,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.17001295694475085,
+        0.17001295694475085
+       ],
+       "20": [
+        0.17001295694475085,
+        0.17001295694475085
+       ],
+       "50": [
+        0.17001295694475085,
+        0.17001295694475085
+       ]
+      }
+     },
+     "SRP_Eco": {
+      "delta": -0.06680312028708922,
+      "ci95": [
+       -0.06680312028708922,
+       -0.06680312028708922
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.06680312028708922,
+        -0.06680312028708922
+       ],
+       "20": [
+        -0.06680312028708922,
+        -0.06680312028708922
+       ],
+       "50": [
+        -0.06680312028708922,
+        -0.06680312028708922
+       ]
+      }
+     },
+     "ZTP_Cbe": {
+      "delta": -0.16555361673132335,
+      "ci95": [
+       -0.16555361673132335,
+       -0.16555361673132335
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.16555361673132335,
+        -0.16555361673132335
+       ],
+       "20": [
+        -0.16555361673132335,
+        -0.16555361673132335
+       ],
+       "50": [
+        -0.16555361673132335,
+        -0.16555361673132335
+       ]
+      }
+     },
+     "fluoride_Bce": {
+      "delta": -0.1640919214610938,
+      "ci95": [
+       -0.1640919214610938,
+       -0.1640919214610938
+      ],
+      "n_profiles": 4,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.1640919214610938,
+        -0.1640919214610938
+       ],
+       "20": [
+        -0.1640919214610938,
+        -0.1640919214610938
+       ],
+       "50": [
+        -0.1640919214610938,
+        -0.1640919214610938
+       ]
+      }
+     }
+    },
+    "n_core_groups_passing": 1,
+    "decision_improvement": false,
+    "sign_flip_p": 0.75,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "D1_states_boltzmann": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": 0.16255215767777237,
+      "ci95": [
+       0.16255215767777237,
+       0.16255215767777237
+      ],
+      "n_profiles": 5,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.16255215767777237,
+        0.16255215767777237
+       ],
+       "20": [
+        0.16255215767777237,
+        0.16255215767777237
+       ],
+       "50": [
+        0.16255215767777237,
+        0.16255215767777237
+       ]
+      }
+     },
+     "SRP_Eco": {
+      "delta": 0.001533334102364466,
+      "ci95": [
+       0.001533334102364466,
+       0.001533334102364466
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.001533334102364466,
+        0.001533334102364466
+       ],
+       "20": [
+        0.001533334102364466,
+        0.001533334102364466
+       ],
+       "50": [
+        0.001533334102364466,
+        0.001533334102364466
+       ]
+      }
+     },
+     "ZTP_Cbe": {
+      "delta": -0.06872551897610507,
+      "ci95": [
+       -0.06872551897610507,
+       -0.06872551897610507
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.06872551897610507,
+        -0.06872551897610507
+       ],
+       "20": [
+        -0.06872551897610507,
+        -0.06872551897610507
+       ],
+       "50": [
+        -0.06872551897610507,
+        -0.06872551897610507
+       ]
+      }
+     },
+     "fluoride_Bce": {
+      "delta": -0.15029538397247136,
+      "ci95": [
+       -0.15029538397247136,
+       -0.15029538397247136
+      ],
+      "n_profiles": 5,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.15029538397247136,
+        -0.15029538397247136
+       ],
+       "20": [
+        -0.15029538397247136,
+        -0.15029538397247136
+       ],
+       "50": [
+        -0.15029538397247136,
+        -0.15029538397247136
+       ]
+      }
+     }
+    },
+    "n_core_groups_passing": 1,
+    "decision_improvement": false,
+    "sign_flip_p": 0.5625,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "P4_mfe_footprint": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": 0.16255215767777237,
+      "ci95": [
+       0.16255215767777237,
+       0.16255215767777237
+      ],
+      "n_profiles": 5,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.16255215767777237,
+        0.16255215767777237
+       ],
+       "20": [
+        0.16255215767777237,
+        0.16255215767777237
+       ],
+       "50": [
+        0.16255215767777237,
+        0.16255215767777237
+       ]
+      }
+     },
+     "SRP_Eco": {
+      "delta": 0.06611461773001669,
+      "ci95": [
+       0.06611461773001669,
+       0.06611461773001669
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        0.06611461773001669,
+        0.06611461773001669
+       ],
+       "20": [
+        0.06611461773001669,
+        0.06611461773001669
+       ],
+       "50": [
+        0.06611461773001669,
+        0.06611461773001669
+       ]
+      }
+     },
+     "ZTP_Cbe": {
+      "delta": -0.022820444302004583,
+      "ci95": [
+       -0.022820444302004583,
+       -0.022820444302004583
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.022820444302004583,
+        -0.022820444302004583
+       ],
+       "20": [
+        -0.022820444302004583,
+        -0.022820444302004583
+       ],
+       "50": [
+        -0.022820444302004583,
+        -0.022820444302004583
+       ]
+      }
+     },
+     "fluoride_Bce": {
+      "delta": -0.15977198433842466,
+      "ci95": [
+       -0.15977198433842466,
+       -0.15977198433842466
+      ],
+      "n_profiles": 5,
+      "n_series": 1,
+      "ci_by_block": {
+       "10": [
+        -0.15977198433842466,
+        -0.15977198433842466
+       ],
+       "20": [
+        -0.15977198433842466,
+        -0.15977198433842466
+       ],
+       "50": [
+        -0.15977198433842466,
+        -0.15977198433842466
+       ]
+      }
+     }
+    },
+    "n_core_groups_passing": 2,
+    "decision_improvement": false,
+    "sign_flip_p": 0.4375,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   }
+  },
+  "spearman_shift1": {
+   "K_kinetic": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "H1_macrostate": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "K0_kinetic_dwell0": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "D1_states_boltzmann": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "P4_mfe_footprint": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   }
+  },
+  "auroc_shift0": {
+   "K_kinetic": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": -0.049837962962962924,
+      "ci95": [
+       -0.049837962962962924,
+       -0.049837962962962924
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "SRP_Eco": {
+      "delta": -0.04134259259259262,
+      "ci95": [
+       -0.04134259259259262,
+       -0.04134259259259262
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "ZTP_Cbe": {
+      "delta": -0.09292854498333947,
+      "ci95": [
+       -0.09292854498333947,
+       -0.09292854498333947
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "fluoride_Bce": {
+      "delta": -0.1602546296296296,
+      "ci95": [
+       -0.1602546296296296,
+       -0.1602546296296296
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     }
+    },
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": 1.0,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "H1_macrostate": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": 0.006666666666666654,
+      "ci95": [
+       0.006666666666666654,
+       0.006666666666666654
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "SRP_Eco": {
+      "delta": -0.050208333333333334,
+      "ci95": [
+       -0.050208333333333334,
+       -0.050208333333333334
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "ZTP_Cbe": {
+      "delta": -0.08348759718622734,
+      "ci95": [
+       -0.08348759718622734,
+       -0.08348759718622734
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "fluoride_Bce": {
+      "delta": -0.004189814814814803,
+      "ci95": [
+       -0.004189814814814803,
+       -0.004189814814814803
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     }
+    },
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": 0.875,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "K0_kinetic_dwell0": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": -0.09150462962962959,
+      "ci95": [
+       -0.09150462962962959,
+       -0.09150462962962959
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "SRP_Eco": {
+      "delta": -0.14435185185185187,
+      "ci95": [
+       -0.14435185185185187,
+       -0.14435185185185187
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "ZTP_Cbe": {
+      "delta": -0.17567567567567566,
+      "ci95": [
+       -0.17567567567567566,
+       -0.17567567567567566
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "fluoride_Bce": {
+      "delta": -0.2030787037037037,
+      "ci95": [
+       -0.2030787037037037,
+       -0.2030787037037037
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     }
+    },
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": 1.0,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "D1_states_boltzmann": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": -0.049837962962962924,
+      "ci95": [
+       -0.049837962962962924,
+       -0.049837962962962924
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "SRP_Eco": {
+      "delta": -0.04134259259259262,
+      "ci95": [
+       -0.04134259259259262,
+       -0.04134259259259262
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "ZTP_Cbe": {
+      "delta": -0.09292854498333947,
+      "ci95": [
+       -0.09292854498333947,
+       -0.09292854498333947
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "fluoride_Bce": {
+      "delta": -0.1602546296296296,
+      "ci95": [
+       -0.1602546296296296,
+       -0.1602546296296296
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     }
+    },
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": 1.0,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "P4_mfe_footprint": {
+    "by_group": {
+     "CBAG4P_Cba": {
+      "delta": -0.049837962962962924,
+      "ci95": [
+       -0.049837962962962924,
+       -0.049837962962962924
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "SRP_Eco": {
+      "delta": -0.020509259259259283,
+      "ci95": [
+       -0.020509259259259283,
+       -0.020509259259259283
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "ZTP_Cbe": {
+      "delta": -0.06460570159200296,
+      "ci95": [
+       -0.06460570159200296,
+       -0.06460570159200296
+      ],
+      "n_profiles": 1,
+      "n_series": 1,
+      "ci_by_block": {}
+     },
+     "fluoride_Bce": {
+      "delta": -0.18618055555555557,
+      "ci95": [
+       -0.18618055555555557,
+       -0.18618055555555557
+      ],
+      "n_profiles": 6,
+      "n_series": 1,
+      "ci_by_block": {}
+     }
+    },
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": 1.0,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   }
+  },
+  "auroc_shift1": {
+   "K_kinetic": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "H1_macrostate": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "K0_kinetic_dwell0": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "D1_states_boltzmann": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   },
+   "P4_mfe_footprint": {
+    "by_group": {},
+    "n_core_groups_passing": 0,
+    "decision_improvement": false,
+    "sign_flip_p": NaN,
+    "q2": {
+     "yxjA_Bsu (descriptive)": {
+      "interaction": NaN,
+      "ci95": [
+       NaN,
+       NaN
+      ]
+     }
+    },
+    "q2_pairs_positive_ci": 0
+   }
+  }
+ },
+ "noise_ceiling": {
+  "control|yxjA_Bsu": 0.518,
+  "primary|ZTP_Cbe": 0.914
+ },
+ "positive_control_eqfull_minus_eqfootprint_on_controls": -0.015412111085435803
+}

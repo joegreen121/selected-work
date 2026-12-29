@@ -1,0 +1,167 @@
+rows 11975 transcripts 300
+NaN spearman by predictor: {'H1_macrostate': 0, 'K_kinetic': 5, 'P0_eq_full': 0, 'P1_eq_footprint': 0, 'Pmature_eq_fulllength': 0}
+
+=== ALL (runner-equivalent unpaired): 300 transcripts, 2395 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.3096), 'P1_eq_footprint': np.float64(0.2773), 'K_kinetic': np.float64(0.1927), 'H1_macrostate': np.float64(0.2173), 'Pmature_eq_fulllength': np.float64(0.3171)}
+  H-A P1-P0          mean   -0.0323  CI95% [-0.0396, -0.0252]  n=300
+  H-A P1-P0          median -0.0212  CI95% [-0.0258, -0.0169]  n=300
+  H-B K-P1           mean   -0.0846  CI90% [-0.0926, -0.0767]  n=300
+  H-B K-P1           median -0.0841  CI90% [-0.0912, -0.0749]  n=300
+  H1-P1              mean   -0.0600  CI95% [-0.0682, -0.0516]  n=300
+  H1-P1              median -0.0631  CI95% [-0.0682, -0.0513]  n=300
+  H-D1 P1-Pmature    mean   -0.0398  CI95% [-0.0501, -0.0294]  n=300
+  H-D1 P1-Pmature    median -0.0281  CI95% [-0.0374, -0.0228]  n=300
+  P0-Pmature         mean   -0.0075  CI95% [-0.0150, -0.0001]  n=300
+  P0-Pmature         median -0.0041  CI95% [-0.0121, +0.0030]  n=300
+  K-Pmature          mean   -0.1244  CI95% [-0.1374, -0.1116]  n=300
+  K-Pmature          median -0.1190  CI95% [-0.1288, -0.1039]  n=300
+
+=== ALL (paired within intermediate): 300 transcripts, 2395 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.3096), 'P1_eq_footprint': np.float64(0.2773), 'K_kinetic': np.float64(0.1927), 'H1_macrostate': np.float64(0.2173), 'Pmature_eq_fulllength': np.float64(0.3171)}
+  H-A P1-P0          mean   -0.0323  CI95% [-0.0396, -0.0252]  n=300
+  H-A P1-P0          median -0.0212  CI95% [-0.0258, -0.0169]  n=300
+  H-B K-P1           mean   -0.0844  CI90% [-0.0924, -0.0765]  n=300
+  H-B K-P1           median -0.0841  CI90% [-0.0912, -0.0749]  n=300
+  H1-P1              mean   -0.0600  CI95% [-0.0682, -0.0516]  n=300
+  H1-P1              median -0.0631  CI95% [-0.0682, -0.0513]  n=300
+  H-D1 P1-Pmature    mean   -0.0398  CI95% [-0.0501, -0.0294]  n=300
+  H-D1 P1-Pmature    median -0.0281  CI95% [-0.0374, -0.0228]  n=300
+  P0-Pmature         mean   -0.0075  CI95% [-0.0150, -0.0001]  n=300
+  P0-Pmature         median -0.0041  CI95% [-0.0121, +0.0030]  n=300
+  K-Pmature          mean   -0.1245  CI95% [-0.1374, -0.1116]  n=300
+  K-Pmature          median -0.1190  CI95% [-0.1288, -0.1039]  n=300
+
+Inferred 3' end L vs decile upper edge ceil(k*len/10):
+count    2395.00
+mean       -5.35
+std         2.37
+min       -35.00
+25%        -6.00
+50%        -6.00
+75%        -5.00
+max         0.00
+  share |L-edge|<=2: 0.124  share L==full_len: 0.124
+  intermediates per decile k: {1: 65, 2: 207, 3: 233, 4: 248, 5: 259, 6: 255, 7: 270, 8: 283, 9: 277, 10: 298}
+  frac L/full_len quantiles: {0.0: 0.083, 0.1: 0.19, 0.25: 0.383, 0.5: 0.588, 0.75: 0.79, 0.9: 1.0, 1.0: 1.0}
+  full_len of scored transcripts: {'count': 300.0, 'mean': 356.3, 'std': 160.8, 'min': 64.0, '25%': 237.0, '50%': 360.0, '75%': 495.0, 'max': 600.0}
+  decile width (len/10) median nt: 36.0
+
+=== L <= 0.5 full: 266 transcripts, 1012 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.2751), 'P1_eq_footprint': np.float64(0.2462), 'K_kinetic': np.float64(0.1564), 'H1_macrostate': np.float64(0.1811), 'Pmature_eq_fulllength': np.float64(0.2987)}
+  H-A P1-P0          mean   -0.0289  CI95% [-0.0395, -0.0181]  n=266
+  H-A P1-P0          median -0.0267  CI95% [-0.0372, -0.0161]  n=266
+  H-B K-P1           mean   -0.0899  CI90% [-0.1000, -0.0797]  n=266
+  H-B K-P1           median -0.0866  CI90% [-0.0980, -0.0737]  n=266
+  H1-P1              mean   -0.0651  CI95% [-0.0748, -0.0551]  n=266
+  H1-P1              median -0.0610  CI95% [-0.0717, -0.0475]  n=266
+  H-D1 P1-Pmature    mean   -0.0524  CI95% [-0.0672, -0.0379]  n=266
+  H-D1 P1-Pmature    median -0.0488  CI95% [-0.0630, -0.0332]  n=266
+  P0-Pmature         mean   -0.0235  CI95% [-0.0363, -0.0105]  n=266
+  P0-Pmature         median -0.0148  CI95% [-0.0305, -0.0002]  n=266
+  K-Pmature          mean   -0.1423  CI95% [-0.1587, -0.1255]  n=266
+  K-Pmature          median -0.1471  CI95% [-0.1625, -0.1207]  n=266
+
+=== L <= 0.7 full: 289 transcripts, 1537 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.2929), 'P1_eq_footprint': np.float64(0.2554), 'K_kinetic': np.float64(0.1721), 'H1_macrostate': np.float64(0.193), 'Pmature_eq_fulllength': np.float64(0.3104)}
+  H-A P1-P0          mean   -0.0376  CI95% [-0.0502, -0.0253]  n=289
+  H-A P1-P0          median -0.0245  CI95% [-0.0299, -0.0191]  n=289
+  H-B K-P1           mean   -0.0833  CI90% [-0.0925, -0.0742]  n=289
+  H-B K-P1           median -0.0863  CI90% [-0.0931, -0.0788]  n=289
+  H1-P1              mean   -0.0624  CI95% [-0.0718, -0.0531]  n=289
+  H1-P1              median -0.0605  CI95% [-0.0742, -0.0543]  n=289
+  H-D1 P1-Pmature    mean   -0.0550  CI95% [-0.0710, -0.0399]  n=289
+  H-D1 P1-Pmature    median -0.0407  CI95% [-0.0513, -0.0287]  n=289
+  P0-Pmature         mean   -0.0175  CI95% [-0.0289, -0.0062]  n=289
+  P0-Pmature         median -0.0093  CI95% [-0.0198, -0.0025]  n=289
+  K-Pmature          mean   -0.1383  CI95% [-0.1547, -0.1224]  n=289
+  K-Pmature          median -0.1323  CI95% [-0.1424, -0.1210]  n=289
+
+=== L <= 0.9 full: 300 transcripts, 2097 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.3005), 'P1_eq_footprint': np.float64(0.2678), 'K_kinetic': np.float64(0.1814), 'H1_macrostate': np.float64(0.2058), 'Pmature_eq_fulllength': np.float64(0.3086)}
+  H-A P1-P0          mean   -0.0327  CI95% [-0.0404, -0.0251]  n=300
+  H-A P1-P0          median -0.0233  CI95% [-0.0282, -0.0199]  n=300
+  H-B K-P1           mean   -0.0864  CI90% [-0.0948, -0.0781]  n=300
+  H-B K-P1           median -0.0876  CI90% [-0.0988, -0.0758]  n=300
+  H1-P1              mean   -0.0619  CI95% [-0.0706, -0.0530]  n=300
+  H1-P1              median -0.0599  CI95% [-0.0692, -0.0527]  n=300
+  H-D1 P1-Pmature    mean   -0.0408  CI95% [-0.0523, -0.0293]  n=300
+  H-D1 P1-Pmature    median -0.0317  CI95% [-0.0404, -0.0245]  n=300
+  P0-Pmature         mean   -0.0081  CI95% [-0.0176, +0.0015]  n=300
+  P0-Pmature         median -0.0047  CI95% [-0.0139, +0.0043]  n=300
+  K-Pmature          mean   -0.1271  CI95% [-0.1411, -0.1134]  n=300
+  K-Pmature          median -0.1262  CI95% [-0.1358, -0.1111]  n=300
+
+=== L <= full-50 nt: 269 transcripts, 1814 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.293), 'P1_eq_footprint': np.float64(0.2712), 'K_kinetic': np.float64(0.1778), 'H1_macrostate': np.float64(0.2057), 'Pmature_eq_fulllength': np.float64(0.3065)}
+  H-A P1-P0          mean   -0.0219  CI95% [-0.0295, -0.0144]  n=269
+  H-A P1-P0          median -0.0221  CI95% [-0.0269, -0.0186]  n=269
+  H-B K-P1           mean   -0.0934  CI90% [-0.1029, -0.0842]  n=269
+  H-B K-P1           median -0.0878  CI90% [-0.1010, -0.0808]  n=269
+  H1-P1              mean   -0.0654  CI95% [-0.0754, -0.0558]  n=269
+  H1-P1              median -0.0641  CI95% [-0.0738, -0.0549]  n=269
+  H-D1 P1-Pmature    mean   -0.0353  CI95% [-0.0458, -0.0245]  n=269
+  H-D1 P1-Pmature    median -0.0302  CI95% [-0.0390, -0.0231]  n=269
+  P0-Pmature         mean   -0.0134  CI95% [-0.0226, -0.0040]  n=269
+  P0-Pmature         median -0.0088  CI95% [-0.0179, -0.0024]  n=269
+  K-Pmature          mean   -0.1286  CI95% [-0.1419, -0.1149]  n=269
+  K-Pmature          median -0.1266  CI95% [-0.1347, -0.1123]  n=269
+
+=== L > 0.9 full (last decile): 298 transcripts, 298 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.3581), 'P1_eq_footprint': np.float64(0.3372), 'K_kinetic': np.float64(0.2735), 'H1_macrostate': np.float64(0.2895), 'Pmature_eq_fulllength': np.float64(0.3581)}
+  H-A P1-P0          mean   -0.0209  CI95% [-0.0329, -0.0095]  n=298
+  H-A P1-P0          median -0.0031  CI95% [-0.0071, -0.0002]  n=298
+  H-B K-P1           mean   -0.0644  CI90% [-0.0762, -0.0523]  n=294
+  H-B K-P1           median -0.0530  CI90% [-0.0733, -0.0419]  n=294
+  H1-P1              mean   -0.0477  CI95% [-0.0591, -0.0353]  n=298
+  H1-P1              median -0.0471  CI95% [-0.0574, -0.0361]  n=298
+  H-D1 P1-Pmature    mean   -0.0209  CI95% [-0.0329, -0.0095]  n=298
+  H-D1 P1-Pmature    median -0.0031  CI95% [-0.0071, -0.0002]  n=298
+  P0-Pmature         mean   +0.0000  CI95% [+0.0000, +0.0000]  n=298
+  P0-Pmature         median +0.0000  CI95% [+0.0000, +0.0000]  n=298
+  K-Pmature          mean   -0.0869  CI95% [-0.1041, -0.0703]  n=294
+  K-Pmature          median -0.0640  CI95% [-0.0785, -0.0543]  n=294
+
+=== deciles 1-5: 266 transcripts, 1012 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.2751), 'P1_eq_footprint': np.float64(0.2462), 'K_kinetic': np.float64(0.1564), 'H1_macrostate': np.float64(0.1811), 'Pmature_eq_fulllength': np.float64(0.2987)}
+  H-A P1-P0          mean   -0.0289  CI95% [-0.0395, -0.0181]  n=266
+  H-A P1-P0          median -0.0267  CI95% [-0.0372, -0.0161]  n=266
+  H-B K-P1           mean   -0.0899  CI90% [-0.1000, -0.0797]  n=266
+  H-B K-P1           median -0.0866  CI90% [-0.0980, -0.0737]  n=266
+  H1-P1              mean   -0.0651  CI95% [-0.0748, -0.0551]  n=266
+  H1-P1              median -0.0610  CI95% [-0.0717, -0.0475]  n=266
+  H-D1 P1-Pmature    mean   -0.0524  CI95% [-0.0672, -0.0379]  n=266
+  H-D1 P1-Pmature    median -0.0488  CI95% [-0.0630, -0.0332]  n=266
+  P0-Pmature         mean   -0.0235  CI95% [-0.0363, -0.0105]  n=266
+  P0-Pmature         median -0.0148  CI95% [-0.0305, -0.0002]  n=266
+  K-Pmature          mean   -0.1423  CI95% [-0.1587, -0.1255]  n=266
+  K-Pmature          median -0.1471  CI95% [-0.1625, -0.1207]  n=266
+
+=== deciles 6-10: 300 transcripts, 1383 intermediates
+  transcript-mean rho: {'P0_eq_full': np.float64(0.3256), 'P1_eq_footprint': np.float64(0.3009), 'K_kinetic': np.float64(0.2212), 'H1_macrostate': np.float64(0.2477), 'Pmature_eq_fulllength': np.float64(0.3235)}
+  H-A P1-P0          mean   -0.0248  CI95% [-0.0319, -0.0179]  n=300
+  H-A P1-P0          median -0.0102  CI95% [-0.0149, -0.0068]  n=300
+  H-B K-P1           mean   -0.0789  CI90% [-0.0882, -0.0695]  n=299
+  H-B K-P1           median -0.0807  CI90% [-0.0924, -0.0680]  n=299
+  H1-P1              mean   -0.0532  CI95% [-0.0632, -0.0430]  n=300
+  H1-P1              median -0.0537  CI95% [-0.0631, -0.0427]  n=300
+  H-D1 P1-Pmature    mean   -0.0226  CI95% [-0.0325, -0.0131]  n=300
+  H-D1 P1-Pmature    median -0.0111  CI95% [-0.0188, -0.0061]  n=300
+  P0-Pmature         mean   +0.0022  CI95% [-0.0041, +0.0084]  n=300
+  P0-Pmature         median +0.0000  CI95% [-0.0051, +0.0036]  n=300
+  K-Pmature          mean   -0.1014  CI95% [-0.1155, -0.0874]  n=299
+  K-Pmature          median -0.0923  CI95% [-0.1045, -0.0799]  n=299
+
+Per-decile mean paired differences (intermediate level, descriptive; not independent):
+  k= 1 n= 65  P1-P0 -0.081  P1-Pm -0.155  P0-Pm -0.074  K-P1 -0.092  Pm 0.271
+  k= 2 n=207  P1-P0 -0.064  P1-Pm -0.113  P0-Pm -0.049  K-P1 -0.074  Pm 0.306
+  k= 3 n=233  P1-P0 -0.033  P1-Pm -0.043  P0-Pm -0.010  K-P1 -0.099  Pm 0.305
+  k= 4 n=248  P1-P0 -0.018  P1-Pm -0.032  P0-Pm -0.014  K-P1 -0.109  Pm 0.322
+  k= 5 n=259  P1-P0 -0.006  P1-Pm -0.016  P0-Pm -0.010  K-P1 -0.092  Pm 0.308
+  k= 6 n=255  P1-P0 -0.025  P1-Pm -0.025  P0-Pm -0.000  K-P1 -0.094  Pm 0.324
+  k= 7 n=270  P1-P0 -0.023  P1-Pm -0.023  P0-Pm -0.000  K-P1 -0.079  Pm 0.318
+  k= 8 n=283  P1-P0 -0.030  P1-Pm -0.027  P0-Pm +0.003  K-P1 -0.088  Pm 0.318
+  k= 9 n=277  P1-P0 -0.013  P1-Pm -0.011  P0-Pm +0.003  K-P1 -0.081  Pm 0.318
+  k=10 n=298  P1-P0 -0.021  P1-Pm -0.021  P0-Pm +0.000  K-P1 -0.064  Pm 0.358
+
+scored intermediates per transcript: {'count': 300.0, 'mean': 7.98, 'std': 2.07, 'min': 2.0, '25%': 7.0, '50%': 9.0, '75%': 9.0, 'max': 10.0}  <3: 2
+n_pos per intermediate: {'count': 2395.0, 'mean': 83.6, 'std': 56.2, 'min': 15.0, '25%': 38.0, '50%': 71.0, '75%': 115.0, 'max': 278.0}

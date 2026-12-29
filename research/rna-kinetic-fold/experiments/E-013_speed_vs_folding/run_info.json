@@ -1,0 +1,11 @@
+{
+ "prereg": "reports/validation/E-013_preregistration_speed_vs_folding.md",
+ "git_commit": "e594788bf7df7ea2ab1a43e23c6c857e06e17ec0",
+ "seed": 20261025,
+ "speeds_nt_s": [
+  10.0,
+  40.0,
+  200.0
+ ],
+ "wall_seconds": 1540.8
+}

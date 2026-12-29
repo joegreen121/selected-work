@@ -1,0 +1,4 @@
+start
+serial == concurrent (same seed) per sequence: [True, True, True, True, False, False]
+serial repeat identical: True
+5 x 3000-nt predictions: codes [200, 200, 200, 200, 200] wall 293s; /api/health latency max 97.60s median 0.007s n=81

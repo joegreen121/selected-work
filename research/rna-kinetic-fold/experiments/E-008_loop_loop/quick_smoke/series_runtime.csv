@@ -1,0 +1,6 @@
+series,seconds,removed_mass_total
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",0.5,0.2607
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|wt|TECprobe-VL|biotin-SAv|MaP",0.6,0.3827
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",0.6,0.1832
+YXJA135|yxjA_135_EQ|control_equilibrium|wt|SHAPE-Seq|Gln111|RT-stop,15.8,23.379
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|wt|TECprobe-SL|biotin-SAv|MaP",28.3,19.1545

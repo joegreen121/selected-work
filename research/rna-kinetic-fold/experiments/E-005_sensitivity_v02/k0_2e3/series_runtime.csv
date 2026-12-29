@@ -1,0 +1,33 @@
+series,seconds,removed_mass_total
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|M18|cotranscriptional|Gln111|RT-stop",26.8,0.7585
+"CRCBFL|Bacillus cereus crcB fluoride riboswitch, cotranscriptionally folded, 0 mM fluoride|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",46.3,1.4053
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|M19|cotranscriptional|Gln111|RT-stop",24.5,0.8336
+"SRP21CR|SRP RNA U21C, C22U, G93A, E. coli|cotranscriptional|U21C, C22U, G93A|cotranscriptional|unknown|RT-stop",54.9,0.8977
+"ZTPRSW|pfl ZTP Riboswitch, PK4 Mutant, 0 mM ZMP|cotranscriptional|PK4|cotranscriptional|biotin-SAv|RT-stop",55.9,0.2381
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, Equilibrium Refolded, 0 mM ZMP|control_equilibrium|wt|cotranscriptional|biotin-SAv|RT-stop",59.1,0.3306
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop",59.4,0.3306
+"SRPECLI|SRP RNA, E. coli|control_equilibrium|wt|cotranscriptional|Gln111|RT-stop",60.0,1.1327
+"SRPECLI|SRP RNA, E. coli|cotranscriptional|wt|cotranscriptional|Gln111|RT-stop",60.0,1.1327
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|M20|cotranscriptional|Gln111|RT-stop",22.4,0.8522
+"SRPU21C|SRP RNA U21C, E. coli|cotranscriptional|U21C|cotranscriptional|unknown|RT-stop",69.4,1.2816
+"ZTPRSW|pfl ZTP Riboswitch, PK5 Mutant, 0 mM ZMP|cotranscriptional|PK5|cotranscriptional|biotin-SAv|RT-stop",70.7,0.2504
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|M21|cotranscriptional|Gln111|RT-stop",24.7,0.8337
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|M22|cotranscriptional|Gln111|RT-stop",26.0,0.7281
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|M23|cotranscriptional|Gln111|RT-stop",25.9,0.7282
+"FLUORSW|Fluoride Riboswitch, B. cereus, 1xBiotin DNA Template, 0 mM NaF|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop",23.9,0.6272
+"FLUORSW|Fluoride Riboswitch, B. cereus, 2xBiotin DNA Template, 0 mM NaF|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop",23.5,0.6272
+"FLUORSW|Fluoride Riboswitch, B. cereus, 4xBiotin DNA Template, 0 mM NaF|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop",23.6,0.6272
+"FLUORSW|Fluoride Riboswitch, B. cereus|cotranscriptional|wt|cotranscriptional|Gln111|RT-stop",25.2,0.7408
+"PFLZTP|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",114.1,1.6866
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, cotranscriptionally folded, 0 uM ppGpp|cotranscriptional|wt|TECprobe-ML|biotin-SAv|MaP",124.6,2.7025
+"CBAG4P|Clostridiales bacterium oral taxon 876 str. F0540 ppGpp riboswitch, equilibrium refolded, 0 uM ppGpp|control_equilibrium|wt|TECprobe-ML|biotin-SAv|MaP",125.7,2.7025
+"ECOSRP|E. coli signal recognition particle RNA, cotranscriptionally folded|cotranscriptional|wt|TECprobe-VL|biotin-SAv|MaP",147.7,1.8916
+"ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP, SSIV RT|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop",82.5,0.3929
+YXJA135|yxjA_135_cotrans|cotranscriptional|wt|SHAPE-Seq|Gln111|RT-stop,78.7,1.0299
+YXJA135|yxjA_135_EQ|control_equilibrium|wt|SHAPE-Seq|Gln111|RT-stop,79.7,1.0299
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|wt|TECprobe-SL|biotin-SAv|MaP",97.0,1.4519
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 500 uM NTPs|cotranscriptional|wt|TECprobe-SL|biotin-SAv|MaP",94.5,1.4519
+YXJA160|yxjA_160_EQ|control_equilibrium|wt|SHAPE-Seq|Gln111|RT-stop,96.5,1.1231
+YXJA160|yxjA_160_cotrans|cotranscriptional|wt|SHAPE-Seq|Gln111|RT-stop,95.4,1.1231
+YXJA220|yxjA_220_EQ|control_equilibrium|wt|SHAPE-Seq|Gln111|RT-stop,150.3,1.4894
+YXJA220|yxjA_220_cotrans|cotranscriptional|wt|SHAPE-Seq|Gln111|RT-stop,149.5,1.4894

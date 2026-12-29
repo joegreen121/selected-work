@@ -1,0 +1,9 @@
+# Pinned because the newest releases have no wheels for Python 3.9 on Windows:
+# greenlet dropped its cp39 wheel after 3.1.1, and building it needs MSVC.
+# playwright 1.49.1 is the last line that pairs with that greenlet.
+greenlet==3.1.1
+playwright==1.49.1
+# Everything below ships wheels for 3.9+ and any recent version is fine.
+httpx>=0.27
+lxml>=5.0
+PyMuPDF>=1.24

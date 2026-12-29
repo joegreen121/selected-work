@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to config.json and set contact_email. Crossref and Unpaywall ask for a real address as the condition for using their fast pools; nothing else receives it.",
+  "contact_email": "you@example.org",
+  "host_gap": 6.0,
+  "api_host_gap": 1.1,
+  "jitter": 0.45,
+  "daily_cap": 120,
+  "browser_channel": "chrome",
+  "headless": false,
+  "viewport": [1440, 900],
+  "page_timeout": 45.0,
+  "challenge_wait": 150.0,
+  "read_pages": true,
+  "skim": true,
+  "max_read_seconds": 22.0
+}

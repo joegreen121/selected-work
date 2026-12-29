@@ -1,0 +1,27 @@
+# Recreate: conda env create -p .env -f environment.yml && .env/python.exe -m pip install -e .
+name: rnakf
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - fastapi
+  - uvicorn
+  - httpx
+  - pytest
+  - pyyaml
+  - requests
+  # MKL 2026.1 crashes on BLAS calls on the dev machine (0xC06D007F); pin OpenBLAS (decision D-002)
+  - libblas=*=*openblas
+  - liblapack=*=*openblas
+  - pip
+  - pip:
+      - ViennaRNA==2.7.2
+      - python-multipart
+      - drtransformer==1.0  # benchmark comparator only
+      - pyfaidx
+      - tabulate
+      - openpyxl

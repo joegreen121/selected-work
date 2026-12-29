@@ -1,0 +1,51 @@
+id,type,title,link,note
+Jonkers2014,paper,Genome-wide dynamics of Pol II elongation and its interplay with promoter proximal pausing chromatin and exons,https://doi.org/10.7554/eLife.02407,PMID 24843027; PMC4001325; GEO GSE48895; mESC GRO-seq FP/Trp; rates 0.5/1.8/2.4 kb/min; pause half-life 6.9 min; exon delay 23-37 s
+Fuchs2014,paper,4sUDRB-seq: measuring genomewide transcriptional elongation rates and initiation frequencies within cells,https://doi.org/10.1186/gb-2014-15-5-r69,PMID 24887486; PMC4072947; GEO GSE57116 (velocity.xlsx); HeLa ~3.5 kb/min (2-6)
+Veloso2014,paper,Rate of elongation by RNA polymerase II is associated with specific gene features and epigenetic modifications,https://doi.org/10.1101/gr.171405.113,PMID 24714810; PMC4032854; GEO GSE55534; BruDRB-seq median ~1.5 kb/min; 5 lines 1.25-1.75
+Danko2013,paper,Signaling pathways differentially affect RNA polymerase II initiation pausing and elongation rate in cells,https://doi.org/10.1016/j.molcel.2013.02.015,PMID 23523369; PMC3640649; GEO GSE41323 GSE41324 (and GSE27463); MCF-7 median 2.1; AC16 2.80 kb/min
+Singh2009,paper,Rates of in situ transcription and splicing in large human genes,https://doi.org/10.1038/nsmb.1666,PMID 19820712; PMC2783620; ~3.8 kb/min DRB qRT-PCR
+Darzacq2007,paper,In vivo dynamics of RNA polymerase II transcription,https://doi.org/10.1038/nsmb1280,PMID 17676063; 4.3 kb/min live-cell
+Boireau2007,paper,The transcriptional cycle of HIV-1 in real-time and live cells,https://doi.org/10.1083/jcb.200706018,PMID 17954611; ~1.9 kb/min
+Maiuri2011,paper,Fast transcription rates of RNA polymerase II in human cells,https://doi.org/10.1038/embor.2011.196,PMID 22015688; >50 kb/min outlier (excluded)
+Coulon2014,paper,Kinetic competition during the transcription cycle results in stochastic RNA processing,https://doi.org/10.7554/eLife.03939,PMID 25271374; PMC4210818; U2-OS 2.60+-0.16 kb/min; camptothecin 1.44; 3-prime dwell 116 s
+Tantale2016,paper,A single-molecule view of transcription reveals convoys of RNA polymerases and multi-scale bursting,https://doi.org/10.1038/ncomms12248,PMID 27461529; PMC4974459; HeLa HIV-1 4.1 kb/min
+Wan2021,paper,Dynamic imaging of nascent RNA reveals general principles of transcription dynamics and stochastic splice site selection,https://doi.org/10.1016/j.cell.2021.04.012,PMID 33979654; PMC8183334; GEO GSE134377; 1.8+-0.5 and 2.1+-0.4 kb/min
+Fukaya2017,paper,Rapid rates of Pol II elongation in the Drosophila embryo,https://doi.org/10.1016/j.cub.2017.03.069,PMID 28457866; 2.4-3.0 kb/min
+Hocine2013,paper,Single-molecule analysis of gene expression using two-color RNA labeling in live yeast,https://doi.org/10.1038/nmeth.2305,PMID 23263691; PMC3899799; 25+-2 nt/s; 14-61 nt/s cell-to-cell
+Larson2011,paper,Real-time observation of transcription initiation and elongation on an endogenous yeast gene,https://doi.org/10.1126/science.1202142,PMID 21512033; threefold cell-cycle variation
+MasonStruhl2005,paper,Distinction and relationship between elongation rate and processivity of RNA polymerase II in vivo,https://doi.org/10.1016/j.molcel.2005.02.017,PMID 15780939; 33 nt/s value is SECONDARY (quoted by Oesterreich 2016)
+Gressel2017,paper,CDK9-dependent RNA polymerase II pausing controls transcription initiation,https://doi.org/10.7554/eLife.29736,PMID 28994650; PMC5669633; GEO GSE96056; Raji TT-seq mean 2.7 median 2.4 kbp/min; pause durations minutes
+Gressel2019,paper,The pause-initiation limit restricts transcription activation in human cells,https://doi.org/10.1038/s41467-019-11536-8,PMID 31399571; PMC6689055; GEO GSE123980; K562 heat shock
+Maslon2019,paper,A slow transcription rate causes embryonic lethality and perturbs kinetic coupling of neuronal genes,https://doi.org/10.15252/embj.2018101244,PMID 30988016; PMC6484407; GEO GSE127741; mESC 2.45 vs 1.78 kb/min (R749H)
+Fong2014,paper,Pre-mRNA splicing is facilitated by an optimal RNA polymerase II elongation rate,https://doi.org/10.1101/gad.252106.114,PMID 25452276; PMC4248296; GEO GSE63375; HEK293 WT 1.7 R749H 0.5 E1126G 1.9 kb/min
+delaMata2003,paper,A slow RNA polymerase II affects alternative splicing in vivo,https://doi.org/10.1016/j.molcel.2003.08.001,PMID 14536091; C4/R749H origin
+Sheridan2019,paper,Widespread backtracking by RNA Pol II is a major effector of gene activation 5-prime pause release termination and transcription elongation rate,https://doi.org/10.1016/j.molcel.2018.10.031,PMID 30503775; PMC6320282; GEO GSE120201; TFIIS-DN halves rate
+Saponaro2014,paper,RECQL5 controls transcript elongation and suppresses genome instability associated with transcription stress,https://doi.org/10.1016/j.cell.2014.03.048,PMID 24836610; PMC4032574; GEO GSE49134; HEK293 median 3.13 -> 3.96 kb/min
+Zumer2021,paper,Two distinct mechanisms of RNA polymerase II elongation stimulation in vivo,https://doi.org/10.1016/j.molcel.2021.05.028,PMID 34146481; abstract only; GEO accession NOT verified
+Debes2023,paper,Ageing-associated changes in transcriptional elongation influence longevity,https://doi.org/10.1038/s41586-023-05922-y,PMID 37046086; PMC10132977; GEO GSE102537 GSE92486; proxy (intronic slope)
+Churchman2011,paper,Nascent transcript sequencing visualizes transcription at nucleotide resolution,https://doi.org/10.1038/nature09652,PMID 21248844; yeast NET-seq
+Mayer2015,paper,Native elongating transcript sequencing reveals human transcriptional activity at nucleotide resolution,https://doi.org/10.1016/j.cell.2015.03.010,PMID 25910208; PMC4528962; GEO GSE61332; exon-boundary pauses
+Nojima2015,paper,Mammalian NET-Seq reveals genome-wide nascent transcription coupled to RNA processing,https://doi.org/10.1016/j.cell.2015.03.027,PMID 25910207; mNET-seq method
+Kwak2013,paper,Precise maps of RNA polymerase reveal how promoters direct initiation and pausing,https://doi.org/10.1126/science.1229386,PMID 23430654; PRO-seq method
+Gajos2021,paper,Conserved DNA sequence features underlie pervasive RNA polymerase pausing,https://doi.org/10.1093/nar/gkab208,PMID 33788942; PMC8096220; GEO GSE162857; pauses every 3-30 kb; 25% within 40 nt of splice sites
+Oesterreich2016,paper,Splicing of nascent RNA coincides with intron exit from RNA polymerase II,https://doi.org/10.1016/j.cell.2016.02.045,PMID 27020755; PMC4826323; GEO GSE70908; 15 nt protected; splicing >=24 nt past 3SS
+Oesterreich2010,paper,Global analysis of nascent RNA reveals transcriptional pausing in terminal exons,https://doi.org/10.1016/j.molcel.2010.11.004,PMID 21095587; yeast terminal exon pausing
+Steurer2018,paper,Live-cell analysis of endogenous GFP-RPB1 uncovers rapid turnover of initiating and promoter-paused RNA Polymerase II,https://doi.org/10.1073/pnas.1717920115,PMID 29632207; paused 42 s
+Krebs2017,paper,Genome-wide single-molecule footprinting reveals high RNA polymerase II turnover at paused promoters,https://doi.org/10.1016/j.molcel.2017.06.027,PMID 28735898
+ShaoZeitlinger2017,paper,Paused RNA polymerase II inhibits new transcriptional initiation,https://doi.org/10.1038/ng.3867,PMID 28504701; abstract only (no durations used)
+Dangkulwanich2013,paper,Complete dissection of transcription elongation reveals slow translocation of RNA polymerase II in a linear ratchet mechanism,https://doi.org/10.7554/eLife.00971,PMID 24066225; PMC3778554; Vmax 25 nt/s; pause density 0.0156/bp; k0 1.3/s
+Galburt2007,paper,Backtracking determines the force sensitivity of RNAP II in a factor-dependent manner,https://doi.org/10.1038/nature05701,PMID 17361130; t^-3/2 pause durations
+Depken2009,paper,The origin of short transcriptional pauses,https://doi.org/10.1016/j.bpj.2008.12.3918,PMID 19289045
+Hodges2009,paper,Nucleosomal fluctuations govern the transcription dynamics of RNA polymerase II,https://doi.org/10.1126/science.1172926,PMID 19644123
+Zamft2012,paper,Nascent RNA structure modulates the transcriptional dynamics of RNA polymerases,https://doi.org/10.1073/pnas.1205063109,PMID 22615360
+Braberg2013,paper,From structure to systems: high-resolution quantitative genetic analysis of RNA polymerase II,https://doi.org/10.1016/j.cell.2013.07.033,PMID 23932120; yeast rpb1 fast/slow mutants
+Kaplan2008,paper,The RNA polymerase II trigger loop functions in substrate selection and is directly targeted by alpha-amanitin,https://doi.org/10.1016/j.molcel.2008.04.023,PMID 18538653
+Andrecka2008,paper,Single-molecule tracking of mRNA exiting from RNA polymerase II,https://doi.org/10.1073/pnas.0703815105,PMID 18162559; PMC2224174; exit tunnel; dock at 26-29 nt
+Kettenberger2004,paper,Complete RNA polymerase II elongation complex structure and its interactions with NTP and TFIIS,https://doi.org/10.1016/j.molcel.2004.11.040,PMID 15610738
+Bernecky2016,paper,Structure of transcribing mammalian RNA polymerase II,https://doi.org/10.1038/nature16482,PMID 26789250
+Vos2018,paper,Structure of activated transcription complex Pol II-DSIF-PAF-SPT6,https://doi.org/10.1038/s41586-018-0440-4,PMID 30135578; DSIF RNA clamp
+Gu1996,paper,Increased accommodation of nascent RNA in a product site on RNA polymerase II during arrest,https://doi.org/10.1073/pnas.93.14.6935,PMID 8692922; 17-19 nt protected; 27 nt arrested
+Rice1991,paper,Footprinting analysis of mammalian RNA polymerase II along its transcript: an alternative view of transcription elongation,https://doi.org/10.1073/pnas.88.10.4245,PMID 1709738; ~24 nt at low RNase
+Komissarova1998,paper,Functional topography of nascent RNA in elongation intermediates of RNA polymerase,https://doi.org/10.1073/pnas.95.25.14699,PMID 9843952; E. coli 14-16 nt
+GEO_rate_tables,dataset,Downloaded gene-level rate tables (GSE57116 GSE41323 GSE41324 GSM1338762/66/69/71/73),data/raw/pol2_elongation_rates_geo/,sha256 in state/data_manifest.csv; retrieved 2026-10-16
+fit_script,file,fit_rate_distributions.py,agents/02_transcription_kinetics/fit_rate_distributions.py,output rate_fit_results.txt

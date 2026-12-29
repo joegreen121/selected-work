@@ -1,0 +1,23 @@
+{
+ "rnakf": "0.2.0",
+ "ViennaRNA": "2.7.2",
+ "python": "3.11.17",
+ "prereg": "reports/validation/benchmark_preregistration_v2.md",
+ "data": "<repo>\\rna-kinetic-fold\\data\\benchmarks\\cotrans_probing_v2",
+ "quick": false,
+ "v_nt_per_s": 15.0,
+ "opts": {
+  "max_states": 4,
+  "k0": 200000.0,
+  "skip_h1": true,
+  "skip_eq": true,
+  "skip_drt": false,
+  "drt_mode": "per_length_dwell",
+  "drt_k0": 200000.0,
+  "pk_models": [],
+  "pk_only": false
+ },
+ "n_series": 32,
+ "n_rows": 12606,
+ "wall_seconds": 701.0
+}

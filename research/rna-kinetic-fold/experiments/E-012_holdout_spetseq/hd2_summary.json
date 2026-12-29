@@ -1,0 +1,10 @@
+{
+ "n_transcripts": 295,
+ "full_minus_intermediate_mean": 0.022105965660327246,
+ "ci95": [
+  0.01271429204508148,
+  0.0317082814181838
+ ],
+ "median": 0.020303099936903574,
+ "prediction": "positive (mature profile better predicted by full-length equilibrium)"
+}

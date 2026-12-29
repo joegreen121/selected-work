@@ -1,0 +1,139 @@
+rows 14761 sets/groups {('primary', 'CBAG4P_Cba_DMS'): 1, ('primary', 'ZTP_Cbe_DMS'): 1, ('primary', 'fluoride_Bce_DMS'): 1, ('primary', 'glycine_Bsu'): 1, ('secondary', 'CBAG4P_Cba_DMS'): 1, ('secondary', 'glycine_Bsu'): 6}
+
+== Primary glycine WT: n lengths 192 range 44 263
+mean Spearman per predictor:
+ predictor
+D1_states_boltzmann    0.5637
+H1_macrostate          0.5968
+K0_kinetic_dwell0      0.5713
+K_kinetic              0.5839
+Kpk_pkiss              0.5759
+P0_eq_full             0.5313
+P1_eq_footprint        0.5472
+P1pk_pkiss             0.5224
+P4_mfe_footprint       0.4766
+median Spearman per predictor:
+ predictor
+D1_states_boltzmann    0.6558
+H1_macrostate          0.7074
+K0_kinetic_dwell0      0.6687
+K_kinetic              0.6896
+Kpk_pkiss              0.6668
+P0_eq_full             0.6111
+P1_eq_footprint        0.6325
+P1pk_pkiss             0.6066
+P4_mfe_footprint       0.5861
+
+P1_eq_footprint - P0_eq_full: mean +0.0159 median +0.0135 frac>0 0.55 acf1 0.79 acf10 0.02 n_eff~30.2 (of 192)
+   MBB10: 95% [-0.0084, +0.0409] 90% [-0.0045, +0.0365] p2~0.2012
+   MBB20: 95% [-0.0087, +0.0412] 90% [-0.0045, +0.0370] p2~0.2112
+   MBB30: 95% [-0.0093, +0.0429] 90% [-0.0056, +0.0382] p2~0.2324
+   MBB50: 95% [-0.0063, +0.0381] 90% [-0.0032, +0.0351] p2~0.1784
+   NOB30: 95% [-0.0097, +0.0439] 90% [-0.0060, +0.0397]
+
+K_kinetic - P1_eq_footprint: mean +0.0367 median +0.0390 frac>0 0.79 acf1 0.75 acf10 0.10 n_eff~26.0 (of 192)
+   MBB10: 95% [+0.0147, +0.0569] 90% [+0.0181, +0.0536] p2~0.0008
+   MBB20: 95% [+0.0119, +0.0606] 90% [+0.0158, +0.0568] p2~0.0020
+   MBB30: 95% [+0.0124, +0.0606] 90% [+0.0162, +0.0571] p2~0.0012
+   MBB50: 95% [+0.0150, +0.0614] 90% [+0.0176, +0.0574] p2~0.0000
+   NOB30: 95% [+0.0132, +0.0590] 90% [+0.0169, +0.0570]
+
+H1_macrostate - P1_eq_footprint: mean +0.0496 median +0.0427 frac>0 0.82 acf1 0.81 acf10 0.15 n_eff~23.3 (of 192)
+   MBB10: 95% [+0.0325, +0.0674] 90% [+0.0352, +0.0646] p2~0.0000
+   MBB20: 95% [+0.0304, +0.0690] 90% [+0.0333, +0.0659] p2~0.0000
+   MBB30: 95% [+0.0297, +0.0707] 90% [+0.0331, +0.0675] p2~0.0000
+   MBB50: 95% [+0.0339, +0.0694] 90% [+0.0355, +0.0658] p2~0.0000
+   NOB30: 95% [+0.0301, +0.0693] 90% [+0.0330, +0.0660]
+
+K0_kinetic_dwell0 - P1_eq_footprint: mean +0.0241 median +0.0267 frac>0 0.69 acf1 0.73 acf10 -0.01 n_eff~43.9 (of 192)
+   MBB10: 95% [+0.0043, +0.0436] 90% [+0.0073, +0.0405] p2~0.0188
+   MBB20: 95% [+0.0040, +0.0434] 90% [+0.0071, +0.0405] p2~0.0164
+   MBB30: 95% [+0.0061, +0.0419] 90% [+0.0088, +0.0390] p2~0.0084
+   MBB50: 95% [+0.0092, +0.0393] 90% [+0.0113, +0.0371] p2~0.0000
+   NOB30: 95% [+0.0085, +0.0423] 90% [+0.0107, +0.0390]
+
+D1_states_boltzmann - P1_eq_footprint: mean +0.0165 median +0.0165 frac>0 0.68 acf1 0.65 acf10 -0.05 n_eff~54.9 (of 192)
+   MBB10: 95% [+0.0011, +0.0309] 90% [+0.0038, +0.0285] p2~0.0376
+   MBB20: 95% [+0.0009, +0.0291] 90% [+0.0036, +0.0273] p2~0.0424
+   MBB30: 95% [+0.0040, +0.0271] 90% [+0.0063, +0.0255] p2~0.0088
+   MBB50: 95% [+0.0071, +0.0244] 90% [+0.0088, +0.0234] p2~0.0000
+   NOB30: 95% [+0.0064, +0.0253] 90% [+0.0083, +0.0240]
+
+P4_mfe_footprint - P1_eq_footprint: mean -0.0706 median -0.0473 frac>0 0.34 acf1 0.86 acf10 0.12 n_eff~10.6 (of 192)
+   MBB10: 95% [-0.1259, -0.0166] 90% [-0.1171, -0.0260] p2~0.0076
+   MBB20: 95% [-0.1332, -0.0100] 90% [-0.1235, -0.0186] p2~0.0216
+   MBB30: 95% [-0.1359, -0.0089] 90% [-0.1258, -0.0177] p2~0.0228
+   MBB50: 95% [-0.1395, +0.0009] 90% [-0.1298, -0.0087] p2~0.0540
+   NOB30: 95% [-0.1375, -0.0047] 90% [-0.1278, -0.0162]
+
+P1pk_pkiss - P1_eq_footprint: mean -0.0248 median -0.0244 frac>0 0.23 acf1 0.41 acf10 -0.01 n_eff~58.2 (of 192)
+   MBB10: 95% [-0.0361, -0.0137] 90% [-0.0343, -0.0156] p2~0.0000
+   MBB20: 95% [-0.0357, -0.0142] 90% [-0.0340, -0.0157] p2~0.0000
+   MBB30: 95% [-0.0351, -0.0150] 90% [-0.0331, -0.0163] p2~0.0000
+   MBB50: 95% [-0.0339, -0.0161] 90% [-0.0326, -0.0174] p2~0.0000
+   NOB30: 95% [-0.0348, -0.0161] 90% [-0.0331, -0.0165]
+
+Kpk_pkiss - P1_eq_footprint: mean +0.0287 median +0.0279 frac>0 0.69 acf1 0.64 acf10 -0.09 n_eff~39.0 (of 192)
+   MBB10: 95% [+0.0110, +0.0467] 90% [+0.0139, +0.0440] p2~0.0024
+   MBB20: 95% [+0.0102, +0.0462] 90% [+0.0133, +0.0432] p2~0.0036
+   MBB30: 95% [+0.0116, +0.0455] 90% [+0.0140, +0.0431] p2~0.0016
+   MBB50: 95% [+0.0145, +0.0402] 90% [+0.0170, +0.0389] p2~0.0004
+   NOB30: 95% [+0.0149, +0.0398] 90% [+0.0173, +0.0388]
+
+K_kinetic - P0_eq_full: mean +0.0526 median +0.0500 frac>0 0.77 acf1 0.81 acf10 0.17 n_eff~16.0 (of 192)
+   MBB10: 95% [+0.0263, +0.0787] 90% [+0.0306, +0.0745] p2~0.0000
+   MBB20: 95% [+0.0243, +0.0834] 90% [+0.0289, +0.0782] p2~0.0000
+   MBB30: 95% [+0.0236, +0.0851] 90% [+0.0275, +0.0802] p2~0.0004
+   MBB50: 95% [+0.0223, +0.0855] 90% [+0.0266, +0.0797] p2~0.0000
+   NOB30: 95% [+0.0205, +0.0877] 90% [+0.0250, +0.0816]
+
+H1_macrostate - K_kinetic: mean +0.0129 median +0.0109 frac>0 0.71 acf1 0.59 acf10 -0.06 n_eff~74.7 (of 192)
+   MBB10: 95% [+0.0051, +0.0216] 90% [+0.0063, +0.0200] p2~0.0008
+   MBB20: 95% [+0.0061, +0.0210] 90% [+0.0070, +0.0196] p2~0.0000
+   MBB30: 95% [+0.0063, +0.0200] 90% [+0.0074, +0.0187] p2~0.0000
+   MBB50: 95% [+0.0064, +0.0196] 90% [+0.0072, +0.0186] p2~0.0000
+   NOB30: 95% [+0.0072, +0.0211] 90% [+0.0079, +0.0194]
+
+H-B TOST (90% MBB30 CI inside (-0.03, 0.03)): False | CI entirely > +0.03 (kinetic gain by prereg): False | 95% CI entirely > +0.03: False
+
+Holm-adjusted (8 primary-series contrasts vs P1/P0, MBB30 two-sided bootstrap p):
+   P1_eq_footprint - P0_eq_full             p 0.2324 holm 0.2324
+   K_kinetic - P1_eq_footprint              p 0.0012 holm 0.0072
+   H1_macrostate - P1_eq_footprint          p 0.0000 holm 0.0000
+   K0_kinetic_dwell0 - P1_eq_footprint      p 0.0084 holm 0.0336
+   D1_states_boltzmann - P1_eq_footprint    p 0.0088 holm 0.0336
+   P4_mfe_footprint - P1_eq_footprint       p 0.0228 holm 0.0456
+   P1pk_pkiss - P1_eq_footprint             p 0.0000 holm 0.0000
+   Kpk_pkiss - P1_eq_footprint              p 0.0016 holm 0.0080
+
+K-P1 and P1-P0 by length bin (mean, n):
+             K-P1  P1-P0   n     P1      K
+(0, 80]     0.002 -0.009  37  0.126  0.128
+(80, 120]   0.043  0.011  40  0.610  0.652
+(120, 160]  0.074  0.041  40  0.640  0.713
+(160, 200]  0.048 -0.020  40  0.665  0.712
+(200, 240]  0.006  0.050  31  0.688  0.695
+(240, 300]  0.057  0.140   4  0.618  0.676
+
+== Per-series estimates (mean over lengths; MBB30 95% CI), all sets/groups
+      set            group      mutant   n    P0    P1     K  P1-P0           P1-P0_ci   K-P1            K-P1_ci  H1-P1           H1-P1_ci
+  primary   CBAG4P_Cba_DMS          wt  92 0.592 0.609 0.665  0.017 [-0.0317, +0.0706]  0.056 [+0.0334, +0.0860]  0.001 [-0.0318, +0.0276]
+  primary      ZTP_Cbe_DMS          wt  81 0.499 0.600 0.591  0.101 [+0.0021, +0.1826] -0.009 [-0.0401, +0.0143] -0.008 [-0.0402, +0.0176]
+  primary fluoride_Bce_DMS          wt  37 0.640 0.717 0.698  0.077 [-0.0116, +0.1975] -0.019 [-0.0320, -0.0047]  0.006 [-0.0001, +0.0112]
+  primary      glycine_Bsu          wt 192 0.531 0.547 0.584  0.016 [-0.0089, +0.0424]  0.037 [+0.0121, +0.0615]  0.050 [+0.0299, +0.0704]
+secondary   CBAG4P_Cba_DMS        C69A  92 0.605 0.616 0.663  0.011 [-0.0416, +0.0724]  0.047 [+0.0249, +0.0743] -0.008 [-0.0347, +0.0204]
+secondary      glycine_Bsu  A75U, A76G 192 0.462 0.487 0.439  0.025 [-0.0043, +0.0585] -0.048 [-0.0792, -0.0119] -0.034 [-0.0693, -0.0001]
+secondary      glycine_Bsu        A76G 192 0.515 0.533 0.571  0.018 [-0.0168, +0.0541]  0.038 [+0.0070, +0.0740]  0.041 [+0.0111, +0.0752]
+secondary      glycine_Bsu       U179G 192 0.554 0.560 0.592  0.006 [-0.0141, +0.0311]  0.032 [+0.0082, +0.0572]  0.045 [+0.0258, +0.0653]
+secondary      glycine_Bsu        U81G 192 0.529 0.537 0.491  0.007 [-0.0111, +0.0271] -0.046 [-0.0831, -0.0087] -0.037 [-0.0723, +0.0014]
+secondary      glycine_Bsu U81G, U179G 192 0.542 0.547 0.490  0.005 [-0.0123, +0.0244] -0.057 [-0.0963, -0.0172] -0.044 [-0.0766, -0.0079]
+secondary      glycine_Bsu    delta P0 182 0.613 0.651 0.710  0.038 [+0.0077, +0.0673]  0.060 [+0.0247, +0.0979]  0.081 [+0.0555, +0.1080]
+
+glycine variants (6 series): mean over series K-P1 -0.0035, P1-P0 0.0166; series with K-P1>0: 3/6
+glycine WT + variants (7 series): mean K-P1 0.0023 (sd 0.0500), P1-P0 0.0165 (sd 0.0119)
+
+== Independent re-derivation of P0/P1 scores on glycine WT
+BSUGLY_DMS_0001 rows 265 ligand any False mutant ['wt'] quality {'ok': 216, 'flagged_low_by_depositor': 49} F [18] [20]
+BSUGLY no-ligand ok files/mutants: {'BSUGLY_DMS_0001.rdat': 'wt', 'BSUGLY_DMS_0003.rdat': 'U81G, U179G', 'BSUGLY_DMS_0005.rdat': 'U81G', 'BSUGLY_DMS_0007.rdat': 'U179G', 'BSUGLY_DMS_0009.rdat': 'A76G', 'BSUGLY_DMS_0011.rdat': 'A75U, A76G', 'BSUGLY_DMS_0013.rdat': 'delta P0'}
+lengths compared 192 n_pos match 192 max|dP0| 8.326672684688674e-17 max|dP1| 6.245004513516506e-17
+raw mean reactivity by nucleotide (all WT lengths): {'A': 0.7699, 'C': 0.4514, 'G': 0.0185, 'U': 0.1168}

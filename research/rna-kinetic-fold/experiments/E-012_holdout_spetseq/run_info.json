@@ -1,0 +1,8 @@
+{
+ "prereg": "reports/validation/benchmark_preregistration_v3_holdout.md",
+ "git_commit": "4178d32af96fc21bbab32babac60e90ee6e7c282",
+ "seed": 20261016,
+ "F": 14,
+ "v_nt_s": 45.0,
+ "wall_seconds": 20771.4
+}

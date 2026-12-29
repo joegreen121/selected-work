@@ -1,0 +1,19 @@
+#!/bin/sh
+# Run paperget from any directory (Git Bash / WSL).
+#
+# Two Windows-specific traps, both of which used to fail loudly but exit 0 - so a
+# caller saw success and no paper:
+#
+#  1. PYTHONPATH must be a path the *interpreter* understands. Under Git Bash the
+#     script's own $(pwd) is POSIX (/c/Users/...), which Windows Python cannot
+#     resolve; it then reports "No module named paperget". cygpath -w converts it.
+#     On a real POSIX box cygpath is absent and the path is already correct.
+#  2. This console is cp1255, so printing a title carrying a non-breaking hyphen or
+#     an accented author name raises UnicodeEncodeError after the work is done.
+here=$(cd "$(dirname "$0")/.." && pwd)
+if command -v cygpath >/dev/null 2>&1; then
+  here=$(cygpath -w "$here")
+fi
+export PYTHONIOENCODING="utf-8:replace"
+export PYTHONPATH="$here${PYTHONPATH:+;$PYTHONPATH}"
+exec python -m paperget "$@"

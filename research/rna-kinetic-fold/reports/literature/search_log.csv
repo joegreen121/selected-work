@@ -1,0 +1,127 @@
+date,source,query,n_hits_screened,n_included,notes
+2026-10-16,Europe PMC REST (lite),"TITLE:""CoFold"" AND RNA",1,1,label=cofold; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Flamm C"" AND TITLE:""kinetic folding""",1,1,label=kinfold; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""KineFold""",1,1,label=kinefold; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""DrTransformer""",2,1,label=drtransformer; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""BarMap""",1,1,label=barmap; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""barrier trees"" AND RNA",0,0,label=treekin; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""cotranscriptional folding"" AND AUTHOR:""Geis M""",1,1,label=kinwalker; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Pathfinder"" AND RNA",5,0,label=pathfinder; total_hitCount=5; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""cotranscriptional"" AND TITLE:""SHAPE-seq""",0,0,label=cotxshape; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""SPET-seq"" OR ABSTRACT:""SPET-seq""",1,1,label=spet; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""elementary step resolution""",1,1,label=kinfold2000; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Folding kinetics of large RNAs""",1,1,label=kinwalker; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Efficient computation of RNA folding dynamics""",0,0,label=treekin; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""folding pathways between RNA secondary structures""",1,1,label=rnapathfinder; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Flamm C"" AND TITLE:""barrier""",1,0,label=findpath; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"ABSTRACT:""cotranscriptional SHAPE-seq""",5,3,label=cotxshape2; total_hitCount=5; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Watters KE"" AND TITLE:""cotranscriptional""",4,2,label=watters2016; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Strobel EJ"" AND TITLE:""cotranscriptional""",5,3,label=strobel; total_hitCount=11; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"ABSTRACT:""eSPET""",1,1,label=eSPET; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Incarnato D"" AND (TITLE:nascent OR TITLE:cotranscriptional)",1,1,label=incarnato_nascent; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""elongation rate"" OR ABSTRACT:""transcription speed"") AND ABSTRACT:""cotranscriptional folding"" AND (ABSTRACT:model OR ABSTRACT:prediction OR ABSTRACT:simulation)",2,1,label=polII_speed_fold; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Saldi T"" AND AUTHOR:""Bentley DL""",6,3,label=saldi_bentley; total_hitCount=6; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Neugebauer KM"" AND (TITLE:structure OR TITLE:folding OR TITLE:nascent)",8,4,label=neugebauer_fold; total_hitCount=14; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Rouskin S"" AND (TITLE:splicing OR TITLE:pre-mRNA OR TITLE:nascent OR TITLE:intron)",6,3,label=rouskin_nascent; total_hitCount=6; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Chang HY"" AND (TITLE:""RNA structure"" OR TITLE:""structurome"")",5,1,label=chang_premrna; total_hitCount=5; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""intron"" AND TITLE:""structure"" AND TITLE:""splicing"" AND PUB_YEAR:[2018 TO 2026]",1,0,label=intron_structure_splicing; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""pre-mRNA"" AND (TITLE:""structure"" OR TITLE:""structurome"") AND (TITLE:""in vivo"" OR TITLE:""in cell"" OR TITLE:""genome-wide"" OR TITLE:""nascent"")",2,0,label=premrna_struct_genomewide; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""cotranscriptional folding"" OR ABSTRACT:""co-transcriptional folding"") AND ABSTRACT:splicing AND (ABSTRACT:predict* OR ABSTRACT:simulat* OR ABSTRACT:computational)",3,2,label=fold_splice_model; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"ABSTRACT:""RNA structure"" AND ABSTRACT:""splicing kinetics""",0,0,label=kinetic_struct_splicing; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(TITLE:intron* OR TITLE:""pre-mRNA"") AND (TITLE:DMS OR TITLE:SHAPE OR TITLE:probing) AND PUB_YEAR:[2015 TO 2026]",10,0,label=dms_intron_human; total_hitCount=15; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),(TITLE:nascent OR TITLE:chromatin-associated) AND TITLE:RNA AND TITLE:structure AND PUB_YEAR:[2015 TO 2026],3,3,label=nascent_structure_human; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"ABSTRACT:""RNA polymerase II"" AND ABSTRACT:""elongation rate"" AND ABSTRACT:""RNA structure""",1,1,label=polII_folding_eukaryote; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNAstructure: software for RNA secondary structure prediction""",1,1,label=rnastructure; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""ShapeKnots"" OR (AUTHOR:""Hajdin CE"" AND TITLE:pseudoknots)",1,1,label=shapeknots; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""ViennaRNA Package 2.0""",1,1,label=viennarna2; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Tomezsko PJ"" AND TITLE:""structural diversity""",2,1,label=dreem; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Morandi E"" AND TITLE:""alternative conformations""",0,0,label=draco; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""DANCE-MaP"" OR (AUTHOR:""Olson SW"" AND TITLE:ensemble)",1,1,label=dance; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""SEISMIC"" AND RNA",4,0,label=seismic; total_hitCount=7; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""SPOT-RNA"" OR (TITLE:""RNA secondary structure prediction using an ensemble of two-dimensional deep neural networks"")",3,1,label=spotrna; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""UFold""",4,2,label=ufold; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Wayment-Steele HK"" AND TITLE:""RNA secondary structure packages evaluated""",2,1,label=eternafold; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""MXfold2"" OR (AUTHOR:""Sato K"" AND TITLE:""thermodynamic-integrated deep learning"")",0,0,label=mxfold2; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNAformer""",1,1,label=rnaformer; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Sato K"" AND AUTHOR:""Akiyama M"" AND TITLE:""deep learning""",2,1,label=mxfold2b; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""DRACO"" OR (AUTHOR:""Incarnato D"" AND TITLE:""heterogeneity"")",5,0,label=draco2; total_hitCount=130; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""SEISMIC-RNA""",2,1,label=seismic2; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""LinearPartition"" OR TITLE:""LinearFold""",3,1,label=linearpartition; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(TITLE:""RNA structure ensembles"" OR TITLE:""structural ensembles"") AND TITLE:RNA AND PUB_YEAR:[2023 TO 2026]",5,3,label=rnaprob_ens; total_hitCount=6; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""RNA"" AND ABSTRACT:""structural ensemble"" AND ABSTRACT:""deep learning"") AND PUB_YEAR:[2023 TO 2026]",2,1,label=ensemble_dl; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"ABSTRACT:""DrTransformer""",2,1,label=drtrafo_splice; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""cotranscriptional"" OR ABSTRACT:""co-transcriptional"") AND ABSTRACT:""RNA folding"" AND ABSTRACT:""pre-mRNA"" AND PUB_YEAR:[2015 TO 2026]",3,3,label=cotrans_kinetic_eukaryote; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""deconvolution of RNA structure ensembles""",1,1,label=draco3; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNAKinetics""",1,1,label=rnakinetics; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Wolfinger MT"" AND TITLE:""folding dynamics""",0,0,label=treekin2; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Isambert H"" AND TITLE:""pseudoknots""",3,2,label=isambert; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Meyer IM"" AND (TITLE:""co-transcriptional"" OR TITLE:""transient"")",5,4,label=meyer_cotrans; total_hitCount=7; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Chen SJ"" AND TITLE:cotranscriptional",5,5,label=rnafold_kinetic_chen; total_hitCount=5; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Predicting Splicing from Primary Sequence with Deep Learning""",1,1,label=spliceai; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""RNA secondary structure"") AND ABSTRACT:""splicing"" AND ABSTRACT:""deep learning"" AND PUB_YEAR:[2020 TO 2026]",0,0,label=struct_splice_dl; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Yu AM"" AND AUTHOR:""Lucks JB"" AND TITLE:""folding"" AND PUB_YEAR:[2020 TO 2022]",1,1,label=r2d2; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Probabilistic Transformer"" AND RNA",0,0,label=probtransformer; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Ribonanza""",1,1,label=ribonanza; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""BPfold"" OR (TITLE:""base pair motif"" AND TITLE:""deep learning"")",0,0,label=bpfold; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""interpretable RNA foundation model""",4,0,label=rnafm; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(TITLE:cotranscriptional OR TITLE:co-transcriptional) AND (TITLE:""deep learning"" OR TITLE:""machine learning"" OR TITLE:neural)",5,0,label=cotrans_ml; total_hitCount=5; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),(TITLE:cotranscriptional OR TITLE:co-transcriptional) AND TITLE:folding AND (PUB_TYPE:review OR TITLE:review) AND PUB_YEAR:[2019 TO 2026],2,1,label=cotrans_review2; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""TECprobe""",0,0,label=tecprobe; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(TITLE:""splice site"" OR TITLE:splicing) AND (TITLE:""secondary structure"" OR TITLE:accessibility) AND (TITLE:predict* OR TITLE:model* OR TITLE:genome-wide OR TITLE:global)",5,1,label=ss_access; total_hitCount=5; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNA structure"" AND TITLE:""splicing"" AND (PUB_TYPE:review) AND PUB_YEAR:[2015 TO 2026]",3,2,label=struct_as_review; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""exon junction"" OR ABSTRACT:""after splicing"" OR ABSTRACT:""spliced mRNA"") AND ABSTRACT:""RNA structure"" AND (ABSTRACT:refold* OR ABSTRACT:remodel*)",2,0,label=mrna_refold_ejc; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"ABSTRACT:""NET-seq"" AND ABSTRACT:""RNA structure""",0,0,label=pausing_struct_euk; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""transcription elongation rate"" AND (TITLE:genome-wide OR TITLE:""human cells"" OR TITLE:""mammalian"")",0,0,label=elong_rate_meas; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Jonkers I"" AND TITLE:""elongation"" AND PUB_YEAR:2014",1,1,label=jonkers; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Veloso A"" AND TITLE:""elongation"" AND PUB_YEAR:2014",1,1,label=veloso; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Fuchs G"" AND TITLE:""4sUDRB-seq""",2,1,label=fuchs; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Nascent transcript sequencing visualizes transcription at nucleotide resolution""",1,1,label=churchman; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Wachutka L"" AND TITLE:splicing",1,1,label=wachutka; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Drexler HL"" AND TITLE:splicing",2,1,label=drexler; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Reimer KA"" AND TITLE:""co-transcriptional splicing""",2,1,label=reimer; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Splicing of Nascent RNA Coincides with Intron Exit""",1,1,label=oesterreich; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""SKaTER"" OR (AUTHOR:""Gordon"" AND TITLE:""splicing kinetics"" AND TITLE:""elongation"")",2,0,label=skater; total_hitCount=54; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Gregersen LH"" AND TITLE:""elongation""",2,1,label=gregersen; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""DMS-MaPseq for genome-wide or targeted RNA structure probing in vivo""",1,1,label=dms_mapseq; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNA motif discovery by SHAPE and mutational profiling""",1,1,label=shapemap; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Spitale RC"" AND TITLE:""Structural imprints in vivo decode RNA regulatory mechanisms""",2,1,label=icshape; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""cotranscriptional"" AND AUTHOR:""Huang L""",0,0,label=linearcofold; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Quantitative prediction of variant effects on alternative splicing""",2,1,label=kumar_mapt; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Cotranscriptional kinetic folding of RNA secondary structures""",2,1,label=costochfold; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Kinetic Advantages of Co-Transcriptional Splicing""",1,1,label=aitken; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Spatial organization of transcript elongation and splicing kinetics"" OR ABSTRACT:""SKaTER-seq""",3,1,label=skater2; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Splicing kinetics and coordination revealed by direct nascent RNA sequencing""",2,1,label=drexler2; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Herzel L"" AND TITLE:""long-read sequencing of nascent RNA""",3,1,label=herzel; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Mustoe AM"" AND TITLE:""mRNA"" AND TITLE:structure",3,1,label=mustoe_mrna; total_hitCount=3; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Laederach A"" AND TITLE:ensemble",3,1,label=laederach_ens; total_hitCount=4; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNAxplorer""",2,1,label=rnaxplorer; total_hitCount=2; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:""cotranscriptional"") AND (ABSTRACT:""SHAPE"" OR ABSTRACT:""DMS"") AND (ABSTRACT:""kinetic model"" OR ABSTRACT:""kinetic simulation"" OR ABSTRACT:""DrTransformer"" OR ABSTRACT:""Kinfold"")",0,0,label=kinetic_ens_probing; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),EXT_ID:32585128 AND SRC:MED,1,1,label=turowski; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),EXT_ID:22615360 AND SRC:MED,1,1,label=zamft; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Aw JG"" AND TITLE:""RNA structure"" AND PUB_YEAR:2016",1,1,label=splash; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""RNA Duplex Map in Living Cells Reveals Higher-Order Transcriptome Structure""",1,1,label=paris; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""Ribonanza"" AND PUB_YEAR:[2025 TO 2026]",0,0,label=ribonanza_pub; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""BPfold""",0,0,label=bpfold2; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(TITLE:ensemble OR TITLE:ensembles OR TITLE:""alternative conformations"") AND TITLE:RNA AND (TITLE:learning OR TITLE:neural OR TITLE:generative OR TITLE:diffusion) AND PUB_YEAR:[2024 TO 2026]",3,1,label=ens_dl_2025; total_hitCount=13; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Wan Y"" AND TITLE:""direct RNA"" AND TITLE:structure",1,1,label=nanopore_struct; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Sun L"" AND AUTHOR:""Zhang QC"" AND TITLE:""structure"" AND TITLE:""nascent""",0,0,label=sun2021; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"TITLE:""MERGE-RNA""",1,1,label=merge; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"(ABSTRACT:intron OR ABSTRACT:""pre-mRNA"") AND (ABSTRACT:""Kinfold"" OR ABSTRACT:""CoFold"" OR ABSTRACT:""Kinwalker"" OR ABSTRACT:""DrTransformer"" OR ABSTRACT:""BarMap"")",0,0,label=intron_cotrans_comp; total_hitCount=0; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"AUTHOR:""Franke JK"" AND AUTHOR:""Hutter F""",5,2,label=probtrans; total_hitCount=6; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),DOI:10.1016/j.molcel.2016.04.028,1,1,label=splash; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),EXT_ID:41278789 AND SRC:MED,1,1,label=pmid41278789; total_hitCount=1; top records screened by title/abstract
+2026-10-16,Europe PMC REST (lite),"DOI:10.1101/248450 OR TITLE:""co-transcriptional RNA-ligand interaction dynamics""",2,1,label=wolfinger2018; total_hitCount=2; top records screened by title/abstract
+2026-10-16,WebSearch,cotranscriptional RNA folding prediction Pol II elongation rate pausing pre-mRNA splicing model 2025,9,2,"found CAR-SPLASH (L41), Fong 2014 (L56); no integrated folding+splicing model surfaced"
+2026-10-16,WebSearch,intron RNA structure splicing efficiency DMS-MaPseq nascent human cells 2024 OR 2025,9,3,"found Rangan 2025 (L42), Scharfen slides (S21), Saldi 2021 (L39)"
+2026-10-16,WebSearch,bioRxiv 2026 nascent RNA structure cotranscriptional folding splicing prediction model Pol II position CoSTseq,9,3,CoSTseq preprint; Drexler; Oesterreich; no 2026 predictive model found
+2026-10-16,WebSearch,computational model coupling transcription elongation speed RNA secondary structure folding alternative splicing simulation pre-mRNA kinetic,9,4,"CoStochFold (L17), Aitken 2011 (L67), SKaTER (L68), Jin&Chen review (L16); no structure+splicing kinetic tool"
+2026-10-16,WebSearch,RNA structure prediction before and after splicing refolding mature mRNA exon junction ensemble computational study,9,1,Kumar 2022 MAPT eLife (L45)
+2026-10-16,WebSearch,2025 2026 deep learning RNA secondary structure ensemble prediction probing data base-pair probability model,9,1,MERGE-RNA (L80); arXiv ML review (S23)
+2026-10-16,WebSearch,SPLASH Aw 2016 Molecular Cell In vivo mapping of eukaryotic RNA interactomes,10,1,L78 identifiers
+2026-10-16,WebFetch,https://www.e-rna.org/cofold/,1,1,CoFold server capabilities/licence
+2026-10-16,WebFetch,https://www.tbi.univie.ac.at/RNA/Kinfold/,1,1,Kinfold availability
+2026-10-16,WebFetch,https://github.com/ViennaRNA/drtransformer,1,1,DrTransformer options
+2026-10-16,WebFetch+pdftotext,Benasque 2026 Scharfen slides,1,1,S21
+2026-10-16,PyPI JSON API,ViennaRNA drtransformer mxfold2 seismic-rna RNAstructure eternafold ufold spot-rna rnaformer draco dreem linearpartition kinfold arnie barmap treekin,16,8,availability/licence/platform check; note PyPI 'draco' is an unrelated visualisation package
+2026-10-16,GitHub REST API,repos for DrTransformer ViennaRNA Treekin BarMap Kinwalker DRACO SEISMIC DREEM DanceMapper MXfold2 UFold SPOT-RNA EternaFold RNAformer LinearPartition LinearFold arnie RNAxplorer,23,18,licence and last-push metadata
+2026-10-16,Crossref REST,Efficient computation of RNA folding dynamics (Treekin),2,1,L07 identifiers and authors verified

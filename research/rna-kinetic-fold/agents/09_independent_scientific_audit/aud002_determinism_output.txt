@@ -1,0 +1,2 @@
+0 SRPECLI|SRP RNA, E.  {'K_kinetic': np.float64(0.37), 'D1_states_boltzmann': np.float64(0.372), 'P1_eq_footprint': np.float64(0.417)}
+0 FLUORSW|Fluoride Rib {'K_kinetic': np.float64(0.313), 'D1_states_boltzmann': np.float64(0.313), 'P1_eq_footprint': np.float64(0.421)}

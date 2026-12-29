@@ -1,0 +1,3 @@
+series,group,set,length,split_half_spearman
+"PFLZTPS|Clostridium beijerinckii pfl ZTP riboswitch, cotranscriptionally folded, 0 mM ZMP, 100 uM NTPs|cotranscriptional|wt|TECprobe-SL|biotin-SAv|MaP",ZTP_Cbe,primary,166,0.9136827883604648
+YXJA135|yxjA_135_EQ|control_equilibrium|wt|SHAPE-Seq|Gln111|RT-stop,yxjA_Bsu,control,135,0.5182313894225206

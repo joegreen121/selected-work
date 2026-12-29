@@ -1,0 +1,2417 @@
+{
+ "version": 1,
+ "built": "2026-12-09",
+ "corpus": {
+  "human_words": 194180,
+  "ai_words": 256652,
+  "human_sources": [
+   "msc_thesis_2020_JG_p1",
+   "msc_thesis_2020_JG_p2",
+   "msc_thesis_2020_JG_p3",
+   "msc_thesis_2020_JG_p4",
+   "msc_thesis_2020_JG_p5",
+   "msc_thesis_2020_JG_p6",
+   "msc_thesis_2020_JG_p7",
+   "1987_verdugo_et_al_1987_molecular_mechanism_of_mucin_secretion_i",
+   "1992_the_human_muc2_intestinal_mucin_has_cysteine_rich_subdomains",
+   "1994_molecular_cloning_of_human_intestinal_mucin_muc2_cdna_identi",
+   "1995_The_human_MUC2_mucin_apoprotein_appears_to_dimerize_before_O",
+   "1996_biosynthesis_of_the_muc2_mucin_evidence_for_a_slow_assembly",
+   "1997_similarities_of_integumentary_mucin_b_1_from_xenopus_laevis",
+   "1998_Dimerization_of_the_Human_MUC2_Mucin_in_the_Endoplasmic_Reti",
+   "1998_Evidence_that_a_peptide_corresponding_to_the_rat_Muc2_C_term",
+   "1998_human_muc5ac_mucin_dimerizes_in_the_rough_endoplasmic_reticu",
+   "1998_o_glycosylated_muc2_monomer_and_dimer_from_ls_174t_cells_are",
+   "1999_cysteine_rich_regions_of_pig_gastric_mucin_contain_von_wille",
+   "2000_lontcheva_et_al_2000_molecular_mapping_of_statherin_and_hist",
+   "2000_thornton_et_al_2000_characterization_of_mucins_from_cultured",
+   "2001_Comparative_study_for_histology_proliferative_activity_glyco",
+   "2001_Identification_of_a_nonmucin_glycoprotein_gp_340_from_a_puri",
+   "2001_Role_of_the_cystine_knot_motif_at_the_C_terminus_of_rat_muci",
+   "2001_n_terminal_cleavage_of_the_salivary_muc5b_mucin_analogy_with",
+   "2002_Concentrated_solutions_of_salivary_MUC5B_mucin_do_not_replic",
+   "2002_The_N_Terminus_of_the_MUC2_Mucin_Forms_Trimers_That_Are_Held",
+   "2002_The_mouse_Muc5b_mucin_gene_cDNA_and_genomic_structures_chrom",
+   "2003_The_role_of_calcium_in_mucin_packaging_within_goblet_cells",
+   "2003_n_linked_oligosaccharides_play_a_role_in_disulphide_dependen",
+   "2004_A_gradient_of_TFF3_trefoil_factor_family_3_peptide_synthesis",
+   "2004_the_trefoil_protein_tff1_is_bound_to_muc5ac_in_human_gastric",
+   "2005_ph_dependent_intraluminal_organization_of_mucin_granules_in",
+   "2006_Cleavage_in_the_GDPH_sequence_of_the_C_terminal_cysteine_ric",
+   "2006_kuver_et_al_2006_absence_of_cftr_is_associated_with_pleiotro",
+   "2006_layer_by_layer_assembly_of_mucin_and_chitosan_influence_of_s",
+   "2007_rousseau_et_al_2007_muc5b_and_muc5ac_are_the_major_oligomeri",
+   "2011_s00894_010_0932_0",
+   "2012_Perspectives_on_mucus_properties_and_formation_lessons_from",
+   "2013_s12033_012_9562_3",
+   "2015_Salivary_Mucin_19_GlycoproteinsINNATE_IMMUNE_FUNCTIONS_IN_ST",
+   "2015_intestinal_muc2_mucin_supramolecular_topology_by_packing_and",
+   "2017_2017_Abdullah_Defective_postsecretory_maturation_of_MUC5B_mu",
+   "2017_defective_postsecretory_maturation_of_muc5b_mucin_in_cystic",
+   "2018_Assembly_Release_and_Transport_of_Airway_Mucins_in_Pigs_and",
+   "2018_intracellular_processing_of_human_secreted_polymeric_airway",
+   "2019_studies_on_the_insoluble_glycoprotein_complex_from_human_col",
+   "2012_Assaf_Thesis_final_a",
+   "2022_PhDFinal_GabeJavitt"
+  ],
+  "ai_source_registers": [
+   "claude_code",
+   "claude_doc",
+   "gpt"
+  ]
+ },
+ "sentence_head": {
+  "weights": {
+   "f_and_count": 0.15574587668485623,
+   "f_colon": 0.8224122385609945,
+   "f_comma_rate": 0.2781010361642899,
+   "f_emdash": 0.4306814317071215,
+   "f_funcword_rate": -0.2841816298789428,
+   "f_has_citation": -0.38412499609471995,
+   "f_has_number": -0.06058807960734338,
+   "f_hot_rate": 0.4173855783596322,
+   "f_kobak_rate": 0.08573772225824165,
+   "f_len": -0.6295448427051374,
+   "f_len_in_band": -0.3461624264551405,
+   "f_longword_rate": -0.5626906532015492,
+   "f_mean_wordlen": 1.0622935332639976,
+   "f_nominal_rate": 0.030860593416515442,
+   "f_paren": -0.7117811720593925,
+   "f_passive": -0.7671216620449659,
+   "f_quote": 0.493768460220901,
+   "f_semicolon": 0.4163055224772436,
+   "f_startcap_conj": 0.41935946363636173,
+   "f_syll_per_word": -1.6030838120741373,
+   "f_vague_rate": 0.010350419534266728,
+   "mk_claim_superlative": -0.07216947273597903,
+   "mk_claim_widely": 0.06904576391463112,
+   "mk_coach_second_person": 0.42412197421126735,
+   "mk_colon_dramatic": 0.13138532332854536,
+   "mk_em_dash_rhetoric": 0.4306814317071215,
+   "mk_filler_sentence_adverb": -0.24734036609334029,
+   "mk_filler_worth_noting": 0.04235199268509166,
+   "mk_frame_far_from": 0.0,
+   "mk_frame_isnt_about": 0.0,
+   "mk_frame_not_just": -0.01017689033492783,
+   "mk_frame_rather_than": 0.23090092514770225,
+   "mk_frame_while_also": 0.0,
+   "mk_gpt_as_an_ai": 0.12986718769882566,
+   "mk_gpt_dive_in": 0.12834476079351193,
+   "mk_gpt_hope_helps": 0.029206937052878044,
+   "mk_gpt_opener_polite": 0.0,
+   "mk_gpt_takeaways": 0.0,
+   "mk_gpt_today_world": 0.04905885194593819,
+   "mk_hedge_both_sides": 0.0,
+   "mk_hedge_nuance": 0.0,
+   "mk_hedge_stack": -0.011204963488712503,
+   "mk_human_citation": -0.06590875873999753,
+   "mk_human_first_person_lab": -0.09587359877160608,
+   "mk_human_gene_notation": -0.7654482108075458,
+   "mk_human_hedge_specific": -0.08087049196237849,
+   "mk_human_measurement": -0.04073089080813986,
+   "mk_human_methods_detail": 0.09910553318273273,
+   "mk_human_stats": 0.20531595737821987,
+   "mk_intensifier_empty": -0.06006663139741608,
+   "mk_lex_hot_word": -0.28449781624360637,
+   "mk_lex_kobak_word": 0.18175022990391507,
+   "mk_meta_in_summary": -0.12211744049362054,
+   "mk_meta_this_section": 0.47318185304067134,
+   "mk_nominalisation": 0.045601541448403504,
+   "mk_padding_in_order_to": -0.13030228849786904,
+   "mk_padding_plays_role": 0.015471979526582014,
+   "mk_padding_serve_as": 0.05126924490820748,
+   "mk_padding_when_it_comes": -0.1681509466731589,
+   "mk_rhetorical_question": 0.0,
+   "mk_tail_participle": -0.12498043978739858,
+   "mk_tail_which_in_turn": -0.03302237806100237,
+   "mk_triad_adjectives": -0.1408375519606836,
+   "mk_triad_clauses": -0.01897311775815272,
+   "mk_vague_quantifier": -0.13388360073133249,
+   "mk_vague_significant": -0.17710679862701245,
+   "mk_voice_agreement_open": 0.26403900517933465,
+   "mk_voice_done_status": 0.20802088426338916,
+   "mk_voice_i_will": 0.46792338160584934
+  },
+  "bias": -0.22654070631018522,
+  "scaler": {
+   "mean": {
+    "f_and_count": 0.6787193973634652,
+    "f_colon": 0.12165725047080979,
+    "f_comma_rate": 0.5075096413526995,
+    "f_emdash": 0.19133709981167607,
+    "f_funcword_rate": 0.3619872241157997,
+    "f_has_citation": 0.0655367231638418,
+    "f_has_number": 0.4610169491525424,
+    "f_hot_rate": 0.010765574468280076,
+    "f_kobak_rate": 0.029248308812118796,
+    "f_len": 21.53521657250471,
+    "f_len_in_band": 0.5020715630885122,
+    "f_longword_rate": 0.2110045608754338,
+    "f_mean_wordlen": 5.126319194827627,
+    "f_nominal_rate": 0.37179016142329985,
+    "f_paren": 0.4647834274952919,
+    "f_passive": 0.3736346516007533,
+    "f_quote": 0.0583804143126177,
+    "f_semicolon": 0.06666666666666667,
+    "f_startcap_conj": 0.01770244821092279,
+    "f_syll_per_word": 1.7360093684162277,
+    "f_vague_rate": 0.008254588944588916,
+    "mk_claim_superlative": 0.0007532956685499058,
+    "mk_claim_widely": 0.0022598870056497176,
+    "mk_coach_second_person": 0.00903954802259887,
+    "mk_colon_dramatic": 0.0007532956685499058,
+    "mk_em_dash_rhetoric": 0.19133709981167607,
+    "mk_filler_sentence_adverb": 0.01657250470809793,
+    "mk_filler_worth_noting": 0.0007532956685499058,
+    "mk_frame_far_from": 0.0,
+    "mk_frame_isnt_about": 0.0,
+    "mk_frame_not_just": 0.0011299435028248588,
+    "mk_frame_rather_than": 0.0030131826741996233,
+    "mk_frame_while_also": 0.0,
+    "mk_gpt_as_an_ai": 0.0003766478342749529,
+    "mk_gpt_dive_in": 0.0011299435028248588,
+    "mk_gpt_hope_helps": 0.0003766478342749529,
+    "mk_gpt_opener_polite": 0.0,
+    "mk_gpt_takeaways": 0.0,
+    "mk_gpt_today_world": 0.0003766478342749529,
+    "mk_hedge_both_sides": 0.0,
+    "mk_hedge_nuance": 0.0,
+    "mk_hedge_stack": 0.0007532956685499058,
+    "mk_human_citation": 0.0847457627118644,
+    "mk_human_first_person_lab": 0.003389830508474576,
+    "mk_human_gene_notation": 0.2591337099811676,
+    "mk_human_hedge_specific": 0.0003766478342749529,
+    "mk_human_measurement": 0.10621468926553672,
+    "mk_human_methods_detail": 0.021468926553672316,
+    "mk_human_stats": 0.007532956685499058,
+    "mk_intensifier_empty": 0.0015065913370998117,
+    "mk_lex_hot_word": 0.019585687382297552,
+    "mk_lex_kobak_word": 0.06290018832391714,
+    "mk_meta_in_summary": 0.0011299435028248588,
+    "mk_meta_this_section": 0.0018832391713747645,
+    "mk_nominalisation": 0.0003766478342749529,
+    "mk_padding_in_order_to": 0.0011299435028248588,
+    "mk_padding_plays_role": 0.0007532956685499058,
+    "mk_padding_serve_as": 0.0015065913370998117,
+    "mk_padding_when_it_comes": 0.0015065913370998117,
+    "mk_rhetorical_question": 0.0,
+    "mk_tail_participle": 0.013182674199623353,
+    "mk_tail_which_in_turn": 0.0007532956685499058,
+    "mk_triad_adjectives": 0.0007532956685499058,
+    "mk_triad_clauses": 0.0030131826741996233,
+    "mk_vague_quantifier": 0.004143126177024482,
+    "mk_vague_significant": 0.0011299435028248588,
+    "mk_voice_agreement_open": 0.0026365348399246705,
+    "mk_voice_done_status": 0.0018832391713747645,
+    "mk_voice_i_will": 0.012806026365348399
+   },
+   "sd": {
+    "f_and_count": 0.8503174738364517,
+    "f_colon": 0.3722195125499807,
+    "f_comma_rate": 0.6524588978321619,
+    "f_emdash": 0.4974693885057355,
+    "f_funcword_rate": 0.10845562724607967,
+    "f_has_citation": 0.2475171434689689,
+    "f_has_number": 0.49857190713603333,
+    "f_hot_rate": 0.09642241864547785,
+    "f_kobak_rate": 0.14220969081821952,
+    "f_len": 11.921219314784658,
+    "f_len_in_band": 0.5000898963659007,
+    "f_longword_rate": 0.1187365420773621,
+    "f_mean_wordlen": 0.8389409404001852,
+    "f_nominal_rate": 0.48388645951351084,
+    "f_paren": 0.9005686160027886,
+    "f_passive": 0.6117889889477837,
+    "f_quote": 0.2345055531897845,
+    "f_semicolon": 0.3478862861964904,
+    "f_startcap_conj": 0.1318924696948286,
+    "f_syll_per_word": 0.31877860976863465,
+    "f_vague_rate": 0.06898942748371291,
+    "mk_claim_superlative": 0.027441061103067564,
+    "mk_claim_widely": 0.04749346791228628,
+    "mk_coach_second_person": 0.09856363080291401,
+    "mk_colon_dramatic": 0.027441061103066176,
+    "mk_em_dash_rhetoric": 0.4974693885057355,
+    "mk_filler_sentence_adverb": 0.12768710843780123,
+    "mk_filler_worth_noting": 0.02744106110306743,
+    "mk_frame_far_from": 1.0,
+    "mk_frame_isnt_about": 1.0,
+    "mk_frame_not_just": 0.03360196423666224,
+    "mk_frame_rather_than": 0.05482002663029662,
+    "mk_frame_while_also": 1.0,
+    "mk_gpt_as_an_ai": 0.019407416991319867,
+    "mk_gpt_dive_in": 0.033601964236661876,
+    "mk_gpt_hope_helps": 0.01940741699132021,
+    "mk_gpt_opener_polite": 1.0,
+    "mk_gpt_takeaways": 1.0,
+    "mk_gpt_today_world": 0.01940741699132021,
+    "mk_hedge_both_sides": 1.0,
+    "mk_hedge_nuance": 1.0,
+    "mk_hedge_stack": 0.027441061103067016,
+    "mk_human_citation": 0.3406254516889367,
+    "mk_human_first_person_lab": 0.058134434557499816,
+    "mk_human_gene_notation": 0.6570342833979543,
+    "mk_human_hedge_specific": 0.01940741699131971,
+    "mk_human_measurement": 0.48257014812617244,
+    "mk_human_methods_detail": 0.17553478539626954,
+    "mk_human_stats": 0.10243703538955139,
+    "mk_intensifier_empty": 0.03879289023228488,
+    "mk_lex_hot_word": 0.16353934819635108,
+    "mk_lex_kobak_word": 0.27622145571269857,
+    "mk_meta_in_summary": 0.03360196423666265,
+    "mk_meta_this_section": 0.04336358876405959,
+    "mk_nominalisation": 0.019407416991319863,
+    "mk_padding_in_order_to": 0.033601964236663194,
+    "mk_padding_plays_role": 0.02744106110306735,
+    "mk_padding_serve_as": 0.03879289023228525,
+    "mk_padding_when_it_comes": 0.03879289023228492,
+    "mk_rhetorical_question": 1.0,
+    "mk_tail_participle": 0.11407801241908247,
+    "mk_tail_which_in_turn": 0.027441061103067176,
+    "mk_triad_adjectives": 0.027441061103066794,
+    "mk_triad_clauses": 0.0548200266302959,
+    "mk_vague_quantifier": 0.06424574151027772,
+    "mk_vague_significant": 0.03360196423666293,
+    "mk_voice_agreement_open": 0.05128912481300934,
+    "mk_voice_done_status": 0.043363588764059595,
+    "mk_voice_i_will": 0.11245797189258452
+   }
+  },
+  "names": [
+   "f_and_count",
+   "f_colon",
+   "f_comma_rate",
+   "f_emdash",
+   "f_funcword_rate",
+   "f_has_citation",
+   "f_has_number",
+   "f_hot_rate",
+   "f_kobak_rate",
+   "f_len",
+   "f_len_in_band",
+   "f_longword_rate",
+   "f_mean_wordlen",
+   "f_nominal_rate",
+   "f_paren",
+   "f_passive",
+   "f_quote",
+   "f_semicolon",
+   "f_startcap_conj",
+   "f_syll_per_word",
+   "f_vague_rate",
+   "mk_claim_superlative",
+   "mk_claim_widely",
+   "mk_coach_second_person",
+   "mk_colon_dramatic",
+   "mk_em_dash_rhetoric",
+   "mk_filler_sentence_adverb",
+   "mk_filler_worth_noting",
+   "mk_frame_far_from",
+   "mk_frame_isnt_about",
+   "mk_frame_not_just",
+   "mk_frame_rather_than",
+   "mk_frame_while_also",
+   "mk_gpt_as_an_ai",
+   "mk_gpt_dive_in",
+   "mk_gpt_hope_helps",
+   "mk_gpt_opener_polite",
+   "mk_gpt_takeaways",
+   "mk_gpt_today_world",
+   "mk_hedge_both_sides",
+   "mk_hedge_nuance",
+   "mk_hedge_stack",
+   "mk_human_citation",
+   "mk_human_first_person_lab",
+   "mk_human_gene_notation",
+   "mk_human_hedge_specific",
+   "mk_human_measurement",
+   "mk_human_methods_detail",
+   "mk_human_stats",
+   "mk_intensifier_empty",
+   "mk_lex_hot_word",
+   "mk_lex_kobak_word",
+   "mk_meta_in_summary",
+   "mk_meta_this_section",
+   "mk_nominalisation",
+   "mk_padding_in_order_to",
+   "mk_padding_plays_role",
+   "mk_padding_serve_as",
+   "mk_padding_when_it_comes",
+   "mk_rhetorical_question",
+   "mk_tail_participle",
+   "mk_tail_which_in_turn",
+   "mk_triad_adjectives",
+   "mk_triad_clauses",
+   "mk_vague_quantifier",
+   "mk_vague_significant",
+   "mk_voice_agreement_open",
+   "mk_voice_done_status",
+   "mk_voice_i_will"
+  ],
+  "thresholds": {
+   "fpr02": 0.8916124245836748,
+   "fpr05": 0.759853184882189,
+   "fpr10": 0.5649204905746552
+  },
+  "eval": {
+   "train": {
+    "n": 2655,
+    "auc": 0.9387201809589317,
+    "metrics_at_0.5": {
+     "tp": 1047,
+     "fp": 147,
+     "tn": 1275,
+     "fn": 186,
+     "precision": 0.8768844221105527,
+     "recall": 0.8491484184914841,
+     "fpr": 0.10337552742616034,
+     "accuracy": 0.8745762711864407,
+     "f1": 0.8627935723114957
+    }
+   },
+   "test": {
+    "n": 1029,
+    "auc": 0.9231463986093266,
+    "metrics_at_0.5": {
+     "tp": 454,
+     "fp": 78,
+     "tn": 427,
+     "fn": 70,
+     "precision": 0.8533834586466166,
+     "recall": 0.8664122137404581,
+     "fpr": 0.15445544554455445,
+     "accuracy": 0.8561710398445093,
+     "f1": 0.8598484848484849
+    }
+   },
+   "blind": {
+    "n": 370,
+    "auc": 0.8473333333333334,
+    "metrics_at_0.5": {
+     "tp": 207,
+     "fp": 18,
+     "tn": 82,
+     "fn": 63,
+     "precision": 0.92,
+     "recall": 0.7666666666666667,
+     "fpr": 0.18,
+     "accuracy": 0.7810810810810811,
+     "f1": 0.8363636363636363
+    }
+   }
+  }
+ },
+ "document_head": {
+  "weights": {
+   "d_band_frac": -0.9850701668104663,
+   "d_burstiness": 0.27179886827930655,
+   "d_citation_per1k": -0.24705820230171835,
+   "d_emdash_per1k": 0.657734838813973,
+   "d_excl_per1k": 0.044191655698259,
+   "d_funcword_rate": 0.36631268884079604,
+   "d_hapax": -0.1782570963272299,
+   "d_hot_per1k": -0.19226617735548193,
+   "d_kobak_per1k": 0.23726854793157837,
+   "d_long_frac": 0.37855096709730485,
+   "d_nominal_per1k": -0.5169039939586997,
+   "d_number_per1k": 0.046585425033051985,
+   "d_opening_repeat": 0.44036934160822094,
+   "d_paren_per1k": -0.8489692789147675,
+   "d_passive_per1k": -1.30774514923437,
+   "d_question_per1k": 0.10776956596800033,
+   "d_semicolon_per1k": 0.9029122677985344,
+   "d_sent_mean": -0.8584342753199203,
+   "d_sent_sd": 0.2868512837686799,
+   "d_ttr": 1.066698053460689,
+   "d_vague_per1k": 0.11510462604442312,
+   "g_filler": -0.5911811138907336,
+   "g_frame": 0.22917429201854148,
+   "g_hedge": -0.21107331530355872,
+   "g_human": -0.7153444062258822,
+   "g_lexicon": 0.1119962817492013,
+   "g_padding": -0.5947824656491998,
+   "g_punct": 0.6741625263188451,
+   "g_sourceless": 0.1513834431532553,
+   "g_tail": -0.4767561637707655,
+   "g_triad": 0.05476284235457091,
+   "g_vague": -0.28956642905341007,
+   "g_voice": 1.2112321112043132
+  },
+  "bias": 0.08735773542698734,
+  "scaler": {
+   "mean": {
+    "d_band_frac": 0.47713863506433213,
+    "d_burstiness": 0.4993832756948639,
+    "d_citation_per1k": 3.4453486922417667,
+    "d_emdash_per1k": 11.187392615573517,
+    "d_excl_per1k": 0.03765130521275848,
+    "d_funcword_rate": 0.3666535576242534,
+    "d_hapax": 0.724724124158216,
+    "d_hot_per1k": 0.5578227615767782,
+    "d_kobak_per1k": 2.514967066315052,
+    "d_long_frac": 0.08617229292948476,
+    "d_nominal_per1k": 36.03473908031498,
+    "d_number_per1k": 53.2004304466186,
+    "d_opening_repeat": 0.06266598674185685,
+    "d_paren_per1k": 18.403859386161354,
+    "d_passive_per1k": 14.418803274078604,
+    "d_question_per1k": 0.21600788927061015,
+    "d_semicolon_per1k": 3.326358742312947,
+    "d_sent_mean": 21.77507580531476,
+    "d_sent_sd": 10.67881685509468,
+    "d_ttr": 0.5878179034854909,
+    "d_vague_per1k": 0.6490608942655456,
+    "g_filler": 0.8292467375996521,
+    "g_frame": 0.29298219417701865,
+    "g_hedge": 0.09559287686695894,
+    "g_human": 19.683919603518323,
+    "g_lexicon": 3.0862857789738727,
+    "g_padding": 0.30608938829188054,
+    "g_punct": 11.299466276899343,
+    "g_sourceless": 0.09775051705079221,
+    "g_tail": 0.5624409052502224,
+    "g_triad": 0.1346851325591772,
+    "g_vague": 0.25375847878335944,
+    "g_voice": 1.7054087253745054
+   },
+   "sd": {
+    "d_band_frac": 0.1609744417207925,
+    "d_burstiness": 0.17333126039048077,
+    "d_citation_per1k": 8.198615762484447,
+    "d_emdash_per1k": 11.481223643991743,
+    "d_excl_per1k": 0.4635001273052535,
+    "d_funcword_rate": 0.048264200297028416,
+    "d_hapax": 0.062284402590392855,
+    "d_hot_per1k": 2.1084809255212567,
+    "d_kobak_per1k": 4.802684947896213,
+    "d_long_frac": 0.10697498674390318,
+    "d_nominal_per1k": 17.64031960126945,
+    "d_number_per1k": 41.11213544760162,
+    "d_opening_repeat": 0.10558240059915427,
+    "d_paren_per1k": 15.741154583248573,
+    "d_passive_per1k": 12.602023558244019,
+    "d_question_per1k": 1.0958832493983484,
+    "d_semicolon_per1k": 6.592541873702559,
+    "d_sent_mean": 6.671437327384124,
+    "d_sent_sd": 5.138887351236377,
+    "d_ttr": 0.07133972970249783,
+    "d_vague_per1k": 1.872079847746532,
+    "g_filler": 2.127618531751246,
+    "g_frame": 1.1125795460999177,
+    "g_hedge": 0.5930239408177082,
+    "g_human": 19.503260372879602,
+    "g_lexicon": 6.097170481313265,
+    "g_padding": 1.274994168409739,
+    "g_punct": 11.504341457773071,
+    "g_sourceless": 0.7274338117639616,
+    "g_tail": 1.6094060360868245,
+    "g_triad": 0.7323578739648492,
+    "g_vague": 1.0728923448969978,
+    "g_voice": 4.249133738129909
+   }
+  },
+  "names": [
+   "d_band_frac",
+   "d_burstiness",
+   "d_citation_per1k",
+   "d_emdash_per1k",
+   "d_excl_per1k",
+   "d_funcword_rate",
+   "d_hapax",
+   "d_hot_per1k",
+   "d_kobak_per1k",
+   "d_long_frac",
+   "d_nominal_per1k",
+   "d_number_per1k",
+   "d_opening_repeat",
+   "d_paren_per1k",
+   "d_passive_per1k",
+   "d_question_per1k",
+   "d_semicolon_per1k",
+   "d_sent_mean",
+   "d_sent_sd",
+   "d_ttr",
+   "d_vague_per1k",
+   "g_filler",
+   "g_frame",
+   "g_hedge",
+   "g_human",
+   "g_lexicon",
+   "g_padding",
+   "g_punct",
+   "g_sourceless",
+   "g_tail",
+   "g_triad",
+   "g_vague",
+   "g_voice"
+  ],
+  "thresholds": {
+   "fpr02": 0.41662301870488394,
+   "fpr05": 0.2197945898350099,
+   "fpr10": 0.08286276548408782
+  },
+  "eval": {
+   "train": {
+    "n": 547,
+    "auc": 0.9957350660463127,
+    "metrics_at_0.5": {
+     "tp": 268,
+     "fp": 4,
+     "tn": 272,
+     "fn": 3,
+     "precision": 0.9852941176470589,
+     "recall": 0.988929889298893,
+     "fpr": 0.014492753623188406,
+     "accuracy": 0.9872029250457038,
+     "f1": 0.987108655616943
+    }
+   },
+   "test": {
+    "n": 249,
+    "auc": 0.9962259239979178,
+    "metrics_at_0.5": {
+     "tp": 104,
+     "fp": 1,
+     "tn": 135,
+     "fn": 9,
+     "precision": 0.9904761904761905,
+     "recall": 0.9203539823008849,
+     "fpr": 0.007352941176470588,
+     "accuracy": 0.9598393574297188,
+     "f1": 0.9541284403669724
+    }
+   },
+   "blind": {
+    "n": 88,
+    "auc": 0.9982758620689656,
+    "metrics_at_0.5": {
+     "tp": 55,
+     "fp": 1,
+     "tn": 29,
+     "fn": 3,
+     "precision": 0.9821428571428571,
+     "recall": 0.9482758620689655,
+     "fpr": 0.03333333333333333,
+     "accuracy": 0.9545454545454546,
+     "f1": 0.9649122807017544
+    }
+   }
+  }
+ },
+ "combiner_head": {
+  "weights": {
+   "c_doc_p": 1.177966798179856,
+   "c_sent_mean": 2.1567135057759197,
+   "c_sent_top3": 0.575626056992386,
+   "c_frac_flagged": 0.7749141247539819,
+   "c_marker_evidence": 0.8720231960309449,
+   "c_burstiness": -0.006464462482076422
+  },
+  "bias": 0.258524281805098,
+  "scaler": {
+   "mean": {
+    "c_doc_p": 0.4902551506151842,
+    "c_sent_mean": 0.47830254660789306,
+    "c_sent_top3": 0.6686708660099238,
+    "c_frac_flagged": 0.3490561497948429,
+    "c_marker_evidence": 0.3803302422636312,
+    "c_burstiness": 0.4741077987577151
+   },
+   "sd": {
+    "c_doc_p": 0.45337271697616777,
+    "c_sent_mean": 0.3103198851462512,
+    "c_sent_top3": 0.32339126680486513,
+    "c_frac_flagged": 0.34790439709230614,
+    "c_marker_evidence": 0.6552752177950051,
+    "c_burstiness": 0.1781631214752997
+   }
+  },
+  "names": [
+   "c_doc_p",
+   "c_sent_mean",
+   "c_sent_top3",
+   "c_frac_flagged",
+   "c_marker_evidence",
+   "c_burstiness"
+  ],
+  "thresholds": {
+   "fpr02": 0.5397153702649624,
+   "fpr05": 0.1805419023878341,
+   "fpr10": 0.09624714142779384
+  },
+  "eval": {
+   "train": {
+    "n": 1044,
+    "auc": 0.9895019396591348,
+    "metrics_at_0.5": {
+     "tp": 479,
+     "fp": 13,
+     "tn": 532,
+     "fn": 20,
+     "precision": 0.9735772357723578,
+     "recall": 0.9599198396793587,
+     "fpr": 0.023853211009174313,
+     "accuracy": 0.9683908045977011,
+     "f1": 0.9667003027245207
+    }
+   },
+   "test": {
+    "n": 454,
+    "auc": 0.9984387197501952,
+    "metrics_at_0.5": {
+     "tp": 203,
+     "fp": 4,
+     "tn": 240,
+     "fn": 7,
+     "precision": 0.9806763285024155,
+     "recall": 0.9666666666666667,
+     "fpr": 0.01639344262295082,
+     "accuracy": 0.9757709251101322,
+     "f1": 0.973621103117506
+    }
+   },
+   "blind": {
+    "n": 152,
+    "auc": 0.9937739463601533,
+    "metrics_at_0.5": {
+     "tp": 110,
+     "fp": 0,
+     "tn": 36,
+     "fn": 6,
+     "precision": 1.0,
+     "recall": 0.9482758620689655,
+     "fpr": 0.0,
+     "accuracy": 0.9605263157894737,
+     "f1": 0.9734513274336283
+    }
+   }
+  },
+  "sentence_threshold_used": 0.759853184882189
+ },
+ "combiner_names": [
+  "c_doc_p",
+  "c_sent_mean",
+  "c_sent_top3",
+  "c_frac_flagged",
+  "c_marker_evidence",
+  "c_burstiness"
+ ],
+ "document_bands_by_threshold": {
+  "fpr02": {
+   "threshold_key": "fpr02",
+   "human_median": 0.0,
+   "human_p90": 0.03508536093560963,
+   "human_p95": 0.0850546780072904,
+   "ai_p05": 0.488034188034188,
+   "ai_p25": 1.0,
+   "ai_median": 1.0,
+   "n_human_docs": 47,
+   "n_ai_docs": 70
+  },
+  "fpr05": {
+   "threshold_key": "fpr05",
+   "human_median": 0.0,
+   "human_p90": 0.12074829931972789,
+   "human_p95": 0.1391304347826087,
+   "ai_p05": 0.6833520809898763,
+   "ai_p25": 1.0,
+   "ai_median": 1.0,
+   "n_human_docs": 47,
+   "n_ai_docs": 70
+  },
+  "fpr10": {
+   "threshold_key": "fpr10",
+   "human_median": 0.059012703006914295,
+   "human_p90": 0.19046172539489672,
+   "human_p95": 0.26327088212334115,
+   "ai_p05": 0.9249156355455568,
+   "ai_p25": 1.0,
+   "ai_median": 1.0,
+   "n_human_docs": 47,
+   "n_ai_docs": 70
+  }
+ },
+ "document_bands": {
+  "threshold_key": "fpr05",
+  "human_median": 0.0,
+  "human_p90": 0.12074829931972789,
+  "human_p95": 0.1391304347826087,
+  "ai_p05": 0.6833520809898763,
+  "ai_p25": 1.0,
+  "ai_median": 1.0,
+  "n_human_docs": 47,
+  "n_ai_docs": 70
+ },
+ "document_bands_per_source": [
+  {
+   "label": "human",
+   "genre": "thesis_jg",
+   "name": "msc_thesis_2020_JG_p1",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 6
+  },
+  {
+   "label": "human",
+   "genre": "thesis_jg",
+   "name": "msc_thesis_2020_JG_p2",
+   "holdout": true,
+   "share": 0.11261261261261261,
+   "n_windows": 8
+  },
+  {
+   "label": "human",
+   "genre": "thesis_jg",
+   "name": "msc_thesis_2020_JG_p3",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 4
+  },
+  {
+   "label": "human",
+   "genre": "thesis_jg",
+   "name": "msc_thesis_2020_JG_p4",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 5
+  },
+  {
+   "label": "human",
+   "genre": "thesis_jg",
+   "name": "msc_thesis_2020_JG_p5",
+   "holdout": false,
+   "share": 0.12074829931972789,
+   "n_windows": 5
+  },
+  {
+   "label": "human",
+   "genre": "thesis_jg",
+   "name": "msc_thesis_2020_JG_p6",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 6
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1987_verdugo_et_al_1987_molecular_mechanism_of_mucin_secretion_i",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 6
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1992_the_human_muc2_intestinal_mucin_has_cysteine_rich_subdomains",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 4
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1994_molecular_cloning_of_human_intestinal_mucin_muc2_cdna_identi",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 8
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1995_The_human_MUC2_mucin_apoprotein_appears_to_dimerize_before_O",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 17
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1996_biosynthesis_of_the_muc2_mucin_evidence_for_a_slow_assembly",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 11
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1997_similarities_of_integumentary_mucin_b_1_from_xenopus_laevis",
+   "holdout": false,
+   "share": 0.1391304347826087,
+   "n_windows": 7
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1998_Dimerization_of_the_Human_MUC2_Mucin_in_the_Endoplasmic_Reti",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 17
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1998_Evidence_that_a_peptide_corresponding_to_the_rat_Muc2_C_term",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 20
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1998_human_muc5ac_mucin_dimerizes_in_the_rough_endoplasmic_reticu",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 19
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1998_o_glycosylated_muc2_monomer_and_dimer_from_ls_174t_cells_are",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 21
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "1999_cysteine_rich_regions_of_pig_gastric_mucin_contain_von_wille",
+   "holdout": false,
+   "share": 0.05081033727551467,
+   "n_windows": 9
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2000_lontcheva_et_al_2000_molecular_mapping_of_statherin_and_hist",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 10
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2000_thornton_et_al_2000_characterization_of_mucins_from_cultured",
+   "holdout": false,
+   "share": 0.062366611335072326,
+   "n_windows": 16
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2001_Comparative_study_for_histology_proliferative_activity_glyco",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 9
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2001_Identification_of_a_nonmucin_glycoprotein_gp_340_from_a_puri",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 15
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2001_Role_of_the_cystine_knot_motif_at_the_C_terminus_of_rat_muci",
+   "holdout": false,
+   "share": 0.07692307692307693,
+   "n_windows": 15
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2001_n_terminal_cleavage_of_the_salivary_muc5b_mucin_analogy_with",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 14
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2002_Concentrated_solutions_of_salivary_MUC5B_mucin_do_not_replic",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 20
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2002_The_N_Terminus_of_the_MUC2_Mucin_Forms_Trimers_That_Are_Held",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 23
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2002_The_mouse_Muc5b_mucin_gene_cDNA_and_genomic_structures_chrom",
+   "holdout": false,
+   "share": 0.16130012150668288,
+   "n_windows": 13
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2003_The_role_of_calcium_in_mucin_packaging_within_goblet_cells",
+   "holdout": false,
+   "share": 0.13266331658291458,
+   "n_windows": 12
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2003_n_linked_oligosaccharides_play_a_role_in_disulphide_dependen",
+   "holdout": false,
+   "share": 0.0578058212904539,
+   "n_windows": 19
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2004_A_gradient_of_TFF3_trefoil_factor_family_3_peptide_synthesis",
+   "holdout": false,
+   "share": 0.049107142857142856,
+   "n_windows": 14
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2004_the_trefoil_protein_tff1_is_bound_to_muc5ac_in_human_gastric",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 14
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2005_ph_dependent_intraluminal_organization_of_mucin_granules_in",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 32
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2006_Cleavage_in_the_GDPH_sequence_of_the_C_terminal_cysteine_ric",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 24
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2006_kuver_et_al_2006_absence_of_cftr_is_associated_with_pleiotro",
+   "holdout": false,
+   "share": 0.08897742363877822,
+   "n_windows": 15
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2006_layer_by_layer_assembly_of_mucin_and_chitosan_influence_of_s",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 17
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2007_rousseau_et_al_2007_muc5b_and_muc5ac_are_the_major_oligomeri",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 12
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2011_s00894_010_0932_0",
+   "holdout": false,
+   "share": 0.10753317720530835,
+   "n_windows": 20
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2012_Perspectives_on_mucus_properties_and_formation_lessons_from",
+   "holdout": false,
+   "share": 0.09355179704016914,
+   "n_windows": 14
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2013_s12033_012_9562_3",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 12
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2015_Salivary_Mucin_19_GlycoproteinsINNATE_IMMUNE_FUNCTIONS_IN_ST",
+   "holdout": false,
+   "share": 0.10297082941255545,
+   "n_windows": 29
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2015_intestinal_muc2_mucin_supramolecular_topology_by_packing_and",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 13
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2017_2017_Abdullah_Defective_postsecretory_maturation_of_MUC5B_mu",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 20
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2017_defective_postsecretory_maturation_of_muc5b_mucin_in_cystic",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 20
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2018_Assembly_Release_and_Transport_of_Airway_Mucins_in_Pigs_and",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 9
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2018_intracellular_processing_of_human_secreted_polymeric_airway",
+   "holdout": false,
+   "share": 0.14707520891364903,
+   "n_windows": 7
+  },
+  {
+   "label": "human",
+   "genre": "paper",
+   "name": "2019_studies_on_the_insoluble_glycoprotein_complex_from_human_col",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 20
+  },
+  {
+   "label": "human",
+   "genre": "thesis",
+   "name": "2012_Assaf_Thesis_final_a",
+   "holdout": true,
+   "share": 0.02135111186125997,
+   "n_windows": 90
+  },
+  {
+   "label": "human",
+   "genre": "thesis",
+   "name": "2022_PhDFinal_GabeJavitt",
+   "holdout": false,
+   "share": 0.0,
+   "n_windows": 27
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0166",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 7
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0150",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0066",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0051",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0193",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0089",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_doc",
+   "name": "claude_doc::COL3A1_ARM_POSITION",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 12
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0071",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0014",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_doc",
+   "name": "claude_doc::Job_posts_from_Batya_Dec_1_2_2026",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0117",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0140",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0196",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0160",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 7
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0183",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0127",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0080",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0056",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_doc",
+   "name": "claude_doc::CONVERSION_THRESHOLD_THEORY",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0096",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0175",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0195",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0088",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0105",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0153",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0168",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 8
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0144",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0040",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0132",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0169",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0116",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0161",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 7
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0010",
+   "holdout": true,
+   "share": 0.6833520809898763,
+   "n_windows": 14
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0113",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0013",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0083",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0074",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0159",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 7
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0131",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0115",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0024",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0133",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_doc",
+   "name": "claude_doc::VEDS_MARKET_RESEARCH",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 8
+  },
+  {
+   "label": "ai",
+   "genre": "claude_doc",
+   "name": "claude_doc::Mountain_plot_sections_what_to_cut",
+   "holdout": false,
+   "share": 0.5254901960784314,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0182",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0015",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0009",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0060",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0078",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0046",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0003",
+   "holdout": false,
+   "share": 0.6489576328177539,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0025",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 2
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0114",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0123",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0173",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0179",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0086",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0064",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0119",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0000",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0065",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0120",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0005",
+   "holdout": false,
+   "share": 0.5138376383763837,
+   "n_windows": 8
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0050",
+   "holdout": true,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0151",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 4
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0001",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0011",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0075",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 6
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0052",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 5
+  },
+  {
+   "label": "ai",
+   "genre": "claude_code",
+   "name": "claude_code_0198",
+   "holdout": false,
+   "share": 1.0,
+   "n_windows": 3
+  }
+ ],
+ "marker_rates": {
+  "filler_worth_noting": {
+   "human_per1k": 0.015449582861262745,
+   "ai_per1k": 0.015585306173339775,
+   "lift": 1.0053330269818928
+  },
+  "filler_sentence_adverb": {
+   "human_per1k": 1.2462663508085283,
+   "ai_per1k": 0.06623755123669404,
+   "lift": 0.06068581808915589
+  },
+  "meta_this_section": {
+   "human_per1k": 0.020599443815016993,
+   "ai_per1k": 0.08961551049670372,
+   "lift": 3.255468011082488
+  },
+  "meta_in_summary": {
+   "human_per1k": 0.07724791430631373,
+   "ai_per1k": 0.015585306173339775,
+   "lift": 0.29324834154216894
+  },
+  "frame_not_just": {
+   "human_per1k": 0.051498609537542483,
+   "ai_per1k": 0.01948163271667472,
+   "lift": 0.47938698026460813
+  },
+  "frame_isnt_about": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0,
+   "lift": 1.0
+  },
+  "frame_rather_than": {
+   "human_per1k": 0.046348748583788235,
+   "ai_per1k": 0.5299004098935524,
+   "lift": 9.58140905455501
+  },
+  "frame_far_from": {
+   "human_per1k": 0.005149860953754248,
+   "ai_per1k": 0.0,
+   "lift": 0.6600720647222789
+  },
+  "frame_while_also": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0077926530866698875,
+   "lift": 1.7792653086669887
+  },
+  "tail_participle": {
+   "human_per1k": 0.870326501184468,
+   "ai_per1k": 0.10130449012670854,
+   "lift": 0.12643546454292787
+  },
+  "tail_which_in_turn": {
+   "human_per1k": 0.015449582861262745,
+   "ai_per1k": 0.04675591852001933,
+   "lift": 2.2301315832727657
+  },
+  "triad_adjectives": {
+   "human_per1k": 0.025749304768771242,
+   "ai_per1k": 0.02727428580334461,
+   "lift": 1.0426576417202247
+  },
+  "triad_clauses": {
+   "human_per1k": 0.1596456895663817,
+   "ai_per1k": 0.14026775556005797,
+   "lift": 0.8857740856496019
+  },
+  "nominalisation": {
+   "human_per1k": 0.036049026676279745,
+   "ai_per1k": 0.0038963265433349437,
+   "lift": 0.30177242704877977
+  },
+  "padding_plays_role": {
+   "human_per1k": 0.11329694098259348,
+   "ai_per1k": 0.011688979630004832,
+   "lift": 0.17590849746277798
+  },
+  "padding_in_order_to": {
+   "human_per1k": 0.10299721907508497,
+   "ai_per1k": 0.0038963265433349437,
+   "lift": 0.12297936760816248
+  },
+  "padding_when_it_comes": {
+   "human_per1k": 0.06694819239880523,
+   "ai_per1k": 0.0038963265433349437,
+   "lift": 0.1805932811431541
+  },
+  "padding_serve_as": {
+   "human_per1k": 0.10814708002883922,
+   "ai_per1k": 0.023377959260009663,
+   "lift": 0.2825119270985135
+  },
+  "intensifier_empty": {
+   "human_per1k": 0.06179833144505098,
+   "ai_per1k": 0.05844489815002416,
+   "lift": 0.9532937155009894
+  },
+  "vague_quantifier": {
+   "human_per1k": 0.28324235245648366,
+   "ai_per1k": 0.023377959260009663,
+   "lift": 0.113823801304291
+  },
+  "vague_significant": {
+   "human_per1k": 0.07209805335255949,
+   "ai_per1k": 0.03117061234667955,
+   "lift": 0.5014809811613641
+  },
+  "em_dash_rhetoric": {
+   "human_per1k": 3.2856112884952107,
+   "ai_per1k": 16.602247401150198,
+   "lift": 5.040718078355479
+  },
+  "colon_dramatic": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.01948163271667472,
+   "lift": 2.948163271667472
+  },
+  "rhetorical_question": {
+   "human_per1k": 0.015449582861262745,
+   "ai_per1k": 0.03117061234667955,
+   "lift": 1.617732305127329
+  },
+  "triple_dot_trailing": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.16364571482006762,
+   "lift": 17.364571482006763
+  },
+  "coach_second_person": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.69354612471362,
+   "lift": 70.354612471362
+  },
+  "voice_i_will": {
+   "human_per1k": 0.010299721907508497,
+   "ai_per1k": 1.6130791889406668,
+   "lift": 79.95573517390498
+  },
+  "voice_agreement_open": {
+   "human_per1k": 0.005149860953754248,
+   "ai_per1k": 0.1246824493867182,
+   "lift": 8.890012244854491
+  },
+  "voice_done_status": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.3117061234667955,
+   "lift": 32.17061234667955
+  },
+  "gpt_opener_polite": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0038963265433349437,
+   "lift": 1.3896326543334943
+  },
+  "gpt_dive_in": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.015585306173339775,
+   "lift": 2.5585306173339775
+  },
+  "gpt_takeaways": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0077926530866698875,
+   "lift": 1.7792653086669887
+  },
+  "gpt_today_world": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0077926530866698875,
+   "lift": 1.7792653086669887
+  },
+  "gpt_hope_helps": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0077926530866698875,
+   "lift": 1.7792653086669887
+  },
+  "gpt_as_an_ai": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0038963265433349437,
+   "lift": 1.3896326543334943
+  },
+  "emoji_bullet": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.01948163271667472,
+   "lift": 2.948163271667472
+  },
+  "arrow_glyph": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0,
+   "lift": 1.0
+  },
+  "hedge_stack": {
+   "human_per1k": 0.07209805335255949,
+   "ai_per1k": 0.01948163271667472,
+   "lift": 0.35910270113311527
+  },
+  "hedge_both_sides": {
+   "human_per1k": 0.036049026676279745,
+   "ai_per1k": 0.011688979630004832,
+   "lift": 0.47099756923151237
+  },
+  "hedge_nuance": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0,
+   "lift": 1.0
+  },
+  "claim_widely": {
+   "human_per1k": 0.03089916572252549,
+   "ai_per1k": 0.011688979630004832,
+   "lift": 0.5303037176149409
+  },
+  "claim_superlative": {
+   "human_per1k": 0.03089916572252549,
+   "ai_per1k": 0.04285959197668438,
+   "lift": 1.2924369248825927
+  },
+  "bold_label_runin": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0,
+   "lift": 1.0
+  },
+  "header_question": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0,
+   "lift": 1.0
+  },
+  "parallel_bullets": {
+   "human_per1k": 0.0,
+   "ai_per1k": 0.0,
+   "lift": 1.0
+  },
+  "human_citation": {
+   "human_per1k": 6.231331754042641,
+   "ai_per1k": 1.1572089833704782,
+   "lift": 0.18701280902340317
+  },
+  "human_measurement": {
+   "human_per1k": 8.337624884128129,
+   "ai_per1k": 3.3469445007247165,
+   "lift": 0.40214366928579753
+  },
+  "human_stats": {
+   "human_per1k": 0.07209805335255949,
+   "ai_per1k": 0.7130277574302947,
+   "lift": 8.806880649475882
+  },
+  "human_methods_detail": {
+   "human_per1k": 1.4162117622824182,
+   "ai_per1k": 0.09351183704003865,
+   "lift": 0.07257816810764828
+  },
+  "human_gene_notation": {
+   "human_per1k": 14.126068596147904,
+   "ai_per1k": 4.924956750775369,
+   "lift": 0.3491039051777204
+  },
+  "human_first_person_lab": {
+   "human_per1k": 0.25234318673395817,
+   "ai_per1k": 0.07013387778002898,
+   "lift": 0.30545438887762166
+  },
+  "human_hedge_specific": {
+   "human_per1k": 0.07209805335255949,
+   "ai_per1k": 0.023377959260009663,
+   "lift": 0.40656212780919826
+  },
+  "lex_hot_word": {
+   "human_per1k": 0.35019054485528894,
+   "ai_per1k": 0.6428938796502658,
+   "lift": 1.8126346984276727
+  },
+  "lex_kobak_word": {
+   "human_per1k": 2.9251210217324135,
+   "ai_per1k": 2.3845518445209857,
+   "lift": 0.8158272952941598
+  }
+ },
+ "human_profile": {
+  "source": [
+   "msc_thesis_2020_JG_p1",
+   "msc_thesis_2020_JG_p2",
+   "msc_thesis_2020_JG_p3",
+   "msc_thesis_2020_JG_p4",
+   "msc_thesis_2020_JG_p5",
+   "msc_thesis_2020_JG_p6",
+   "msc_thesis_2020_JG_p7"
+  ],
+  "n_words": 8771.0,
+  "n_sents": 399.0,
+  "sent_len_mean": 21.977443609022558,
+  "sent_len_sd": 15.240658998151881,
+  "sent_len_p10": 9,
+  "sent_len_p50": 18,
+  "sent_len_p90": 40,
+  "burstiness": 0.6934682335799521,
+  "emdash_per1k": 0.34203625584311936,
+  "semicolon_per1k": 0.0,
+  "citation_per1k": 1.8241933644966366,
+  "number_per1k": 71.0295291300878,
+  "passive_per1k": 26.56481587048227,
+  "hot_per1k": 0.7980845969672786,
+  "kobak_per1k": 3.876410899555353,
+  "vague_per1k": 0.9120966822483183,
+  "ttr": 0.19917911298597651
+ },
+ "markers": [
+  {
+   "id": "filler_worth_noting",
+   "group": "filler",
+   "affinity": "any",
+   "why": "Filler opener. The sentence says the same thing without it.",
+   "fix": "Delete the opener and start with the claim itself.",
+   "prior": 1.6
+  },
+  {
+   "id": "filler_sentence_adverb",
+   "group": "filler",
+   "affinity": "any",
+   "why": "Stock sentence-initial adverb. LLMs use these to glue sentences that are already in order.",
+   "fix": "Cut the adverb, or replace it with the actual logical link (because, but, so).",
+   "prior": 0.7
+  },
+  {
+   "id": "meta_this_section",
+   "group": "filler",
+   "affinity": "gpt",
+   "why": "Signposting the reader through the document, which research papers rarely do.",
+   "fix": "Delete; let the content stand, or state the result directly.",
+   "prior": 1.0
+  },
+  {
+   "id": "meta_in_summary",
+   "group": "filler",
+   "affinity": "any",
+   "why": "Closure formula. AI output nearly always ends a block with one.",
+   "fix": "Drop the formula and give the conclusion as a plain statement.",
+   "prior": 1.1
+  },
+  {
+   "id": "frame_not_just",
+   "group": "frame",
+   "affinity": "any",
+   "why": "The 'not just X but Y' frame. It is the single most reliable LLM sentence shape.",
+   "fix": "State Y directly. If X matters, make it a separate sentence.",
+   "prior": 1.9
+  },
+  {
+   "id": "frame_isnt_about",
+   "group": "frame",
+   "affinity": "any",
+   "why": "Mirrored negation ('it isn't X, it's Y'). A rhetorical move, not an argument.",
+   "fix": "Keep only the positive claim.",
+   "prior": 1.9
+  },
+  {
+   "id": "frame_rather_than",
+   "group": "frame",
+   "affinity": "any",
+   "why": "'Rather than X, Y' used as decoration rather than a real contrast.",
+   "fix": "If both sides matter, say both plainly; if not, delete the X side.",
+   "prior": 0.8
+  },
+  {
+   "id": "frame_far_from",
+   "group": "frame",
+   "affinity": "any",
+   "why": "Set-up phrase that builds suspense instead of stating the finding.",
+   "fix": "Replace with the finding.",
+   "prior": 1.1
+  },
+  {
+   "id": "frame_while_also",
+   "group": "frame",
+   "affinity": "any",
+   "why": "'...while also ensuring...' balance clause. Adds no information.",
+   "fix": "Split into two statements, or delete the clause.",
+   "prior": 1.4
+  },
+  {
+   "id": "tail_participle",
+   "group": "tail",
+   "affinity": "any",
+   "why": "Participial tail bolted onto the end of a sentence to editorialise about it.",
+   "fix": "Cut the tail, or turn it into its own sentence with a stated subject.",
+   "prior": 1.7
+  },
+  {
+   "id": "tail_which_in_turn",
+   "group": "tail",
+   "affinity": "any",
+   "why": "'..., which in turn highlights...' chain. Commentary on the sentence instead of content.",
+   "fix": "Delete the clause or make the point directly in a new sentence.",
+   "prior": 1.4
+  },
+  {
+   "id": "triad_adjectives",
+   "group": "triad",
+   "affinity": "any",
+   "why": "Three-adjective run before a noun. The rule of three is an LLM reflex.",
+   "fix": "Keep the one adjective that carries information.",
+   "prior": 1.2
+  },
+  {
+   "id": "triad_clauses",
+   "group": "triad",
+   "affinity": "any",
+   "why": "Three parallel items in a single sentence, evenly weighted.",
+   "fix": "Say the item that matters; put the rest in a list only if each is needed.",
+   "prior": 0.9
+  },
+  {
+   "id": "nominalisation",
+   "group": "padding",
+   "affinity": "any",
+   "why": "Noun-heavy phrase where a verb would do.",
+   "fix": "Use the verb: 'we used', 'we applied', 'we measured'.",
+   "prior": 1.0
+  },
+  {
+   "id": "padding_plays_role",
+   "group": "padding",
+   "affinity": "any",
+   "why": "'plays a crucial role in' - the standard LLM way to assert importance without a mechanism.",
+   "fix": "Name what it actually does: binds, cleaves, inhibits, raises, delays.",
+   "prior": 1.5
+  },
+  {
+   "id": "padding_in_order_to",
+   "group": "padding",
+   "affinity": "any",
+   "why": "Three words where one ('to') works.",
+   "fix": "Replace with 'to'.",
+   "prior": 0.5
+  },
+  {
+   "id": "padding_when_it_comes",
+   "group": "padding",
+   "affinity": "any",
+   "why": "Prepositional padding.",
+   "fix": "Rewrite around the noun, or delete.",
+   "prior": 0.9
+  },
+  {
+   "id": "padding_serve_as",
+   "group": "padding",
+   "affinity": "any",
+   "why": "Linking verb plus abstract noun instead of a verb that says what happens.",
+   "fix": "Use a concrete verb.",
+   "prior": 1.0
+  },
+  {
+   "id": "intensifier_empty",
+   "group": "vague",
+   "affinity": "any",
+   "why": "Intensifier with nothing behind it.",
+   "fix": "Delete it, or give the number that makes the point.",
+   "prior": 1.0
+  },
+  {
+   "id": "vague_quantifier",
+   "group": "vague",
+   "affinity": "any",
+   "why": "Quantity without a quantity.",
+   "fix": "Give the count, or name the items.",
+   "prior": 1.1
+  },
+  {
+   "id": "vague_significant",
+   "group": "vague",
+   "affinity": "any",
+   "why": "A size claim with no size. In a paper this needs a number and a test.",
+   "fix": "Give the effect size, n, and the test, or say 'higher' without the adverb.",
+   "prior": 0.9
+  },
+  {
+   "id": "em_dash_rhetoric",
+   "group": "punct",
+   "affinity": "claude",
+   "why": "Em or en dash. Claude reaches for it as a rhetorical pause far more often than human authors in this field.",
+   "fix": "Use a comma, a colon, or a full stop.",
+   "prior": 0.6
+  },
+  {
+   "id": "colon_dramatic",
+   "group": "punct",
+   "affinity": "any",
+   "why": "Dramatic colon drop. A blog move, not a paper move.",
+   "fix": "Write the sentence out.",
+   "prior": 1.5
+  },
+  {
+   "id": "rhetorical_question",
+   "group": "punct",
+   "affinity": "any",
+   "why": "Rhetorical question used as a heading or transition.",
+   "fix": "Answer it in a statement and delete the question.",
+   "prior": 1.2
+  },
+  {
+   "id": "triple_dot_trailing",
+   "group": "punct",
+   "affinity": "any",
+   "why": "Trailing ellipsis in expository prose.",
+   "fix": "End the sentence.",
+   "prior": 0.4
+  },
+  {
+   "id": "coach_second_person",
+   "group": "voice",
+   "affinity": "any",
+   "why": "Coaching the reader. Scientific prose does not address the reader like this.",
+   "fix": "Rewrite in the third person, or in the first person plural used in papers.",
+   "prior": 1.3
+  },
+  {
+   "id": "voice_i_will",
+   "group": "voice",
+   "affinity": "claude_code",
+   "why": "Assistant voice: the model narrating what it is about to do.",
+   "fix": "Delete; this belongs in a chat window, not in a document.",
+   "prior": 2.2
+  },
+  {
+   "id": "voice_agreement_open",
+   "group": "voice",
+   "affinity": "claude_code",
+   "why": "Conversational agreement opener. A chat artefact left in the text.",
+   "fix": "Delete the whole opener.",
+   "prior": 2.6
+  },
+  {
+   "id": "voice_done_status",
+   "group": "voice",
+   "affinity": "claude_code",
+   "why": "Work-report phrasing from an agent session.",
+   "fix": "Rewrite as a statement about the work, not about the worker.",
+   "prior": 1.8
+  },
+  {
+   "id": "gpt_opener_polite",
+   "group": "gpt_style",
+   "affinity": "gpt",
+   "why": "Service-desk opener.",
+   "fix": "Delete.",
+   "prior": 2.8
+  },
+  {
+   "id": "gpt_dive_in",
+   "group": "gpt_style",
+   "affinity": "gpt",
+   "why": "'Let's dive in' register.",
+   "fix": "Delete, or replace with the heading of what follows.",
+   "prior": 2.2
+  },
+  {
+   "id": "gpt_takeaways",
+   "group": "gpt_style",
+   "affinity": "gpt",
+   "why": "Content-marketing furniture.",
+   "fix": "Remove the label; keep only content a reader of a paper would expect.",
+   "prior": 2.0
+  },
+  {
+   "id": "gpt_today_world",
+   "group": "gpt_style",
+   "affinity": "gpt",
+   "why": "Essay-mill opening clause.",
+   "fix": "Delete the whole clause and start with the subject.",
+   "prior": 2.6
+  },
+  {
+   "id": "gpt_hope_helps",
+   "group": "gpt_style",
+   "affinity": "gpt",
+   "why": "Sign-off left in from a chat answer.",
+   "fix": "Delete.",
+   "prior": 3.0
+  },
+  {
+   "id": "gpt_as_an_ai",
+   "group": "gpt_style",
+   "affinity": "gpt",
+   "why": "Explicit model self-reference.",
+   "fix": "Delete the sentence.",
+   "prior": 3.5
+  },
+  {
+   "id": "emoji_bullet",
+   "group": "gpt_style",
+   "affinity": "any",
+   "why": "Emoji used as a bullet or status marker.",
+   "fix": "Remove. Use words.",
+   "prior": 2.4
+  },
+  {
+   "id": "arrow_glyph",
+   "group": "gpt_style",
+   "affinity": "claude_code",
+   "why": "Arrow or bullet glyph inside prose: agent-report formatting.",
+   "fix": "Write the relation in words.",
+   "prior": 1.2
+  },
+  {
+   "id": "hedge_stack",
+   "group": "hedge",
+   "affinity": "claude",
+   "why": "Two hedges stacked. One is enough; two mean the claim was never checked.",
+   "fix": "Keep a single hedge and state the evidence, or drop the claim.",
+   "prior": 1.5
+  },
+  {
+   "id": "hedge_both_sides",
+   "group": "hedge",
+   "affinity": "claude",
+   "why": "Both-sides balancing move, used to avoid committing.",
+   "fix": "Commit to the claim the data support, and state the limit separately.",
+   "prior": 1.4
+  },
+  {
+   "id": "hedge_nuance",
+   "group": "hedge",
+   "affinity": "claude",
+   "why": "'It's more nuanced than that' - an assertion of sophistication, not a finding.",
+   "fix": "Say what the complication is, concretely.",
+   "prior": 1.8
+  },
+  {
+   "id": "claim_widely",
+   "group": "sourceless",
+   "affinity": "any",
+   "why": "Appeal to the literature with no citation attached.",
+   "fix": "Cite the specific paper, or delete the claim.",
+   "prior": 1.6
+  },
+  {
+   "id": "claim_superlative",
+   "group": "sourceless",
+   "affinity": "any",
+   "why": "Superlative with no comparison behind it.",
+   "fix": "Say what it does better and by how much, or drop the superlative.",
+   "prior": 1.4
+  },
+  {
+   "id": "bold_label_runin",
+   "group": "format",
+   "affinity": "claude_code",
+   "why": "Bold label followed by a colon at the start of a list item: the agent report format.",
+   "fix": "Write the item as a sentence.",
+   "prior": 1.9
+  },
+  {
+   "id": "header_question",
+   "group": "format",
+   "affinity": "gpt",
+   "why": "Question used as a section heading.",
+   "fix": "Use a noun phrase that names the content.",
+   "prior": 1.3
+  },
+  {
+   "id": "parallel_bullets",
+   "group": "format",
+   "affinity": "any",
+   "why": "Three or more bullets of near-identical length and shape.",
+   "fix": "Turn into prose, or vary the items so each says something different.",
+   "prior": 1.2
+  },
+  {
+   "id": "human_citation",
+   "group": "human",
+   "affinity": "any",
+   "why": "Specific citation.",
+   "fix": "",
+   "prior": -1.4
+  },
+  {
+   "id": "human_measurement",
+   "group": "human",
+   "affinity": "any",
+   "why": "Concrete measurement with a unit.",
+   "fix": "",
+   "prior": -1.1
+  },
+  {
+   "id": "human_stats",
+   "group": "human",
+   "affinity": "any",
+   "why": "Statistic reported with its value.",
+   "fix": "",
+   "prior": -1.3
+  },
+  {
+   "id": "human_methods_detail",
+   "group": "human",
+   "affinity": "any",
+   "why": "Bench detail that only someone who did the work writes.",
+   "fix": "",
+   "prior": -1.6
+  },
+  {
+   "id": "human_gene_notation",
+   "group": "human",
+   "affinity": "any",
+   "why": "Gene, protein or mutation notation.",
+   "fix": "",
+   "prior": -0.5
+  },
+  {
+   "id": "human_first_person_lab",
+   "group": "human",
+   "affinity": "any",
+   "why": "First-person lab narrative in the past tense.",
+   "fix": "",
+   "prior": -0.9
+  },
+  {
+   "id": "human_hedge_specific",
+   "group": "human",
+   "affinity": "any",
+   "why": "Specific, owned limitation.",
+   "fix": "",
+   "prior": -1.2
+  },
+  {
+   "id": "lex_hot_word",
+   "group": "lexicon",
+   "affinity": "any",
+   "why": "Word from the measured LLM excess-vocabulary list (Kobak et al. 2025; Juzek and Ward 2025).",
+   "fix": "Replace with the plain word you would use at the bench.",
+   "prior": 1.3
+  },
+  {
+   "id": "lex_kobak_word",
+   "group": "lexicon",
+   "affinity": "any",
+   "why": "Style word that rose sharply in PubMed abstracts after 2022 (Kobak et al. 2025).",
+   "fix": "Use a plainer verb or adjective.",
+   "prior": 0.4
+  }
+ ]
+}

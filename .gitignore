@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env/
+env/
+
+# Local configuration and credentials
+config.json
+*.local.json
+
+# Withheld from the public repository (see README, "What is not here")
+tools/aidetect/corpus/
+tools/aidetect/data/joseph_style.json
+tools/aidetect/data/style_pairs.jsonl
+tools/aidetect/data/watch_*.json
+tools/aidetect/data/watch_log.txt
+tools/paperget/library/
+tools/paperget/browser-profile/
+datasets/*/data/
+datasets/*/work/
+datasets/*/exports/
+research/*/data/raw/
+research/*/data/processed/
+
+# Logs and scratch
+logs/
+*.log
+.DS_Store
+Thumbs.db

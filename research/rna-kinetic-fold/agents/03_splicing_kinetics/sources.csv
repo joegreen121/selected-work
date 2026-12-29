@@ -1,0 +1,43 @@
+id,type,title,link,note
+S01,paper,Global donor and acceptor splicing site kinetics in human cells (Wachutka 2019 eLife),https://doi.org/10.7554/eLife.45056,PMID 31025937; K562 TT-seq 2-60 min; per-site half-lives in Suppl. file 2; GEO GSE129635
+S02,paper,The kinetics of pre-mRNA splicing in the Drosophila genome and the influence of gene architecture (Pai 2017 eLife),https://doi.org/10.7554/eLife.32537,PMID 29280736; S2 median t1/2 2.0 min; GEO GSE93763
+S03,paper,Integrative classification of human coding and noncoding genes through RNA metabolism profiles (Mukherjee 2017 NSMB),https://doi.org/10.1038/nsmb.3325,PMID 27870833; HEK293 4sU 7.5-60 min; GEO GSE84722 (ST2 per-intron theta)
+S04,paper,High-resolution sequencing and modeling identifies distinct dynamic RNA regulatory strategies (Rabani 2014 Cell),https://doi.org/10.1016/j.cell.2014.11.015,PMID 25497548; mouse DC; median 14.0 min; GEO GSE56977
+S05,paper,Splicing kinetics and coordination revealed by direct nascent RNA sequencing through nanopores (Drexler 2020 Mol Cell),https://doi.org/10.1016/j.molcel.2019.11.017,PMID 31839405; nano-COP; GEO GSE123191
+S06,paper,Co-transcriptional splicing regulates 3-prime end cleavage during mammalian erythropoiesis (Reimer 2021 Mol Cell),https://doi.org/10.1016/j.molcel.2020.12.018,PMID 33440169; MEL LRS median 128-154 nt; GEO GSE144205
+S07,paper,Splicing of nascent RNA coincides with intron exit from RNA polymerase II (Oesterreich 2016 Cell),https://doi.org/10.1016/j.cell.2016.02.045,PMID 27020755; SMIT onset 26-27 nt; GEO GSE70908
+S08,paper,Long-read sequencing of nascent RNA reveals coupling among RNA processing events (Herzel 2018 Genome Res),https://doi.org/10.1101/gr.232025.117,PMID 29903723; S. pombe; GEO GSE104681
+S09,paper,Pre-mRNA splicing is facilitated by an optimal RNA polymerase II elongation rate (Fong 2014 Genes Dev),https://doi.org/10.1101/gad.252106.114,PMID 25452276; WT 1.7 / R749H 0.5 kb/min; GEO GSE63375
+S10,paper,Alternative RNA structures formed during transcription depend on elongation rate and modify RNA processing (Saldi 2021 Mol Cell),https://doi.org/10.1016/j.molcel.2021.01.040,PMID 33631106; nascent structure vs coSE; GEO GSE149018
+S11,paper,CAR-SPLASH identifies nascent pre-mRNA structures implicated in kinetic coupling and alternative splicing (Shenasa 2025 PNAS),https://doi.org/10.1073/pnas.2504034122,PMID 41021809; GEO GSE288523 GSE288524
+S12,paper,Mutually exclusive splicing of the insect Dscam pre-mRNA directed by competing intronic RNA secondary structures (Graveley 2005 Cell),https://doi.org/10.1016/j.cell.2005.07.028,PMID 16213213
+S13,paper,Splicing of a critical exon of human Survival Motor Neuron is regulated by a unique silencer element located in the last intron (Singh 2006 MCB),https://doi.org/10.1128/MCB.26.4.1333-1346.2006,PMID 16449646; ISS-N1
+S14,paper,An intronic structure enabled by a long-distance interaction serves as a novel target for splicing correction in SMA (Singh 2013 NAR),https://doi.org/10.1093/nar/gkt609,PMID 23861442; ISTL1
+S15,paper,Structure of tau exon 10 splicing regulatory element RNA and destabilization by FTDP-17 mutations (Varani 1999 PNAS),https://doi.org/10.1073/pnas.96.14.8229,PMID 10393977
+S16,paper,Stabilization of the tau exon 10 stem loop alters pre-mRNA splicing (Donahue 2006 JBC),https://doi.org/10.1074/jbc.C600143200,PMID 16782711
+S17,paper,Quantitative prediction of variant effects on alternative splicing in MAPT using endogenous pre-mRNA structure probing (Kumar 2022 eLife),https://doi.org/10.7554/eLife.73888,PMID 35695373; 47+6 variants
+S18,paper,Efficient RNA polymerase II pause release requires U2 snRNP function (Caizzi 2021 Mol Cell),https://doi.org/10.1016/j.molcel.2021.02.016,PMID 33689748; GEO GSE148433 (K562)
+S19,paper,Pre-mRNA splicing order is predetermined and maintains splicing fidelity across multi-intronic transcripts (Choquet 2023 NSMB),https://doi.org/10.1038/s41594-023-01035-2,PMID 37443198; IFRD2 DMS; GEO GSE232455
+S20,paper,Detained introns are a novel widespread class of post-transcriptionally spliced introns (Boutz 2015 Genes Dev),https://doi.org/10.1101/gad.247361.114,PMID 25561496; GEO GSE57231
+S21,paper,Transient N-6-methyladenosine transcriptome sequencing reveals a regulatory role of m6A in splicing efficiency (Louloupi 2018 Cell Rep),https://doi.org/10.1016/j.celrep.2018.05.077,PMID 29924987; HEK293T BrU; GEO GSE83561
+S22,paper,RNA structure maps across mammalian cellular compartments (Sun 2019 NSMB),https://doi.org/10.1038/s41594-019-0200-7,PMID 30886404; icSHAPE chromatin; GEO GSE117840
+S23,paper,Dynamic imaging of nascent RNA reveals general principles of transcription dynamics and stochastic splice site selection (Wan 2021 Cell),https://doi.org/10.1016/j.cell.2021.04.012,PMID 33979654; GEO GSE134377 and related series
+S24,paper,Kinetic competition during the transcription cycle results in stochastic RNA processing (Coulon 2014 eLife),https://doi.org/10.7554/eLife.03939,PMID 25271374
+S25,paper,A slow RNA polymerase II affects alternative splicing in vivo (de la Mata 2003 Mol Cell),https://doi.org/10.1016/j.molcel.2003.08.001,PMID 14536091
+S26,paper,How slow RNA polymerase II elongation favors alternative exon skipping (Dujardin 2014 Mol Cell),https://doi.org/10.1016/j.molcel.2014.03.044,PMID 24793692
+S27,paper,Live-cell visualization of pre-mRNA splicing with single-molecule sensitivity (Martin 2013 Cell Rep),https://doi.org/10.1016/j.celrep.2013.08.013,PMID 24035393; 20-50 s intron lifetimes
+S28,paper,Rates of in situ transcription and splicing in large human genes (Singh and Padgett 2009 NSMB),https://doi.org/10.1038/nsmb.1666,PMID 19820712; 5-10 min; 3.8 kb/min
+S29,paper,Deep sequencing of subcellular RNA fractions shows splicing to be predominantly co-transcriptional (Tilgner 2012 Genome Res),https://doi.org/10.1101/gr.134445.111,PMID 22955974; median coSI 0.75 chromatin RNA
+S30,paper,Ultrashort and progressive 4sU-tagging reveals key characteristics of RNA processing at nucleotide resolution (Windhager 2012 Genome Res),https://doi.org/10.1101/gr.131847.111,PMID 22539649; GEO GSE31653
+S31,paper,Conserved long-range base pairings are associated with pre-mRNA processing of human genes (Kalmykova 2021 Nat Commun),https://doi.org/10.1038/s41467-021-22549-7,PMID 33863890; GEO GSE153303
+S32,paper,Evidence for widespread association of mammalian splicing and conserved long-range RNA structures (Pervouchine 2012 RNA),https://doi.org/10.1261/rna.029249.111,PMID 22128342
+S33,paper,Structural disruption of exonic stem-loops immediately upstream of the intron regulates mammalian splicing (Saha 2020 NAR),https://doi.org/10.1093/nar/gkaa358,PMID 32402057
+S34,paper,RNA structure replaces the need for U2AF2 in splicing (Lin 2016 Genome Res),https://doi.org/10.1101/gr.181008.114,PMID 26566657
+S35,paper,Short artificial hairpins sequester splicing signals and inhibit yeast pre-mRNA splicing (Goguel 1993 MCB),https://doi.org/10.1128/MCB.13.11.6841-6848.1993,PMID 8413277
+S36,paper,Effects of RNA secondary structure on alternative splicing of pre-mRNA: is folding limited to a region behind the transcribing RNA polymerase? (Eperon 1988 Cell),https://doi.org/10.1016/0092-8674(88)90202-4,PMID 2840206
+S37,paper,Genome-wide probing of eukaryotic nascent RNA structure elucidates cotranscriptional folding and its antimutagenic effect (Yu 2023 Nat Commun),https://doi.org/10.1038/s41467-023-41550-w,PMID 37730811; eSPET-seq SRA SRP291653
+S38,paper,Genome-wide quantification of RNA flow across subcellular compartments (Ietswaart 2024 Mol Cell),https://doi.org/10.1016/j.molcel.2024.06.008,PMID 38964322; GEO GSE208225 GSE230029 GSE231290 GSE230018 GSE264556
+S39,review,Nascent RNA and the coordination of splicing with transcription (Neugebauer 2019 CSH Perspect Biol),https://doi.org/10.1101/cshperspect.a032227,PMID 31371351; 75-87% co-transcriptional (as cited by Reimer 2021)
+S40,review,Timing is everything: advances in quantifying splicing kinetics (Merens 2024 Trends Cell Biol),https://doi.org/10.1016/j.tcb.2024.03.007,PMID 38777664; found but not read (no OA full text)
+S41,preprint,Spatial organization of transcript elongation and splicing kinetics (Casill et al. 2021 bioRxiv; SKaTER-seq),https://doi.org/10.1101/2021.01.28.428713,not peer reviewed; not read in full
+S42,paper,Genome-wide dynamics of Pol II elongation and its interplay with promoter proximal pausing chromatin and exons (Jonkers 2014 eLife),https://doi.org/10.7554/eLife.02407,PMID 24843027; elongation-rate context (Agent 02 domain)

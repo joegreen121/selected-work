@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI text checker</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>AI text checker</h1>
+    <button class="themetoggle" id="theme">light / dark</button>
+  </header>
+  <p class="sub" id="prov">loading model&hellip;</p>
+
+  <div class="grid">
+    <div>
+      <div class="card">
+        <h2>Text to check</h2>
+        <textarea id="input" placeholder="Paste a paragraph, a section, or a whole chapter here."></textarea>
+        <div class="controls">
+          <button class="primary" id="scan">Check text</button>
+          <label class="inline" for="sens">sensitivity</label>
+          <select id="sens">
+            <option value="low">low &mdash; fewest false alarms</option>
+            <option value="normal" selected>normal</option>
+            <option value="high">high &mdash; catches more, flags more</option>
+          </select>
+          <label class="inline"><input type="checkbox" id="dorw" checked> suggest rewrites</label>
+          <button class="ghost" id="clear">clear</button>
+        </div>
+        <p class="hint" id="hint">Title pages, headings, captions and reference lists are dropped before scoring.</p>
+      </div>
+
+      <div class="card" id="verdictCard" hidden>
+        <h2>Verdict</h2>
+        <div class="tile">
+          <div>
+            <div class="hero"><span id="heroNum">0</span><small id="heroUnit">%</small></div>
+            <div class="verdict" id="verdictLine"><span class="dot"></span><span id="verdictText"></span></div>
+          </div>
+          <div style="flex:1">
+            <div class="meter" id="meter"><div class="fill" id="meterFill"></div><div class="tick" id="tickHuman"></div><div class="tick" id="tickAI"></div></div>
+            <div class="scalerow"><span>0%</span><span id="scaleMid"></span><span>100%</span></div>
+            <p class="why" id="bandNote"></p>
+            <div class="fp" id="fpRow" hidden>
+              <span>style leaning</span>
+              <div class="fpbar" id="fpBar"></div>
+              <span id="fpText"></span>
+            </div>
+          </div>
+        </div>
+        <details class="prov"><summary>what this number means</summary>
+          <p id="meaning"></p>
+        </details>
+      </div>
+
+      <div class="card" id="mapCard" hidden>
+        <h2>Passage map <span style="text-transform:none;letter-spacing:0;font-weight:400">&mdash; each row is about 250 words, in order</span></h2>
+        <div class="map" id="map"></div>
+      </div>
+
+      <div class="card" id="sentCard" hidden>
+        <h2 id="sentHead">Flagged sentences</h2>
+        <div id="sents"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card" id="statsCard" hidden>
+        <h2>Measured against human writing</h2>
+        <table class="stats">
+          <thead><tr><th>feature</th><th class="num">this text</th><th class="num">human</th></tr></thead>
+          <tbody id="statsBody"></tbody>
+        </table>
+        <p class="why" style="margin-top:9px">Human baseline: pre-2020 scientific writing and Joseph's 2020 MSc thesis. Red means this text sits on the AI side of the baseline.</p>
+      </div>
+
+      <div class="card" id="famCard" hidden>
+        <h2>Pattern families found</h2>
+        <table class="stats"><tbody id="famBody"></tbody></table>
+      </div>
+
+      <div class="card" id="promptCard" hidden>
+        <h2>Hand the hard ones to Claude</h2>
+        <p class="why">For sentences a mechanical edit cannot fix, this is a ready prompt carrying your measured habits.</p>
+        <button class="ghost" id="copyPrompt">copy deep-rewrite prompt</button>
+      </div>
+
+      <div class="card">
+        <h2>How to read this</h2>
+        <p class="why">A high score is evidence, not proof. The sentence list is the useful part: each flag names the pattern and why it reads as a model.</p>
+        <p class="why">Rewrites only cut padding, unpick a construction, or swap a word for a plainer one. Anything needing a fact, a number or a citation is left to you and marked.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

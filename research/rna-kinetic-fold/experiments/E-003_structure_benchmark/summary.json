@@ -1,0 +1,359 @@
+{
+ "n_rnas": {
+  "ArchiveII": 3950,
+  "PDB_TS1": 62,
+  "PDB_TS2": 39,
+  "bpRNA_TS0": 1288,
+  "bpRNA_new": 5388
+ },
+ "f1": {
+  "all|ArchiveII": {
+   "ORACLE_best_of_top3_clusters": 0.67,
+   "centroid": 0.596,
+   "cluster1": 0.594,
+   "mea": 0.593,
+   "mfe": 0.578
+  },
+  "all|PDB_TS1": {
+   "ORACLE_best_of_top3_clusters": 0.662,
+   "centroid": 0.601,
+   "cluster1": 0.607,
+   "mea": 0.609,
+   "mfe": 0.611
+  },
+  "all|PDB_TS2": {
+   "ORACLE_best_of_top3_clusters": 0.787,
+   "centroid": 0.771,
+   "cluster1": 0.768,
+   "mea": 0.771,
+   "mfe": 0.775
+  },
+  "all|bpRNA_TS0": {
+   "ORACLE_best_of_top3_clusters": 0.569,
+   "centroid": 0.51,
+   "cluster1": 0.504,
+   "mea": 0.504,
+   "mfe": 0.492
+  },
+  "all|bpRNA_new": {
+   "ORACLE_best_of_top3_clusters": 0.704,
+   "centroid": 0.63,
+   "cluster1": 0.626,
+   "mea": 0.626,
+   "mfe": 0.617
+  },
+  "canonical|ArchiveII": {
+   "ORACLE_best_of_top3_clusters": 0.674,
+   "centroid": 0.599,
+   "cluster1": 0.597,
+   "mea": 0.596,
+   "mfe": 0.58
+  },
+  "canonical|PDB_TS1": {
+   "ORACLE_best_of_top3_clusters": 0.776,
+   "centroid": 0.706,
+   "cluster1": 0.707,
+   "mea": 0.712,
+   "mfe": 0.712
+  },
+  "canonical|PDB_TS2": {
+   "ORACLE_best_of_top3_clusters": 0.893,
+   "centroid": 0.886,
+   "cluster1": 0.88,
+   "mea": 0.884,
+   "mfe": 0.887
+  },
+  "canonical|bpRNA_TS0": {
+   "ORACLE_best_of_top3_clusters": 0.592,
+   "centroid": 0.53,
+   "cluster1": 0.523,
+   "mea": 0.523,
+   "mfe": 0.509
+  },
+  "canonical|bpRNA_new": {
+   "ORACLE_best_of_top3_clusters": 0.704,
+   "centroid": 0.631,
+   "cluster1": 0.627,
+   "mea": 0.626,
+   "mfe": 0.617
+  }
+ },
+ "mcc": {
+  "all|ArchiveII": {
+   "ORACLE_best_of_top3_clusters": 0.671,
+   "centroid": 0.598,
+   "cluster1": 0.594,
+   "mea": 0.593,
+   "mfe": 0.578
+  },
+  "all|PDB_TS1": {
+   "ORACLE_best_of_top3_clusters": 0.677,
+   "centroid": 0.614,
+   "cluster1": 0.615,
+   "mea": 0.617,
+   "mfe": 0.618
+  },
+  "all|PDB_TS2": {
+   "ORACLE_best_of_top3_clusters": 0.799,
+   "centroid": 0.784,
+   "cluster1": 0.78,
+   "mea": 0.783,
+   "mfe": 0.786
+  },
+  "all|bpRNA_TS0": {
+   "ORACLE_best_of_top3_clusters": 0.577,
+   "centroid": 0.517,
+   "cluster1": 0.511,
+   "mea": 0.511,
+   "mfe": 0.499
+  },
+  "all|bpRNA_new": {
+   "ORACLE_best_of_top3_clusters": 0.711,
+   "centroid": 0.637,
+   "cluster1": 0.633,
+   "mea": 0.632,
+   "mfe": 0.624
+  },
+  "canonical|ArchiveII": {
+   "ORACLE_best_of_top3_clusters": 0.675,
+   "centroid": 0.601,
+   "cluster1": 0.598,
+   "mea": 0.597,
+   "mfe": 0.581
+  },
+  "canonical|PDB_TS1": {
+   "ORACLE_best_of_top3_clusters": 0.777,
+   "centroid": 0.709,
+   "cluster1": 0.708,
+   "mea": 0.713,
+   "mfe": 0.712
+  },
+  "canonical|PDB_TS2": {
+   "ORACLE_best_of_top3_clusters": 0.893,
+   "centroid": 0.887,
+   "cluster1": 0.881,
+   "mea": 0.885,
+   "mfe": 0.888
+  },
+  "canonical|bpRNA_TS0": {
+   "ORACLE_best_of_top3_clusters": 0.603,
+   "centroid": 0.54,
+   "cluster1": 0.534,
+   "mea": 0.534,
+   "mfe": 0.521
+  },
+  "canonical|bpRNA_new": {
+   "ORACLE_best_of_top3_clusters": 0.711,
+   "centroid": 0.637,
+   "cluster1": 0.633,
+   "mea": 0.633,
+   "mfe": 0.625
+  }
+ },
+ "diffs": {
+  "ArchiveII": {
+   "mea": {
+    "diff": 0.015827001990464787,
+    "ci95": [
+     0.00310229107871181,
+     0.027190646230919886
+    ]
+   },
+   "centroid": {
+    "diff": 0.01927499526146387,
+    "ci95": [
+     0.006058620528490582,
+     0.035109242542963943
+    ]
+   },
+   "cluster1": {
+    "diff": 0.017099607718034388,
+    "ci95": [
+     0.0032508593727291974,
+     0.030663941406636107
+    ]
+   },
+   "ORACLE_best_of_top3_clusters": {
+    "diff": 0.09384061488228174,
+    "ci95": [
+     0.07452414973694273,
+     0.10970110282062243
+    ]
+   }
+  },
+  "PDB_TS1": {
+   "mea": {
+    "diff": 0.0002573959731722541,
+    "ci95": [
+     -0.031311651526305356,
+     0.028204665960432054
+    ]
+   },
+   "centroid": {
+    "diff": -0.00567777201860638,
+    "ci95": [
+     -0.030780127847920884,
+     0.013211105649538677
+    ]
+   },
+   "cluster1": {
+    "diff": -0.004777337828265028,
+    "ci95": [
+     -0.03783366425715678,
+     0.027933753533657103
+    ]
+   },
+   "ORACLE_best_of_top3_clusters": {
+    "diff": 0.06391652409078931,
+    "ci95": [
+     0.030842798129568316,
+     0.10345998241007495
+    ]
+   }
+  },
+  "PDB_TS2": {
+   "mea": {
+    "diff": -0.0036116991510438054,
+    "ci95": [
+     -0.009811468047893667,
+     0.0011926058437686366
+    ]
+   },
+   "centroid": {
+    "diff": -0.0008741906841166691,
+    "ci95": [
+     -0.010567382101622344,
+     0.009917169397791081
+    ]
+   },
+   "cluster1": {
+    "diff": -0.007012430912875178,
+    "ci95": [
+     -0.0134596664388546,
+     -0.0017685401317114886
+    ]
+   },
+   "ORACLE_best_of_top3_clusters": {
+    "diff": 0.005686931620939704,
+    "ci95": [
+     -0.004992105865299449,
+     0.01938997521910617
+    ]
+   }
+  },
+  "bpRNA_TS0": {
+   "mea": {
+    "diff": 0.013170664952976807,
+    "ci95": [
+     0.007784674779223431,
+     0.018411003338676915
+    ]
+   },
+   "centroid": {
+    "diff": 0.020138733072556345,
+    "ci95": [
+     0.014571438825998526,
+     0.02580125252181887
+    ]
+   },
+   "cluster1": {
+    "diff": 0.013744797312439834,
+    "ci95": [
+     0.008086221738349962,
+     0.019708347993166384
+    ]
+   },
+   "ORACLE_best_of_top3_clusters": {
+    "diff": 0.08217652202413588,
+    "ci95": [
+     0.074302336628185,
+     0.09064012961070166
+    ]
+   }
+  },
+  "bpRNA_new": {
+   "mea": {
+    "diff": 0.008806835346875179,
+    "ci95": [
+     0.005894088615301074,
+     0.011664598823733788
+    ]
+   },
+   "centroid": {
+    "diff": 0.013606518502996887,
+    "ci95": [
+     0.010467708837513716,
+     0.016728512705028984
+    ]
+   },
+   "cluster1": {
+    "diff": 0.009677952695507225,
+    "ci95": [
+     0.006684545662511504,
+     0.012737436477194677
+    ]
+   },
+   "ORACLE_best_of_top3_clusters": {
+    "diff": 0.08728729888091842,
+    "ci95": [
+     0.08297151729992694,
+     0.09197650189778359
+    ]
+   }
+  }
+ },
+ "brier": {
+  "brier_paired_prob": {
+   "ArchiveII": 0.1725,
+   "PDB_TS1": 0.1412,
+   "PDB_TS2": 0.079,
+   "bpRNA_TS0": 0.2341,
+   "bpRNA_new": 0.1851
+  },
+  "brier_mfe_binary": {
+   "ArchiveII": 0.2361,
+   "PDB_TS1": 0.1814,
+   "PDB_TS2": 0.0846,
+   "bpRNA_TS0": 0.3012,
+   "bpRNA_new": 0.2408
+  }
+ },
+ "reliability_all_sets": {
+  "mean_predicted_p": {
+   "0": 0.0346,
+   "1": 0.1432,
+   "2": 0.2466,
+   "3": 0.3481,
+   "4": 0.4492,
+   "5": 0.5488,
+   "6": 0.65,
+   "7": 0.7512,
+   "8": 0.8524,
+   "9": 0.9767
+  },
+  "observed_fraction_in_reference": {
+   "0": 0.0443,
+   "1": 0.1071,
+   "2": 0.1556,
+   "3": 0.1844,
+   "4": 0.2241,
+   "5": 0.2818,
+   "6": 0.3149,
+   "7": 0.3836,
+   "8": 0.4665,
+   "9": 0.7149
+  },
+  "n_pairs": {
+   "0": 751912.0,
+   "1": 149732.0,
+   "2": 81527.0,
+   "3": 57163.0,
+   "4": 48727.0,
+   "5": 42218.0,
+   "6": 41710.0,
+   "7": 44586.0,
+   "8": 58543.0,
+   "9": 233051.0
+  }
+ }
+}

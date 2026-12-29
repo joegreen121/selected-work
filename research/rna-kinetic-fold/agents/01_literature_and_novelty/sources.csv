@@ -1,0 +1,119 @@
+id,type,title,link,note
+L01,journal_article,COFOLD: an RNA secondary structure prediction method that takes co-transcriptional folding into account,https://doi.org/10.1093/nar/gkt174,"Proctor JR et al. 2013, Nucleic Acids Res; PMID 23511969; cotranscriptional_prediction"
+L02,journal_article,RNA folding at elementary step resolution,https://doi.org/10.1017/s1355838200992161,"Flamm C et al. 2000, RNA; PMID 10744018; kinetic_simulation"
+L03,journal_article,Kinefold web server for RNA/DNA folding path and structure prediction including pseudoknots and knots,https://doi.org/10.1093/nar/gki447,"Xayaphoummine A et al. 2005, Nucleic Acids Res; PMID 15980546; kinetic_simulation"
+L04,journal_article,Modeling RNA folding paths with pseudoknots: application to hepatitis delta virus ribozyme,https://doi.org/10.1073/pnas.110533697,"Isambert H et al. 2000, Proc Natl Acad Sci U S A; PMID 10823910; kinetic_simulation"
+L05,journal_article,DrTransformer: heuristic cotranscriptional RNA folding using the nearest neighbor energy model,https://doi.org/10.1093/bioinformatics/btad034,"Badelt S et al. 2023, Bioinformatics; PMID 36655786; cotranscriptional_prediction"
+L06,journal_article,BarMap: RNA folding on dynamic energy landscapes,https://doi.org/10.1261/rna.2093310,"Hofacker IL et al. 2010, RNA; PMID 20504954; kinetic_landscape"
+L07,journal_article,Efficient computation of RNA folding dynamics,https://doi.org/10.1088/0305-4470/37/17/005,"Wolfinger MT et al. 2004, J Phys A Math Gen; PMID none; kinetic_landscape"
+L08,journal_article,Folding kinetics of large RNAs,https://doi.org/10.1016/j.jmb.2008.02.064,"Geis M et al. 2008, J Mol Biol; PMID 18440024; cotranscriptional_prediction"
+L09,journal_article,Computing folding pathways between RNA secondary structures,https://doi.org/10.1093/nar/gkp1054,"Dotu I et al. 2010, Nucleic Acids Res; PMID 20044352; folding_pathways"
+L10,journal_article,RNAKinetics: a web server that models secondary structure kinetics of an elongating RNA,https://doi.org/10.1142/s0219720006001904,"Danilova LV et al. 2006, J Bioinform Comput Biol; PMID 16819804; cotranscriptional_prediction"
+L11,journal_article,Thermodynamic and kinetic folding of riboswitches,https://doi.org/10.1016/bs.mie.2014.10.060,"Badelt S et al. 2015, Methods Enzymol; PMID 25726466; kinetic_landscape"
+L12,journal_article,Cotranscriptional folding kinetics of ribonucleic acid secondary structures,https://doi.org/10.1063/1.3671644,"Zhao P et al. 2011, J Chem Phys; PMID 22225186; cotranscriptional_prediction"
+L13,journal_article,Predicting Cotranscriptional Folding Kinetics For Riboswitch,https://doi.org/10.1021/acs.jpcb.8b04249,"Sun TT et al. 2018, J Phys Chem B; PMID 29985608; cotranscriptional_prediction"
+L14,journal_article,Landscape Zooming toward the Prediction of RNA Cotranscriptional Folding,https://doi.org/10.1021/acs.jctc.1c01233,"Xu X et al. 2022, J Chem Theory Comput; PMID 35133833; cotranscriptional_prediction"
+L15,journal_article,Kinetic pathway of HIV-1 TAR cotranscriptional folding,https://doi.org/10.1093/nar/gkae362,"Jin L et al. 2024, Nucleic Acids Res; PMID 38738640; cotranscriptional_prediction"
+L16,journal_article,Computational modeling of cotranscriptional RNA folding,https://doi.org/10.1016/j.csbj.2025.06.005,"Jin L et al. 2025, Comput Struct Biotechnol J; PMID 40599241; review"
+L17,journal_article,Cotranscriptional Kinetic Folding of RNA Secondary Structures Including Pseudoknots,https://doi.org/10.1089/cmb.2020.0606,"Thanh VH et al. 2021, J Comput Biol; PMID 33902324; cotranscriptional_prediction"
+L18,journal_article,In silico methods for co-transcriptional RNA secondary structure prediction and for investigating alternative RNA structure expression,https://doi.org/10.1016/j.ymeth.2017.04.009,"Meyer IM et al. 2017, Methods; PMID 28433606; review"
+L19,journal_article,Transient RNA structure features are evolutionarily conserved and can be computationally predicted,https://doi.org/10.1093/nar/gkt319,"Zhu JY et al. 2013, Nucleic Acids Res; PMID 23625966; transient_structure"
+L20,journal_article,CoBold: a method for identifying different functional classes of transient RNA structure features that can impact RNA structure formation in vivo,https://doi.org/10.1093/nar/gkaa900,"Martin AL et al. 2021, Nucleic Acids Res; PMID 33095878; transient_structure"
+L21,journal_article,RNAxplorer: harnessing the power of guiding potentials to sample RNA landscapes,https://doi.org/10.1093/bioinformatics/btab066,"Entzian G et al. 2021, Bioinformatics; PMID 33538792; kinetic_landscape"
+L22,preprint,KinPFN: Bayesian Approximation of RNA Folding Kinetics using Prior-Data Fitted Networks,https://doi.org/10.1101/2024.10.15.618378,"Scheuer D et al. 2024, bioRxiv; PMID none; ml_kinetics"
+L23,journal_article,Dynamic extended folding: modeling the RNA secondary structures during co-transcriptional folding,https://doi.org/10.1016/j.jtbi.2009.07.027,"Cao H et al. 2009, J Theor Biol; PMID 19643109; cotranscriptional_prediction"
+L24,journal_article,ViennaRNA Package 2.0,https://doi.org/10.1186/1748-7188-6-26,"Lorenz R et al. 2011, Algorithms Mol Biol; PMID 22115189; thermodynamic"
+L25,journal_article,Cotranscriptional folding of a riboswitch at nucleotide resolution,https://doi.org/10.1038/nsmb.3316,"Watters KE et al. 2016, Nat Struct Mol Biol; PMID 27798597; cotranscriptional_probing"
+L26,journal_article,Distributed biotin-streptavidin transcription roadblocks for mapping cotranscriptional RNA folding,https://doi.org/10.1093/nar/gkx233,"Strobel EJ et al. 2017, Nucleic Acids Res; PMID 28398514; cotranscriptional_probing"
+L27,journal_article,Computationally reconstructing cotranscriptional RNA folding from experimental data reveals rearrangement of non-native folding intermediates,https://doi.org/10.1016/j.molcel.2020.12.017,"Yu AM et al. 2021, Mol Cell; PMID 33453165; probing_constrained_kinetics"
+L28,journal_article,Observation of coordinated RNA folding events by systematic cotranscriptional RNA structure probing,https://doi.org/10.1038/s41467-023-43395-9,"Szyjka CE et al. 2023, Nat Commun; PMID 38030633; cotranscriptional_probing"
+L29,journal_article,Systematic analysis of cotranscriptional RNA folding using transcription elongation complex display,https://doi.org/10.1038/s41467-025-57415-3,"Kelly SL et al. 2025, Nat Commun; PMID 40064876; cotranscriptional_probing"
+L30,journal_article,Sequential structure probing of cotranscriptional RNA folding intermediates,https://doi.org/10.1038/s41467-025-60425-w,"Szyjka CE et al. 2025, Nat Commun; PMID 40450030; cotranscriptional_probing"
+L31,journal_article,In vivo probing of nascent RNA structures reveals principles of cotranscriptional folding,https://doi.org/10.1093/nar/gkx617,"Incarnato D et al. 2017, Nucleic Acids Res; PMID 28934475; nascent_probing"
+L32,journal_article,Genome-wide probing of eukaryotic nascent RNA structure elucidates cotranscriptional folding and its antimutagenic effect,https://doi.org/10.1038/s41467-023-41550-w,"Yu G et al. 2023, Nat Commun; PMID 37730811; nascent_probing"
+L33,journal_article,Rapid folding of nascent RNA regulates eukaryotic RNA biogenesis,https://doi.org/10.1016/j.molcel.2025.02.025,"Scharfen L et al. 2025, Mol Cell; PMID 40139190; nascent_probing"
+L34,journal_article,Comparative RNA Structure Analysis of Nascent and Mature Transcripts in Saccharomyces cerevisiae,https://doi.org/10.3791/69945,"Alagar Boopathy LR et al. 2026, J Vis Exp; PMID 41838652; nascent_probing"
+L35,journal_article,Transcription Regulation Through Nascent RNA Folding,https://doi.org/10.1016/j.jmb.2021.166975,"Scharfen L et al. 2021, J Mol Biol; PMID 33811916; review"
+L36,journal_article,A Two-Way Street: Regulatory Interplay between RNA Polymerase and Nascent RNA Structure,https://doi.org/10.1016/j.tibs.2015.12.009,"Zhang J et al. 2016, Trends Biochem Sci; PMID 26822487; review"
+L37,journal_article,Nascent Transcript Folding Plays a Major Role in Determining RNA Polymerase Elongation Rates,https://doi.org/10.1016/j.molcel.2020.06.002,"Turowski TW et al. 2020, Mol Cell; PMID 32585128; transcription_structure_coupling"
+L38,journal_article,Nascent RNA structure modulates the transcriptional dynamics of RNA polymerases,https://doi.org/10.1073/pnas.1205063109,"Zamft B et al. 2012, Proc Natl Acad Sci U S A; PMID 22615360; transcription_structure_coupling"
+L39,journal_article,Alternative RNA structures formed during transcription depend on elongation rate and modify RNA processing,https://doi.org/10.1016/j.molcel.2021.01.040,"Saldi T et al. 2021, Mol Cell; PMID 33631106; premrna_structure_splicing"
+L40,journal_article,Transcription elongation rate affects nascent histone pre-mRNA folding and 3' end processing,https://doi.org/10.1101/gad.310896.117,"Saldi T et al. 2018, Genes Dev; PMID 29483154; premrna_structure_processing"
+L41,journal_article,CAR-SPLASH identifies nascent pre-mRNA structures implicated in kinetic coupling and alternative splicing,https://doi.org/10.1073/pnas.2504034122,"Shenasa H et al. 2025, Proc Natl Acad Sci U S A; PMID 41021809; premrna_structure_splicing"
+L42,journal_article,Comprehensive analysis of Saccharomyces cerevisiae intron structures in vivo,https://doi.org/10.1038/s41594-025-01565-x,"Rangan R et al. 2025, Nat Struct Mol Biol; PMID 40473812; premrna_structure_splicing"
+L43,preprint,Control of gene output by intron RNA structure,https://doi.org/10.1101/2025.11.08.687378,"Scharfen L et al. 2025, bioRxiv; PMID 41278789; premrna_structure_splicing"
+L44,preprint,A starvation-remodeled pre-mRNA structure controls U1 recruitment and nutrient-stress adaptation in yeast,https://doi.org/10.64898/2026.08.06.743327,"Tsang J et al. 2026, bioRxiv; PMID none; premrna_structure_splicing"
+L45,journal_article,Quantitative prediction of variant effects on alternative splicing in MAPT using endogenous pre-messenger RNA structure probing,https://doi.org/10.7554/elife.73888,"Kumar J et al. 2022, Elife; PMID 35695373; premrna_structure_splicing"
+L46,journal_article,Determination of RNA structural diversity and its role in HIV-1 RNA splicing,https://doi.org/10.1038/s41586-020-2253-5,"Tomezsko PJ et al. 2020, Nature; PMID 32555469; ensemble_deconvolution"
+L47,journal_article,Conserved long-range base pairings are associated with pre-mRNA processing of human genes,https://doi.org/10.1038/s41467-021-22549-7,"Kalmykova S et al. 2021, Nat Commun; PMID 33863890; premrna_structure_splicing"
+L48,journal_article,Multiple competing RNA structures dynamically control alternative splicing in the human ATE1 gene,https://doi.org/10.1093/nar/gkaa1208,"Kalinina M et al. 2021, Nucleic Acids Res; PMID 33330934; premrna_structure_splicing"
+L49,journal_article,RNA structure maps across mammalian cellular compartments,https://doi.org/10.1038/s41594-019-0200-7,"Sun L et al. 2019, Nat Struct Mol Biol; PMID 30886404; compartment_probing"
+L50,journal_article,Pre-mRNA splicing order is predetermined and maintains splicing fidelity across multi-intronic transcripts,https://doi.org/10.1038/s41594-023-01035-2,"Choquet K et al. 2023, Nat Struct Mol Biol; PMID 37443198; splicing_kinetics"
+L51,journal_article,Using secondary structure to predict the effects of genetic variants on alternative splicing,https://doi.org/10.1002/humu.23790,"Wang R et al. 2019, Hum Mutat; PMID 31074545; splicing_prediction"
+L52,journal_article,RNA structure in splicing: An evolutionary perspective,https://doi.org/10.1080/15476286.2016.1208893,"Lin CL et al. 2016, RNA Biol; PMID 27454491; review"
+L53,journal_article,RNA structure in alternative splicing regulation: from mechanism to therapy,https://doi.org/10.3724/abbs.2024119,"Bao N et al. 2024, Acta Biochim Biophys Sin; PMID 39034824; review"
+L54,journal_article,Emerging and re-emerging themes in co-transcriptional pre-mRNA splicing,https://doi.org/10.1016/j.molcel.2024.08.036,"Carrocci TJ et al. 2024, Mol Cell; PMID 39366353; review"
+L55,journal_article,Predicting Splicing from Primary Sequence with Deep Learning,https://doi.org/10.1016/j.cell.2018.12.015,"Jaganathan K et al. 2019, Cell; PMID 30661751; splicing_prediction"
+L56,journal_article,Pre-mRNA splicing is facilitated by an optimal RNA polymerase II elongation rate,https://doi.org/10.1101/gad.252106.114,"Fong N et al. 2014, Genes Dev; PMID 25452276; transcription_kinetics"
+L57,journal_article,"Genome-wide dynamics of Pol II elongation and its interplay with promoter proximal pausing, chromatin, and exons",https://doi.org/10.7554/elife.02407,"Jonkers I et al. 2014, Elife; PMID 24843027; transcription_kinetics"
+L58,journal_article,Rate of elongation by RNA polymerase II is associated with specific gene features and epigenetic modifications,https://doi.org/10.1101/gr.171405.113,"Veloso A et al. 2014, Genome Res; PMID 24714810; transcription_kinetics"
+L59,journal_article,4sUDRB-seq: measuring genomewide transcriptional elongation rates and initiation frequencies within cells,https://doi.org/10.1186/gb-2014-15-5-r69,"Fuchs G et al. 2014, Genome Biol; PMID 24887486; transcription_kinetics"
+L60,journal_article,Nascent transcript sequencing visualizes transcription at nucleotide resolution,https://doi.org/10.1038/nature09652,"Churchman LS et al. 2011, Nature; PMID 21248844; transcription_kinetics"
+L61,journal_article,Kinetic measurement of gene-specific RNA polymerase II transcription elongation rates,https://doi.org/10.1101/gr.280852.125,"Liu H et al. 2025, Genome Res; PMID 41125442; transcription_kinetics"
+L62,journal_article,Global donor and acceptor splicing site kinetics in human cells,https://doi.org/10.7554/elife.45056,"Wachutka L et al. 2019, Elife; PMID 31025937; splicing_kinetics"
+L63,journal_article,Splicing Kinetics and Coordination Revealed by Direct Nascent RNA Sequencing through Nanopores,https://doi.org/10.1016/j.molcel.2019.11.017,"Drexler HL et al. 2020, Mol Cell; PMID 31839405; splicing_kinetics"
+L64,journal_article,Splicing of Nascent RNA Coincides with Intron Exit from RNA Polymerase II,https://doi.org/10.1016/j.cell.2016.02.045,"Oesterreich FC et al. 2016, Cell; PMID 27020755; splicing_kinetics"
+L65,journal_article,Long-read sequencing of nascent RNA reveals coupling among RNA processing events,https://doi.org/10.1101/gr.232025.117,"Herzel L et al. 2018, Genome Res; PMID 29903723; splicing_kinetics"
+L66,journal_article,Co-transcriptional splicing regulates 3' end cleavage during mammalian erythropoiesis,https://doi.org/10.1016/j.molcel.2020.12.018,"Reimer KA et al. 2021, Mol Cell; PMID 33440169; splicing_kinetics"
+L67,journal_article,Modelling reveals kinetic advantages of co-transcriptional splicing,https://doi.org/10.1371/journal.pcbi.1002215,"Aitken S et al. 2011, PLoS Comput Biol; PMID 22022255; splicing_model"
+L68,preprint,Spatial organization of transcript elongation and splicing kinetics,https://doi.org/10.1101/2021.01.28.428713,"Casill AD et al. 2021, bioRxiv; PMID none; splicing_model"
+L69,journal_article,RNAstructure: software for RNA secondary structure prediction and analysis,https://doi.org/10.1186/1471-2105-11-129,"Reuter JS et al. 2010, BMC Bioinformatics; PMID 20230624; probing_constrained"
+L70,journal_article,"Accurate SHAPE-directed RNA secondary structure modeling, including pseudoknots",https://doi.org/10.1073/pnas.1219988110,"Hajdin CE et al. 2013, Proc Natl Acad Sci U S A; PMID 23503844; probing_constrained"
+L71,journal_article,Genome-scale deconvolution of RNA structure ensembles,https://doi.org/10.1038/s41592-021-01075-w,"Morandi E et al. 2021, Nat Methods; PMID 33619392; ensemble_deconvolution"
+L72,journal_article,"Discovery of a large-scale, cell-state-responsive allosteric switch in the 7SK RNA using DANCE-MaP",https://doi.org/10.1016/j.molcel.2022.02.009,"Olson SW et al. 2022, Mol Cell; PMID 35320755; ensemble_deconvolution"
+L73,preprint,Discovery and Quantification of Long-Range RNA Base Pairs in Coronavirus Genomes with SEARCH-MaP and SEISMIC-RNA,https://doi.org/10.1101/2024.04.29.591762,"Allan MF et al. 2024, bioRxiv; PMID none; ensemble_deconvolution"
+L74,journal_article,DMS-MaPseq for genome-wide or targeted RNA structure probing in vivo,https://doi.org/10.1038/nmeth.4057,"Zubradt M et al. 2017, Nat Methods; PMID 27819661; probing_method"
+L75,journal_article,RNA motif discovery by SHAPE and mutational profiling (SHAPE-MaP),https://doi.org/10.1038/nmeth.3029,"Siegfried NA et al. 2014, Nat Methods; PMID 25028896; probing_method"
+L76,journal_article,Structural imprints in vivo decode RNA regulatory mechanisms,https://doi.org/10.1038/nature14263,"Spitale RC et al. 2015, Nature; PMID 25799993; probing_method"
+L77,journal_article,RNA Duplex Map in Living Cells Reveals Higher-Order Transcriptome Structure,https://doi.org/10.1016/j.cell.2016.04.028,"Lu Z et al. 2016, Cell; PMID 27180905; duplex_mapping"
+L78,journal_article,In Vivo Mapping of Eukaryotic RNA Interactomes Reveals Principles of Higher-Order Organization and Regulation,https://doi.org/10.1016/j.molcel.2016.04.028,"Aw JG et al. 2016, Mol Cell; PMID 27184079; duplex_mapping"
+L79,journal_article,Direct RNA sequencing and signal alignment reveal RNA structure ensembles in a eukaryotic cell,https://doi.org/10.1038/s41592-026-03069-y,"Wang J et al. 2026, Nat Methods; PMID 42032065; ensemble_deconvolution"
+L80,journal_article,MERGE-RNA: a physics-based model to predict RNA secondary structure ensembles with chemical probing,https://doi.org/10.1093/nar/gkag917,"Sacco G et al. 2026, Nucleic Acids Res; PMID 42770328; probing_constrained_ensemble"
+L81,journal_article,Pervasive Regulatory Functions of mRNA Structure Revealed by High-Resolution SHAPE Probing,https://doi.org/10.1016/j.cell.2018.02.034,"Mustoe AM et al. 2018, Cell; PMID 29551268; mrna_structure"
+L82,journal_article,Disease-associated mutations that alter the RNA structural ensemble,https://doi.org/10.1371/journal.pgen.1001074,"Halvorsen M et al. 2010, PLoS Genet; PMID 20808897; ensemble_variants"
+L83,journal_article,Summarizing RNA Structural Ensembles via Maximum Agreement Secondary Structures,https://doi.org/10.1177/15578666261486480,"Gu X et al. 2026, J Comput Biol; PMID 42742330; ensemble_summary"
+L84,journal_article,RNA secondary structure prediction using an ensemble of two-dimensional deep neural networks and transfer learning,https://doi.org/10.1038/s41467-019-13395-9,"Singh J et al. 2019, Nat Commun; PMID 31776342; ml_structure"
+L85,journal_article,UFold: fast and accurate RNA secondary structure prediction with deep learning,https://doi.org/10.1093/nar/gkab1074,"Fu L et al. 2022, Nucleic Acids Res; PMID 34792173; ml_structure"
+L86,journal_article,RNA secondary structure packages evaluated and improved by high-throughput experiments,https://doi.org/10.1038/s41592-022-01605-0,"Wayment-Steele HK et al. 2022, Nat Methods; PMID 36192461; ml_structure"
+L87,journal_article,RNA secondary structure prediction using deep learning with thermodynamic integration,https://doi.org/10.1038/s41467-021-21194-4,"Sato K et al. 2021, Nat Commun; PMID 33574226; ml_structure"
+L88,preprint,RNAformer: A Simple yet Effective Model for Homology-Aware RNA Secondary Structure Prediction,https://doi.org/10.1101/2024.02.12.579881,"Franke JK et al. 2024, bioRxiv; PMID none; ml_structure"
+L89,preprint,Ribonanza: deep learning of RNA structure through dual crowdsourcing,https://doi.org/10.1101/2024.02.24.581671,"He S et al. 2024, bioRxiv; PMID none; ml_structure"
+L90,preprint,Ab initio prediction of RNA structure ensembles with RNAnneal,https://doi.org/10.64898/2026.02.01.703098,"Herron L et al. 2026, bioRxiv; PMID none; ml_ensemble"
+L91,journal_article,LinearPartition: linear-time approximation of RNA folding partition function and base-pairing probabilities,https://doi.org/10.1093/bioinformatics/btaa460,"Zhang H et al. 2020, Bioinformatics; PMID 32657379; thermodynamic"
+L92,journal_article,UFold-X: an enhanced Dual & Dynamic U-Mamba model for long-range RNA secondary structure prediction,https://doi.org/10.1093/nar/gkag887,"Fu L et al. 2026, Nucleic Acids Res; PMID 42728800; ml_structure"
+L93,journal_article,DynaRNA: accurate dynamic RNA conformation ensemble generation with diffusion model,https://doi.org/10.1038/s42003-025-08875-2,"Li Z et al. 2025, Commun Biol; PMID 41094230; ml_ensemble"
+L94,journal_article,Efficient computation of co-transcriptional RNA-ligand interaction dynamics,https://doi.org/10.1016/j.ymeth.2018.04.036,"Wolfinger MT et al. 2018, Methods; PMID 29730250; kinetic_landscape"
+L95,journal_article,Post-transcriptional splicing can occur in a slow-moving zone around the gene,https://doi.org/10.7554/elife.91357,"Cote A et al. 2024, Elife; PMID 38577979; splicing_kinetics"
+S01,software,"ViennaRNA on PyPI (win_amd64 wheels, v2.7.2)",https://pypi.org/project/ViennaRNA/,checked 2026-10-16 via PyPI JSON API
+S02,software,DrTransformer repository (MIT),https://github.com/ViennaRNA/drtransformer,README: --pause-sites option; pip install drtransformer; needs ViennaRNA>=2.6.4
+S03,software,"Kinfold page (standalone 1.2, also in ViennaRNA)",https://www.tbi.univie.ac.at/RNA/Kinfold/,page states growing-chain simulation support
+S04,software,CoFold web server / download (CC BY-NC-ND per page),https://www.e-rna.org/cofold/,alpha/tau scaling params; Turner1999/Andronescu2007
+S05,software,Kinefold web server,http://kinefold.curie.fr/,HTTP 200 on http; https failed
+S06,software,Treekin repository,https://github.com/ViennaRNA/Treekin,license NOASSERTION; last push 2019
+S07,software,BarMap repository,https://github.com/ViennaRNA/BarMap,no license file detected by GitHub API
+S08,software,Kinwalker repository,https://github.com/ViennaRNA/Kinwalker,no license detected; last push 2016
+S09,software,DRACO repository (GPL-3.0),https://github.com/dincarnato/draco,
+S10,software,"SEISMIC-RNA (GPL-3.0; PyPI wheels Linux/macOS, Python 3.13)",https://github.com/rouskinlab/seismic-rna,no Windows wheel on PyPI
+S11,software,DREEM repository (archived),https://github.com/rouskinlab/dreem,superseded by SEISMIC-RNA
+S12,software,DanceMapper (MIT),https://github.com/MustoeLab/DanceMapper,
+S13,software,MXfold2 (MIT),https://github.com/mxfold/mxfold2,PyPI 0.1.1
+S14,software,UFold (MIT),https://github.com/uci-cbcl/UFold,
+S15,software,SPOT-RNA (MPL-2.0),https://github.com/jaswindersingh2/SPOT-RNA,
+S16,software,EternaFold,https://github.com/WaymentSteeleLab/EternaFold,license NOASSERTION per GitHub API
+S17,software,RNAformer (Apache-2.0),https://github.com/automl/RNAformer,PyPI 0.0.1
+S18,software,RNAstructure,https://rna.urmc.rochester.edu/RNAstructure.html,Windows GUI + CLI per site; license not re-verified
+S19,software,arnie (MIT),https://github.com/WaymentSteeleLab/arnie,wrapper for multiple folding engines
+S20,software,LinearPartition,https://github.com/LinearFold/LinearPartition,license NOASSERTION; non-commercial terms likely - check
+S21,talk_slides,"Scharfen L, Benasque 2026 RNA talk slides",https://www.benasque.org/2026rna/talks_contr/0811_20260708_Benasque_export.pdf,"random-forest on predicted pairing probabilities explains splicing efficiency for designed 5'SS libraries (10,368 variants); cites PMID 41278789"
+S22,preprint,MERGE-RNA arXiv version,https://arxiv.org/abs/2512.20581,published as L80
+S23,preprint,ML for RNA secondary structure review (arXiv 2511.02622),https://arxiv.org/abs/2511.02622,seen in search snippets only; not read in full

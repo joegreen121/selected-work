@@ -1,0 +1,30 @@
+component,length,seconds
+equilibrium pipeline,50,0.058564000006299466
+equilibrium pipeline,50,0.04306229998474009
+equilibrium pipeline,50,0.03422490000957623
+equilibrium pipeline,100,0.08237749998806976
+equilibrium pipeline,100,0.06902359999367036
+equilibrium pipeline,100,0.07053709999308921
+equilibrium pipeline,200,0.1995963999943342
+equilibrium pipeline,200,0.185071899992181
+equilibrium pipeline,200,0.17893230001209304
+equilibrium pipeline,400,0.7195782999915536
+equilibrium pipeline,400,0.7618256999994628
+equilibrium pipeline,400,0.7223199000000022
+equilibrium pipeline,800,3.381060999992769
+equilibrium pipeline,800,3.3191934999777004
+equilibrium pipeline,800,3.3916013999842107
+equilibrium pipeline,1600,19.12527119999868
+equilibrium pipeline,1600,19.634726799995406
+equilibrium pipeline,3000,120.9062349999731
+equilibrium pipeline,3000,149.4586919999856
+kinetic engine (one realisation),50,2.3909364999854006
+kinetic engine (one realisation),50,1.9789186000125483
+kinetic engine (one realisation),100,13.554888500017114
+kinetic engine (one realisation),100,14.66628460001084
+kinetic engine (one realisation),200,42.97135089998483
+kinetic engine (one realisation),200,37.23626979999244
+kinetic engine (one realisation),300,95.52814439998474
+kinetic engine (one realisation),300,99.18913650000468
+kinetic engine (one realisation),400,140.25881080000545
+kinetic engine (one realisation),400,184.03267990000313

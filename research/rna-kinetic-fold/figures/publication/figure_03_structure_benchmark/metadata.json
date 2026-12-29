@@ -1,0 +1,5 @@
+{
+ "figure": "figure_03",
+ "source": "experiments\\E-003_structure_benchmark",
+ "data_kind": "model predictions scored against reference structures"
+}

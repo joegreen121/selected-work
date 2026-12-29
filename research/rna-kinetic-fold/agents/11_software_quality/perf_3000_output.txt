@@ -1,0 +1,24 @@
+  File "<repo>\src\rnakf\ensembles\clustering.py", line 117, in cluster_samples
+    seps = [bp_distance(cents[a], cents[b]) for i, a in enumerate(cl) for b in cl[i + 1:]]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\src\rnakf\ensembles\clustering.py", line 117, in <listcomp>
+    seps = [bp_distance(cents[a], cents[b]) for i, a in enumerate(cl) for b in cl[i + 1:]]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\src\rnakf\folding\structure_utils.py", line 73, in bp_distance
+    pa, pb = set(pairs_from_db(a)), set(pairs_from_db(b))
+                                        ^^^^^^^^^^^^^^^^
+  File "<repo>\src\rnakf\folding\structure_utils.py", line 22, in pairs_from_db
+    raise ValueError("unbalanced brackets")
+ValueError: unbalanced brackets
+  File "<repo>\src\rnakf\ensembles\clustering.py", line 117, in cluster_samples
+    seps = [bp_distance(cents[a], cents[b]) for i, a in enumerate(cl) for b in cl[i + 1:]]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\src\rnakf\ensembles\clustering.py", line 117, in <listcomp>
+    seps = [bp_distance(cents[a], cents[b]) for i, a in enumerate(cl) for b in cl[i + 1:]]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\src\rnakf\folding\structure_utils.py", line 73, in bp_distance
+    pa, pb = set(pairs_from_db(a)), set(pairs_from_db(b))
+                                        ^^^^^^^^^^^^^^^^
+  File "<repo>\src\rnakf\folding\structure_utils.py", line 22, in pairs_from_db
+    raise ValueError("unbalanced brackets")
+ValueError: unbalanced brackets

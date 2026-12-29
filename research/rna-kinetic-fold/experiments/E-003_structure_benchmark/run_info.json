@@ -1,0 +1,7 @@
+{
+ "ViennaRNA": "2.7.2",
+ "n_rnas": 10727,
+ "max_len": 1000,
+ "samples_per_rna": 500,
+ "wall_seconds": 769.1
+}

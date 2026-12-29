@@ -1,0 +1,40 @@
+id,type,title,link,note
+S01,web,SPOT-RNA server page (dataset links),https://sparks-lab.org/server/spot-rna/,Dropbox links to bpRNA_dataset.zip and PDB_dataset.zip
+S02,zenodo,mxfold2 datasets record 4430150,https://zenodo.org/api/records/4430150,CC-BY-4.0; mxfold2-data.tar.gz 20360424 bytes
+S03,paper,Sato et al. 2021 Nat Commun (mxfold2; bpRNA-new),https://doi.org/10.1038/s41467-021-21194-4,
+S04,paper,Singh et al. 2019 Nat Commun (SPOT-RNA),https://doi.org/10.1038/s41467-019-13395-9,TR0/VL0/TS0 and PDB TR1/VL1/TS1/TS2
+S05,web,bpRNA download page,https://bprna.cgrb.oregonstate.edu/download.php,bpRNA_1m_90.zip HEAD 4.0 GB
+S06,web,HuggingFace multimolecule mirrors,https://huggingface.co/datasets/multimolecule,archiveii/bprna-new/bprna-spot/rnastralign/rivas; AGPL-3.0 relabel
+S07,github,dl-rna ArchiveII family splits,https://github.com/marcellszi/dl-rna/releases/download/Data/ct-splits.tar.gz,33 MB; not downloaded
+S08,web,Original ArchiveII URL (404 on 2026-10-16),https://rna.urmc.rochester.edu/pub/archiveII.tar.gz,dead link
+S09,web,RMDB about/licence,https://rmdb.stanford.edu/about/,database content CC0 1.0; site CC BY-SA 4.0
+S10,github,RMDB release assets,https://github.com/DasLab/rmdb.github.io/releases,RDAT per entry
+S11,paper,Watters et al. 2016 NSMB cotranscriptional SHAPE-seq,https://doi.org/10.1038/nsmb.3316,PMC5497173; RMDB FLUORSW_BZCN_*; PRJNA342175
+S12,paper,Strobel et al. 2019 Nat Chem Biol ZTP,https://doi.org/10.1038/s41589-019-0382-7,PMC6814202; RMDB ZTPRSW_BZCN_*; PRJNA510362
+S13,paper,Yu et al. 2021 Mol Cell SRP cotranscriptional,https://doi.org/10.1016/j.molcel.2020.12.017,PMC8061711; SRPU21C/SRP21CR; PRJNA667733
+S14,paper,Szyjka & Strobel 2023 Nat Commun TECprobe,https://doi.org/10.1038/s41467-023-43395-9,PMC10687018; PRJNA929456; RMDB IDs in Supp Table 5
+S15,paper,Szyjka Kelly Strobel 2025 Nat Commun TECprobe-LM,https://doi.org/10.1038/s41467-025-60425-w,possible source of ECOSRP_BZCN; unconfirmed
+S16,paper,Incarnato et al. 2017 NAR SPET-seq,https://doi.org/10.1093/nar/gkx617,PMC5766169; GSE95567
+S17,paper,Saldi et al. 2021 Mol Cell elongation rate & nascent structure,https://doi.org/10.1016/j.molcel.2021.01.040,PMC8052309; GSE149018
+S18,paper,Sun et al. 2019 NSMB compartment icSHAPE,https://doi.org/10.1038/s41594-019-0200-7,PMC6640855; GSE117840
+S19,paper,Spitale et al. 2015 Nature icSHAPE,https://doi.org/10.1038/nature14263,PMC4376618; GSE64169
+S20,geo,Rouskin 2014 DMS-seq,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45803,PMID 24336214
+S21,geo,Zubradt 2017 DMS-MaPseq,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84537,PMID 27819661
+S22,paper,RASP 2021 NAR,https://doi.org/10.1093/nar/gkaa880,http://rasp.zhanglab.net/
+S23,paper,RMDB v2 2018 NAR,https://doi.org/10.1093/nar/gkx873,
+S24,paper,Veloso et al. 2014 Genome Res BruDRB-seq,https://doi.org/10.1101/gr.171405.113,GSE55534
+S25,paper,Fuchs et al. 2014 Genome Biol 4sUDRB-seq,https://doi.org/10.1186/gb-2014-15-5-r69,GSE57116
+S26,paper,Jonkers et al. 2014 eLife GRO-seq elongation,https://doi.org/10.7554/eLife.02407,GSE48895 (via NCBI elink)
+S27,paper,Wachutka et al. 2019 eLife splice-site kinetics,https://doi.org/10.7554/eLife.45056,GSE129635
+S28,paper,Drexler et al. 2020 Mol Cell nano-COP,https://doi.org/10.1016/j.molcel.2019.11.017,GSE123191
+S29,paper,Mukherjee et al. 2017 NSMB RNA metabolism profiles,https://doi.org/10.1038/nsmb.3325,GSE84722 (via NCBI elink PMID 27870833)
+S30,paper,Pai et al. 2017 eLife Drosophila splicing kinetics,https://doi.org/10.7554/eLife.32537,GSE93763
+S31,ftp,GENCODE human latest release (v50),https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/latest_release/,
+S32,ftp,GENCODE human release 19,https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_19/,
+S33,ftp,Ensembl release 116 GTF,https://ftp.ensembl.org/pub/release-116/gtf/homo_sapiens/,
+S34,web,RMDB ARCHII_2A3_0000 detail,https://rmdb.stanford.edu/detail/ARCHII_2A3_0000/,26518 constructs; unpublished
+S35,api,RMDB GitHub releases asset listing (1024 entries),https://api.github.com/repos/DasLab/rmdb.github.io/releases,census for hold-out search 2026-10-16
+S36,web,RMDB BSUGLY_DMS_0001 detail,https://rmdb.stanford.edu/detail/BSUGLY_DMS_0001/,TECprobe-VL DMS glycine riboswitch; citation Teh & Strobel; CC0
+S37,geo,GSE95567 SPET-seq (Incarnato 2017),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95567,doi:10.1093/nar/gkx617; sealed hold-out
+S38,paper,Yu et al. 2023 eSPET-seq yeast,https://doi.org/10.1038/s41467-023-41550-w,SRP291653 raw only; not sealed
+S39,preprint,Romero et al. 2025 glycine tandem riboswitch cotranscriptional folding,https://doi.org/10.1101/2025.05.28.656632,possibly related to BSUGLY entries (unconfirmed)

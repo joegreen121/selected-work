@@ -1,0 +1,28 @@
+K − D1 (kinetic occupancy vs Boltzmann over the SAME state set), series-mean, block-bootstrap CI:
+  CBAG4P_Cba: K−D1 (np.float64(-0.009), (np.float64(-0.025), np.float64(0.0)))   K0−D1 (np.float64(-0.011), (np.float64(-0.044), np.float64(0.016)))
+  SRP_Eco: K−D1 (np.float64(0.001), (np.float64(-0.002), np.float64(0.006)))   K0−D1 (np.float64(-0.03), (np.float64(-0.042), np.float64(-0.017)))
+  ZTP_Cbe: K−D1 (np.float64(-0.017), (np.float64(-0.033), np.float64(-0.005)))   K0−D1 (np.float64(-0.073), (np.float64(-0.099), np.float64(-0.053)))
+  fluoride_Bce: K−D1 (np.float64(0.0), (np.float64(0.0), np.float64(0.0)))   K0−D1 (np.float64(0.011), (np.float64(0.003), np.float64(0.033)))
+  yxjA_Bsu: K−D1 (np.float64(0.0), (np.float64(0.0), np.float64(0.0)))   K0−D1 (np.float64(-0.0), (np.float64(-0.0), np.float64(-0.0)))
+
+Profile-weighted (pooled) vs series-weighted K − P1 and H1 − P1, excluding series with <10 profiles:
+  CBAG4P_Cba: pooled dK=+0.004 dH=-0.006 | series-mean(n>=10) dK=+0.004 dH=-0.006
+  SRP_Eco: pooled dK=-0.031 dH=-0.005 | series-mean(n>=10) dK=-0.036 dH=-0.002
+  ZTP_Cbe: pooled dK=-0.088 dH=-0.074 | series-mean(n>=10) dK=-0.090 dH=-0.075
+  fluoride_Bce: pooled dK=-0.057 dH=-0.026 | series-mean(n>=10) dK=-0.053 dH=-0.024
+  yxjA_Bsu: pooled dK=-0.212 dH=-0.136 | series-mean(n>=10) dK=+nan dH=+nan
+
+Q2 (method-matched pairs; same lengths only). Interaction = Δ_cotrans − Δ_control for three baseline choices:
+  CBAG4P K_kinetic: n_len=110  raw K_kinetic cot−ctrl=-0.066; P1 cot−ctrl=-0.099; P0 cot−ctrl=-0.198; interaction by baseline {'P1_eq_footprint': np.float64(0.034), 'P0_eq_full': np.float64(0.134), 'best': np.float64(0.088)}
+  CBAG4P H1_macrostate: n_len=110  raw H1_macrostate cot−ctrl=-0.084; P1 cot−ctrl=-0.099; P0 cot−ctrl=-0.198; interaction by baseline {'P1_eq_footprint': np.float64(0.015), 'P0_eq_full': np.float64(0.114), 'best': np.float64(0.069)}
+  ZTPRSW K_kinetic: n_len=96  raw K_kinetic cot−ctrl=-0.029; P1 cot−ctrl=-0.027; P0 cot−ctrl=-0.157; interaction by baseline {'P1_eq_footprint': np.float64(-0.002), 'P0_eq_full': np.float64(0.128), 'best': np.float64(0.102)}
+  ZTPRSW H1_macrostate: n_len=96  raw H1_macrostate cot−ctrl=-0.041; P1 cot−ctrl=-0.027; P0 cot−ctrl=-0.157; interaction by baseline {'P1_eq_footprint': np.float64(-0.014), 'P0_eq_full': np.float64(0.116), 'best': np.float64(0.09)}
+  SRPECLI K_kinetic: n_len=96  raw K_kinetic cot−ctrl=-0.021; P1 cot−ctrl=-0.007; P0 cot−ctrl=-0.064; interaction by baseline {'P1_eq_footprint': np.float64(-0.018), 'P0_eq_full': np.float64(0.045), 'best': np.float64(0.012)}
+  SRPECLI H1_macrostate: n_len=96  raw H1_macrostate cot−ctrl=-0.011; P1 cot−ctrl=-0.007; P0 cot−ctrl=-0.064; interaction by baseline {'P1_eq_footprint': np.float64(-0.004), 'P0_eq_full': np.float64(0.053), 'best': np.float64(0.021)}
+                                                                                                                                                   n      d
+set       series                                                                                                                                           
+control   ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, Equilibrium Refolded, 0 mM ZMP|control_equilibrium|wt|cotranscriptional|biotin-SAv|RT-stop  96 -0.267
+primary   ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP, SSIV RT|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                  9 -0.046
+          ZTPRSW|pfl ZTP Riboswitch, C. beijerinckii, 0 mM ZMP|cotranscriptional|wt|cotranscriptional|biotin-SAv|RT-stop                          96 -0.165
+secondary ZTPRSW|pfl ZTP Riboswitch, PK4 Mutant, 0 mM ZMP|cotranscriptional|PK4|cotranscriptional|biotin-SAv|RT-stop                              96 -0.218
+          ZTPRSW|pfl ZTP Riboswitch, PK5 Mutant, 0 mM ZMP|cotranscriptional|PK5|cotranscriptional|biotin-SAv|RT-stop                              96 -0.175

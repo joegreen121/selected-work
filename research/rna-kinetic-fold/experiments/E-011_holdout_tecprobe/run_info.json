@@ -1,0 +1,32 @@
+{
+ "rnakf": "0.2.0",
+ "ViennaRNA": "2.7.2",
+ "python": "3.11.17",
+ "prereg": "reports/validation/benchmark_preregistration_v3_holdout.md",
+ "git_commit": "4e0ba3922800cea1476a95c329c65a6563773d82",
+ "git_dirty_src_or_scripts": false,
+ "timestamp_utc": "2026-10-16T15:36:34+00:00",
+ "data_sha256": {
+  "profiles.csv.gz": "bc398162dead15f50fcdb4d51cf5750035c7e94c4362cae01799c1fc8c743952",
+  "profiles_meta.csv": "21e66c7e241cf927cfd4469746abb377ad14067f0d7133225bf9b09f8525b540"
+ },
+ "data": "data\\benchmarks\\holdout_v1",
+ "quick": false,
+ "v_nt_per_s": 15.0,
+ "opts": {
+  "max_states": 30,
+  "k0": 200000.0,
+  "skip_h1": false,
+  "skip_eq": false,
+  "skip_drt": false,
+  "drt_mode": "step",
+  "drt_k0": null,
+  "pk_models": [
+   "pkiss"
+  ],
+  "pk_only": false
+ },
+ "n_series": 11,
+ "n_rows": 14761,
+ "wall_seconds": 804.8
+}

@@ -1,0 +1,6 @@
+ZTPRSW len=157 prune=0.01: steps=150, frac steps saturated (occupied>=20)=0.00, MFE in state set=1.00, mean MFE occupancy=0.29, mean bp-dist to MFE (last 20% of growth)=18.1, pruned mass=1.14
+ZTPRSW len=157 prune=0.0001: steps=150, frac steps saturated (occupied>=20)=0.77, MFE in state set=0.23, mean MFE occupancy=0.16, mean bp-dist to MFE (last 20% of growth)=47.8, pruned mass=0.00
+SRPECLI len=125 prune=0.01: steps=118, frac steps saturated (occupied>=20)=0.00, MFE in state set=1.00, mean MFE occupancy=0.38, mean bp-dist to MFE (last 20% of growth)=24.0, pruned mass=1.39
+SRPECLI len=125 prune=0.0001: steps=118, frac steps saturated (occupied>=20)=0.61, MFE in state set=0.42, mean MFE occupancy=0.23, mean bp-dist to MFE (last 20% of growth)=52.0, pruned mass=0.00
+FLUORSW len=100 prune=0.01: steps=93, frac steps saturated (occupied>=20)=0.00, MFE in state set=1.00, mean MFE occupancy=0.61, mean bp-dist to MFE (last 20% of growth)=2.4, pruned mass=0.12
+FLUORSW len=100 prune=0.0001: steps=93, frac steps saturated (occupied>=20)=0.00, MFE in state set=1.00, mean MFE occupancy=0.61, mean bp-dist to MFE (last 20% of growth)=2.4, pruned mass=0.00

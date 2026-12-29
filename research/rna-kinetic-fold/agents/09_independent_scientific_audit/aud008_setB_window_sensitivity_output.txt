@@ -1,0 +1,30 @@
+transcripts loaded 300
+
+Coverage at inferred 3' end L (diagnostic; all intermediates of loaded transcripts):
+        cov_at_L  cov_max_last40  cov_at_Lminus20
+count     2994.0          2994.0           2994.0
+mean      2589.3          8910.4           7276.7
+std      34406.9         75294.7          64564.9
+min          1.0             1.0             -1.0
+25%          3.0           143.0             65.0
+50%          9.0           469.5            250.0
+75%         59.0          1693.0            966.8
+max    1346381.0       1739455.0        1365321.0
+share cov_at_L <= 2: 0.241
+
+=== W_full: 300 transcripts, 2395 intermediates, median n_pos 71.0
+  transcript-mean rho: {'P0': np.float64(0.3096), 'P1': np.float64(0.2773), 'Pmature': np.float64(0.3171)}
+  P1-P0       -0.0323 [-0.0396, -0.0252] n=300
+  P1-Pmature  -0.0398 [-0.0501, -0.0294] n=300
+  P0-Pmature  -0.0075 [-0.0150, -0.0001] n=300
+
+=== W_safe: 299 transcripts, 2153 intermediates, median n_pos 63.0
+  transcript-mean rho: {'P0': np.float64(0.3248), 'P1': np.float64(0.3126), 'P1lo': np.float64(0.2927), 'Pmature': np.float64(0.3293), 'Pmix': np.float64(0.3168)}
+  P1-P0       -0.0122 [-0.0189, -0.0059] n=299
+  P1-Pmature  -0.0167 [-0.0275, -0.0064] n=299
+  P0-Pmature  -0.0045 [-0.0124, +0.0031] n=299
+  P1lo-P0       -0.0321 [-0.0402, -0.0243] n=299
+  P1lo-Pmature  -0.0366 [-0.0485, -0.0251] n=299
+  Pmix-Pmature  -0.0124 [-0.0243, -0.0012] n=299
+  Pmix-P1lo     +0.0241 [+0.0201, +0.0284] n=299
+  P1lo-P1       -0.0198 [-0.0249, -0.0147] n=299

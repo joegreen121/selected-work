@@ -1,0 +1,46 @@
+{
+ "n_transcripts": 300,
+ "notes": [
+  "intermediate 3' end taken from last covered position"
+ ],
+ "mean_by_predictor": {
+  "H1_macrostate": 0.2173,
+  "K_kinetic": 0.1927,
+  "P0_eq_full": 0.3096,
+  "P1_eq_footprint": 0.2773,
+  "Pmature_eq_fulllength": 0.3171
+ },
+ "HA_P1_minus_P0": [
+  -0.03229831640699296,
+  [
+   -0.040064338204096606,
+   -0.02501932270170962
+  ],
+  300
+ ],
+ "HB_K_minus_P1": {
+  "estimate": -0.08458190156384063,
+  "ci90": [
+   -0.09237886038068398,
+   -0.07679303895837336
+  ],
+  "n": 300,
+  "equivalent_within_0.03": false
+ },
+ "H1_minus_P1": [
+  -0.06001056856231143,
+  [
+   -0.06829077256058506,
+   -0.05180083632812814
+  ],
+  300
+ ],
+ "HD_P1_minus_mature_fulllength_on_nascent": [
+  -0.03982268444192553,
+  [
+   -0.050723275933935344,
+   -0.029573746145193393
+  ],
+  300
+ ]
+}
